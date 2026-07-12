@@ -28,6 +28,10 @@ const { page, allPosts } = Astro.props;
 
 <MainLayout
     title={page.currentPage === 1 ? "Café & TV" : `Posts anteriores — Página ${page.currentPage} | Café & TV`}
+    description={page.currentPage === 1
+        ? "Assista as melhores animações curta-metragem do mundo e mergulhe em um universo de surpresas e aventuras!"
+        : undefined}
+    robots={page.currentPage > 1 ? "noindex, follow" : undefined}
 >
     {
         page.currentPage === 1 && (

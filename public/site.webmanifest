@@ -1,6 +1,10 @@
 {
   "name": "Café & TV",
   "short_name": "C&TV",
+  "description": "Assista as melhores animações do mundo!",
+  "lang": "pt-BR",
+  "start_url": "/",
+  "scope": "/",
   "icons": [
     {
       "src": "/web-app-manifest-192x192.png",

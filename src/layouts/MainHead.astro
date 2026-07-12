@@ -26,6 +26,7 @@ const { title, description, image, frontmatter, robots } = Astro.props;
     />
     <meta name="apple-mobile-web-app-title" content={siteData.title} />
     <link rel="manifest" href="/site.webmanifest" />
+    <link rel="alternate" type="application/rss+xml" title={`${siteData.title} — RSS`} href="/rss.xml" />
     <meta name="viewport" content="width=device-width" />
     <meta name="generator" content={Astro.generator} />
     <meta name="description" content={description} />
