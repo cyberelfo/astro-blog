@@ -1,7 +1,7 @@
 ---
 layout: ../../layouts/BlogPostLayout.astro
 title: Burning Safari
-description: Burning Safari
+description: Curta de animação 3D dirigido por Florent de La Taille, produzido na escola francesa Gobelins — uma aventura de safari com visual exuberante e humor ágil.
 date: 2011-08-30
 author: Franklin Amorim
 image:

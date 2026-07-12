@@ -1,7 +1,7 @@
 ---
 layout: ../../layouts/BlogPostLayout.astro
 title: French Roast
-description: French Roast
+description: Animação 3D francesa do diretor Fabrice O. Joubert, produzida pela Pumpkin Factory — uma comédia elegante e bem-humorada que conquistou o Oscar 2010 de melhor curta animado.
 date: 2011-08-30
 author: Franklin Amorim
 image:

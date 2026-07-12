@@ -1,7 +1,7 @@
 ---
 layout: ../../layouts/BlogPostLayout.astro
 title: Oktapodi
-description: Oktapodi
+description: "Curta 3D da escola francesa Gobelins indicado ao Oscar 2007: dois polvos apaixonados fogem desesperadamente de um peixeiro numa perseguição frenética pelas ruas da Grécia."
 date: 2011-08-30
 author: Franklin Amorim
 image:

@@ -1,7 +1,7 @@
 ---
 layout: ../../layouts/BlogPostLayout.astro
 title: The Fantastic Flying Books of Mr. Morris Lessmore vence o Oscar 2012 de melhor curta animado
-description: The Fantastic Flying Books of Mr. Morris Lessmore vence o Oscar 2012 de melhor curta animado
+description: Feito por ex-funcionários da Pixar, The Fantastic Flying Books of Mr. Morris Lessmore venceu o Oscar 2012 de melhor curta animado, superando o favorito Lá Luna da própria Pixar.
 date: 2012-02-27
 author: Franklin Amorim
 image:

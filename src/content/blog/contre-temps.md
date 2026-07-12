@@ -1,7 +1,7 @@
 ---
 layout: ../../layouts/BlogPostLayout.astro
 title: Contre-temps
-description: Contre-temps
+description: Filme de graduação 3D de seis estudantes da Supinfocom Arles, selecionado para o Anima Mundi e o Festival de Annecy 2013, com bela direção de arte e trilha sonora envolvente.
 date: 2013-08-26
 author: Franklin Amorim
 image:

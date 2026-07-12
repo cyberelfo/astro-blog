@@ -1,7 +1,7 @@
 ---
 layout: ../../layouts/BlogPostLayout.astro
 title: La Dama y La Muerte
-description: La Dama y La Muerte
+description: "Curta espanhol indicado ao Oscar 2010, produzido por Antonio Banderas: uma vovó aguarda a morte para reencontrar o marido, mas um médico teimoso tenta salvá-la a qualquer preço."
 date: 2011-08-31
 author: Franklin Amorim
 image:

@@ -1,7 +1,7 @@
 ---
 layout: ../../layouts/BlogPostLayout.astro
 title: Abertura de Os Simpsons por Guillermo del Toro
-description: Abertura de Os Simpsons por Guillermo del Toro
+description: Guillermo del Toro refaz toda a abertura de Os Simpsons para o Halloween XXIV, repleta de referências a Lovecraft, Hitchcock, Poe e seus próprios filmes como O Labirinto do Fauno.
 date: 2013-10-04
 author: Franklin Amorim
 image:

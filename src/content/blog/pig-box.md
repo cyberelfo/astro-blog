@@ -1,7 +1,7 @@
 ---
 layout: ../../layouts/BlogPostLayout.astro
 title: Pig Box
-description: Pig Box
+description: "Curta delicado dirigido por Ta-Wei Chao e Tsai-Chun Han: um pássaro azul com frio tenta extrair um pouco de calor de um porco-espinho sonolento — animação 3D tocante e bem executada."
 date: 2013-05-31
 author: Franklin Amorim
 image:

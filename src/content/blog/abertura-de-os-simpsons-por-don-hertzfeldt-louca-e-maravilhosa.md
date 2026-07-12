@@ -1,7 +1,7 @@
 ---
 layout: ../../layouts/BlogPostLayout.astro
 title: Abertura de Os Simpsons por Don Hertzfeldt é louca e maravilhosa
-description: Abertura de Os Simpsons por Don Hertzfeldt é louca e maravilhosa
+description: Don Hertzfeldt, criador de REJECTED e Everything Will Be Ok, assina a icônica "piada do sofá" de Os Simpsons num estilo delirante e inesquecível.
 date: 2014-10-02
 author: Franklin Amorim
 image:

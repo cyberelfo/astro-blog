@@ -1,7 +1,7 @@
 ---
 layout: ../../layouts/BlogPostLayout.astro
 title: O Anão Que Virou Gigante
-description: A improvável, todavia autêntica, história do anão que virou gigante
+description: Animação brasileira da Marão Filmes sobre o único homem da história a ser clinicamente anão e gigante — uma história real tão improvável quanto extraordinária, premiada no Anima Mundi 2009.
 date: 2011-11-04
 author: Franklin Amorim
 image:

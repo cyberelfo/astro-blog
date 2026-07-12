@@ -1,7 +1,7 @@
 ---
 layout: ../../layouts/BlogPostLayout.astro
 title: "The Existential Adventures of Tim Maia: Nobody Can Live Forever"
-description: "The Existential Adventures of Tim Maia: Nobody Can Live Forever"
+description: "Animação holandesa da SuperHeroes Amsterdam que narra a vida extraordinária e alucinante do cantor Tim Maia em estilo vibrante — uma homenagem única ao ícone da soul music brasileira."
 date: 2013-05-27
 author: Franklin Amorim
 image:

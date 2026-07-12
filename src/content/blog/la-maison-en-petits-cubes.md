@@ -1,7 +1,7 @@
 ---
 layout: ../../layouts/BlogPostLayout.astro
 title: La Maison en Petits Cubes
-description: La Maison en Petits Cubes
+description: "Animação japonesa vencedora do Oscar 2009: um velho constrói andares sobre andares à medida que a maré sobe, mergulhando em memórias preciosas do passado."
 date: 2011-08-30
 author: Franklin Amorim
 image:
