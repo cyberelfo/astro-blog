@@ -20,6 +20,27 @@ const siteUrl = import.meta.env.SITE || "https://www.cafeetv.com.br";
 
 export default function jsonLDGenerator({ type, post, url }: JsonLDOptions): string {
     if (type === "post" && post) {
+        let videoObject: object | undefined;
+        const embedUrl = post.youtube
+            ? `https://www.youtube.com/embed/${post.youtube}`
+            : post.vimeo
+            ? `https://player.vimeo.com/video/${post.vimeo}`
+            : undefined;
+
+        if (embedUrl) {
+            videoObject = {
+                "@context": "https://schema.org",
+                "@type": "VideoObject",
+                name: post.title,
+                description: post.description,
+                thumbnailUrl: [new URL(post.image.src, siteUrl).toString()],
+                uploadDate: post.date,
+                embedUrl: embedUrl,
+                ...(post.director ? { director: { "@type": "Person", name: post.director } } : {}),
+                ...(post.author ? { author: { "@type": "Person", name: post.author } } : {}),
+            };
+        }
+
         const blogPosting = {
             "@context": "https://schema.org",
             "@type": "BlogPosting",
@@ -37,6 +58,7 @@ export default function jsonLDGenerator({ type, post, url }: JsonLDOptions): str
             },
             datePublished: post.date,
             dateModified: post.date,
+            ...(videoObject ? { video: videoObject } : {}),
         };
 
         // Build breadcrumb items: Home → Category (if present) → Post
@@ -76,12 +98,16 @@ export default function jsonLDGenerator({ type, post, url }: JsonLDOptions): str
             itemListElement: breadcrumbItems,
         };
 
-        return `<script type="application/ld+json">
-${JSON.stringify(blogPosting, null, 2)}
-</script>
-<script type="application/ld+json">
-${JSON.stringify(breadcrumbList, null, 2)}
-</script>`;
+        const scripts = [
+            `<script type="application/ld+json">\n${JSON.stringify(blogPosting, null, 2)}\n</script>`,
+            `<script type="application/ld+json">\n${JSON.stringify(breadcrumbList, null, 2)}\n</script>`,
+        ];
+
+        if (videoObject) {
+            scripts.push(`<script type="application/ld+json">\n${JSON.stringify(videoObject, null, 2)}\n</script>`);
+        }
+
+        return scripts.join("\n");
     }
 
     return `<script type="application/ld+json">
