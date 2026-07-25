@@ -1,5 +1,6 @@
 ---
 import type { CollectionEntry } from "astro:content";
+import { Image } from "astro:assets";
 import { slugify, formatDate } from "../lib/utils";
 
 interface Props {
@@ -21,11 +22,15 @@ const { relatedPosts } = Astro.props;
                         <article class="post-card">
                             {image?.src && (
                                 <a href={url} class="card-image-link" tabindex="-1">
-                                    <img 
-                                        src={image.src} 
-                                        alt={image.alt || ""} 
+                                    <Image
+                                        src={image.src}
+                                        alt={image.alt || ""}
                                         class="card-thumbnail"
+                                        width={400}
+                                        height={225}
+                                        inferSize
                                         loading="lazy"
+                                        decoding="async"
                                     />
                                 </a>
                             )}
