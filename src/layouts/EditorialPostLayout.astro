@@ -4,17 +4,19 @@ import MainLayout from "./MainLayout.astro";
 import VideoEmbed from "../components/VideoEmbed.astro";
 import CreditsBox from "../components/CreditsBox.astro";
 import RelatedPosts from "../components/RelatedPosts.astro";
+import ShareButtons from "../components/ShareButtons.astro";
 
 // styles imports for body embeds
 import 'lite-youtube-embed/src/lite-yt-embed.css';
 
 // Content & Util imports
 import { getCollection } from "astro:content";
-import { slugify, formatDate, formatBlogPosts } from "../lib/utils";
+import { slugify, formatDate, formatBlogPosts, getReadingTime } from "../lib/utils";
 
-const { frontmatter } = Astro.props;
+const { frontmatter, rawContent = "" } = Astro.props;
 const { title, description, date, category, author, image, youtube, vimeo } = frontmatter;
 
+const readingTime = getReadingTime(rawContent);
 const hasVideo = youtube || vimeo;
 
 // Fetch and filter related posts
@@ -53,7 +55,7 @@ relatedPosts = relatedPosts.slice(0, 3);
     {frontmatter}
     robots={frontmatter.robots}
 >
-    <article class="editorial-post">
+    <article class="editorial-post" data-pagefind-filter={`categoria:${category}`}>
         {/* Explicit image hint for Pagefind search results.
             Pagefind reads the first <img> in data-pagefind-body for its thumbnail.
             Posts with a video hero render an <iframe>, not an <img>, so without this
@@ -67,6 +69,8 @@ relatedPosts = relatedPosts.slice(0, 3);
                 <a href={`/category/${slugify(category)}/`} class="editorial-category">{category}</a>
                 <span class="meta-divider">•</span>
                 <span class="editorial-date">{formatDate(date)}</span>
+                <span class="meta-divider">•</span>
+                <span class="editorial-readtime">{readingTime}</span>
             </div>
             <h1 class="editorial-title">{title}</h1>
             <div class="editorial-author">
@@ -102,6 +106,7 @@ relatedPosts = relatedPosts.slice(0, 3);
                 <div class="editorial-content">
                     <slot />
                     <CreditsBox {...frontmatter} />
+                    <ShareButtons title={title} url={Astro.url.toString()} />
                 </div>
             </div>
             <RelatedPosts {relatedPosts} />

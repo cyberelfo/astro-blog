@@ -1,0 +1,141 @@
+---
+import { Icon } from "astro-icon/components";
+
+interface Props {
+    title: string;
+    url: string;
+}
+
+const { title, url } = Astro.props;
+
+const shareText = encodeURIComponent(title);
+const encodedUrl = encodeURIComponent(url);
+
+const whatsappUrl = `https://api.whatsapp.com/send?text=${shareText}%20${encodedUrl}`;
+const twitterUrl = `https://twitter.com/intent/tweet?text=${shareText}&url=${encodedUrl}`;
+const blueskyUrl = `https://bsky.app/intent/compose?text=${shareText}%20${encodedUrl}`;
+---
+
+<div class="share-buttons-wrapper">
+    <span class="share-label">Compartilhar:</span>
+    <div class="share-buttons">
+        <a
+            href={whatsappUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            class="share-btn share-whatsapp"
+            aria-label="Compartilhar no WhatsApp"
+            title="Compartilhar no WhatsApp"
+        >
+            <Icon name="tabler:brand-whatsapp" class="share-icon" />
+        </a>
+        <a
+            href={twitterUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            class="share-btn share-twitter"
+            aria-label="Compartilhar no X (Twitter)"
+            title="Compartilhar no X (Twitter)"
+        >
+            <Icon name="tabler:brand-x" class="share-icon" />
+        </a>
+        <a
+            href={blueskyUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            class="share-btn share-bluesky"
+            aria-label="Compartilhar no Bluesky"
+            title="Compartilhar no Bluesky"
+        >
+            <Icon name="tabler:share" class="share-icon" />
+        </a>
+        <button
+            type="button"
+            class="share-btn share-copy"
+            id="copy-link-btn"
+            data-url={url}
+            aria-label="Copiar link do artigo"
+            title="Copiar link"
+        >
+            <Icon name="tabler:copy" class="share-icon copy-icon" />
+            <Icon name="tabler:check" class="share-icon check-icon hidden" />
+        </button>
+    </div>
+</div>
+
+<script>
+    const copyBtn = document.getElementById("copy-link-btn");
+    copyBtn?.addEventListener("click", async () => {
+        const url = copyBtn.getAttribute("data-url") || window.location.href;
+        try {
+            await navigator.clipboard.writeText(url);
+            const copyIcon = copyBtn.querySelector(".copy-icon");
+            const checkIcon = copyBtn.querySelector(".check-icon");
+
+            copyIcon?.classList.add("hidden");
+            checkIcon?.classList.remove("hidden");
+
+            setTimeout(() => {
+                copyIcon?.classList.remove("hidden");
+                checkIcon?.classList.add("hidden");
+            }, 2000);
+        } catch (err) {
+            console.error("Failed to copy link", err);
+        }
+    });
+</script>
+
+<style>
+    .share-buttons-wrapper {
+        display: flex;
+        align-items: center;
+        gap: var(--space-sm);
+        margin-top: var(--space-lg);
+        padding-top: var(--space-sm);
+        border-top: 1px solid hsla(var(--txt) / 0.1);
+    }
+
+    .share-label {
+        font-family: 'Karla', sans-serif;
+        font-size: var(--fs-sm);
+        font-weight: 600;
+        color: hsla(var(--txt) / 0.7);
+    }
+
+    .share-buttons {
+        display: flex;
+        align-items: center;
+        gap: var(--space-2xs);
+    }
+
+    .share-btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 36px;
+        height: 36px;
+        border-radius: var(--radius-full);
+        background-color: hsla(var(--txt) / 0.05);
+        color: hsl(var(--txt));
+        border: 1px solid hsla(var(--txt) / 0.1);
+        text-decoration: none;
+        cursor: pointer;
+        transition: background-color var(--transition-ease-fast), transform var(--transition-ease-fast), border-color var(--transition-ease-fast);
+    }
+
+    .share-btn:hover {
+        background-color: hsla(var(--accent) / 0.15);
+        border-color: hsl(var(--accent));
+        color: hsl(var(--accent));
+        transform: translateY(-2px);
+    }
+
+    .share-icon {
+        width: 18px;
+        height: 18px;
+    }
+
+    .hidden {
+        display: none !important;
+    }
+</style>

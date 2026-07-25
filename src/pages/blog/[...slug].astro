@@ -17,6 +17,6 @@ const { Content } = await render(post);
 const Layout = EditorialPostLayout;
 ---
 
-<Layout frontmatter={post.data}>
+<Layout frontmatter={post.data} rawContent={post.body}>
     <Content />
 </Layout>

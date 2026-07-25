@@ -24,6 +24,15 @@ export function formatDate(date: Date | string): string {
     });
 }
 
+export function getReadingTime(text: string): string {
+    if (!text) return "1 min de leitura";
+    const wordsPerMinute = 200;
+    const cleanText = text.replace(/<[^>]*>/g, "").replace(/\[.*?\]/g, "");
+    const words = cleanText.trim().split(/\s+/).filter(Boolean).length;
+    const minutes = Math.max(1, Math.ceil(words / wordsPerMinute));
+    return `${minutes} min de leitura`;
+}
+
 interface FormatBlogPostsOptions {
     filterOutDrafts?: boolean;
     filterOutFuturePosts?: boolean;

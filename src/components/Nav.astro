@@ -30,8 +30,9 @@ import navData from "../data/navData";
                     ))
                 }
             </ul>
-            <button id="search-toggle" aria-label="Abrir busca" class="search-toggle">
+            <button id="search-toggle" aria-label="Abrir busca" class="search-toggle" title="Buscar (⌘K)">
                 <Icon name="tabler:search" class="search-icon" />
+                <kbd class="search-kbd">⌘K</kbd>
             </button>
             <button id="theme-toggle" aria-label="Alterar tema" class="theme-toggle">
                 <Icon name="tabler:sun" class="sun-icon" />
@@ -76,6 +77,14 @@ import navData from "../data/navData";
                 });
             }
         });
+
+        // Global Cmd+K / Ctrl+K keyboard shortcut
+        window.addEventListener("keydown", (e) => {
+            if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === "k") {
+                e.preventDefault();
+                searchToggle.click();
+            }
+        });
     }
 </script>
 
@@ -85,18 +94,30 @@ import navData from "../data/navData";
         box-shadow: none;
         border: 1px solid transparent;
         border-radius: var(--radius-full);
-        width: var(--space-lg);
         height: var(--space-lg);
         display: flex;
         align-items: center;
-        justify-content: center;
-        padding: var(--space-2xs);
+        gap: var(--space-3xs);
+        padding: var(--space-2xs) var(--space-xs);
         transition: background-color var(--transition-ease-fast), border-color var(--transition-ease-fast);
+        cursor: pointer;
     }
 
     .search-toggle:hover {
         background-color: hsla(var(--txt) / 0.08);
         border-color: hsla(var(--txt) / 0.15);
+    }
+
+    .search-kbd {
+        font-family: var(--font-sans, system-ui, sans-serif);
+        font-size: 11px;
+        font-weight: 600;
+        line-height: 1;
+        padding: 2px 4px;
+        border-radius: 4px;
+        background-color: hsla(var(--txt) / 0.1);
+        color: hsla(var(--txt) / 0.7);
+        border: 1px solid hsla(var(--txt) / 0.15);
     }
 
     .search-toggle svg {
