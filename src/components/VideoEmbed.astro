@@ -38,7 +38,7 @@ const { youtube, vimeo } = Astro.props;
             const vimeoId = el.getAttribute("data-id");
             const bgImage = el.style.backgroundImage || getComputedStyle(el).backgroundImage;
             if (vimeoId && (!bgImage || bgImage === "none")) {
-                fetch(`https://vimeo.com/api/oembed.json?url=https://vimeo.com/${vimeoId}`)
+                fetch(`https://vimeo.com/api/oembed.json?url=https://vimeo.com/${vimeoId}&width=1280&height=720`)
                     .then((res) => res.json())
                     .then((data) => {
                         if (data.thumbnail_url) {
@@ -56,7 +56,7 @@ const { youtube, vimeo } = Astro.props;
             const youtubeId = container.getAttribute("data-youtube");
 
             if (vimeoId) {
-                fetch(`https://vimeo.com/api/oembed.json?url=https://vimeo.com/${vimeoId}`)
+                fetch(`https://vimeo.com/api/oembed.json?url=https://vimeo.com/${vimeoId}&width=1280&height=720`)
                     .then((res) => res.json())
                     .then((data) => {
                         if (data.width && data.height) {
