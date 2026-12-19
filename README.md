@@ -43,14 +43,14 @@ Features: static full-text search (Pagefind), premium related posts, dark/light 
 │   ├── lib/
 │   │   ├── utils.ts    # slugify, formatDate, formatBlogPosts
 │   │   ├── jsonLD.ts   # JSON-LD schema builder (type-safe, XSS-safe)
-│   │   └── nav.js      # Client-side navigation script
+│   │   └── nav.ts      # Client-side navigation helper
 │   ├── pages/
 │   │   ├── [...page].astro          # Paginated home feed
 │   │   ├── blog/[...slug].astro     # Individual post pages
 │   │   ├── category/[category].astro
 │   │   ├── author/[author].astro
 │   │   ├── sobre.astro              # About page
-│   │   └── rss.xml.js               # RSS feed endpoint
+│   │   └── rss.xml.ts               # RSS feed endpoint
 │   └── styles/
 │       └── global.css    # Design system tokens and global styles
 ├── astro.config.mjs      # Astro config, integrations, and remark plugins
@@ -97,10 +97,11 @@ npm run build
 npm run preview
 ```
 
-### Lint & format
+### Lint, typecheck & format
 
 ```sh
-npm run lint      # ESLint (eslint-plugin-astro + @typescript-eslint/parser)
+npm run lint      # ESLint (eslint-plugin-astro + typescript-eslint)
+npm run typecheck # Astro & TypeScript template checking (astro check)
 npm run format    # Prettier (prettier-plugin-astro)
 ```
 

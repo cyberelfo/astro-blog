@@ -6,6 +6,7 @@ import Pagination from "../components/Pagination.astro";
 import CategoryCloud from "../components/CategoryCloud.astro";
 
 // Astro assets and content collections import
+import type { GetStaticPathsOptions } from "astro";
 import { Image } from "astro:assets";
 import { getCollection } from "astro:content";
 import logoImage from "../assets/images/CAFE_E_TV_crop_transparent_400.png";
@@ -13,7 +14,7 @@ import logoImage from "../assets/images/CAFE_E_TV_crop_transparent_400.png";
 // utils imports
 import { formatBlogPosts } from "../lib/utils";
 
-export async function getStaticPaths({ paginate }) {
+export async function getStaticPaths({ paginate }: GetStaticPathsOptions) {
     const allPosts = await getCollection("blog");
     const formattedPosts = formatBlogPosts(allPosts);
 

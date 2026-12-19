@@ -1,6 +1,6 @@
-export function updateActiveNavLinks() {
+export function updateActiveNavLinks(): void {
     const currentPath = window.location.pathname.replace(/\/+$/, "") || "/";
-    const navLinks = document.querySelectorAll("[data-navLink]");
+    const navLinks = document.querySelectorAll<HTMLAnchorElement>("[data-navLink]");
 
     navLinks.forEach((link) => {
         const href = (link.getAttribute("href") || "").replace(/\/+$/, "") || "/";
