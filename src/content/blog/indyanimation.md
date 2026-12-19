@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: Indyanimation
 description: Stop-Motion de Jeff Gurwood
 date: 2011-12-23
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/Indyanimation.jpg
   alt: Stop-Motion de Jeff Gurwood
 vimeo: 31706954
-tags: []
 category: Stop-motion
 categories:
 - animacao

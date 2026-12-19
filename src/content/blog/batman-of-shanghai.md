@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: Batman of Shanghai
 description: Mulher-Gato, Batman e Bane lutam na Shangai dos anos 30
 date: 2012-09-03
@@ -10,7 +9,6 @@ image:
 youtube: IrDiTjsAOFs
 # original video 
 #youtube: dA6KPuUGQz4
-tags: []
 category: Animação 2D
 categories:
 - animacao

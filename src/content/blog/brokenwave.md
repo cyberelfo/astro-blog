@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: BrokenWave
 description: Animação com aquarela de Chris Allen
 date: 2011-12-17
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/BrokenWave.jpg
   alt: Animação com aquarela de Chris Allen
 vimeo: 21968302
-tags: []
 category: Animação 2D
 categories:
 - animacao

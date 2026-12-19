@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: Clearance
 description: Este grupo de agentes secretos tem um dia bem ruim no trabalho
 date: 2012-02-19
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/02.jpg
   alt: Este grupo de agentes secretos tem um dia bem ruim no trabalho
 youtube: UpMCQQ-dqac
-tags: []
 category: Animação 3D
 categories:
 - animacao

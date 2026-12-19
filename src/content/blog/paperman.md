@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: Paperman
 description: Disney consegue perfeita fusão entre animação tradicional e 3D
 date: 2013-01-31
@@ -7,7 +6,6 @@ author: Franklin Amorim
 image:
   src: ../../assets/images/blog/paperman_poster.jpg
   alt: Disney consegue perfeita fusão entre animação tradicional e 3D
-tags: []
 category: Animação 3D
 categories:
 - animacao
@@ -19,11 +17,9 @@ categories:
 - youtube
 - Estados Unidos
 - Walt Disney Animation
-/><a href="http: //www.dailymotion.com/video/xx5d23_paperman-full-animated-short-film-vo-hd_shortfilms"
-target="_blank">Paperman - Full Animated (Short Film) [VO|HD]</a> <i>por <a href="http: //www.dailymotion.com/addictomovie"
 draft: false
 director: "John Kahrs"
-music: "Christophe Beck Direção de arte: Jeff Turley"
+music: "Christophe Beck"
 production: "John Lasseter, Kristina Reed"
 country: "Estados Unidos"
 year: 2012

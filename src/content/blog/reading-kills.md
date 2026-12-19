@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: Reading Kills
 description: Animação de Beto Gomez
 date: 2012-02-07
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/ReadingKills.png
   alt: Animação de Beto Gomez
 vimeo: 33877437
-tags: []
 category: Animação 2D
 categories:
 - anima mundi

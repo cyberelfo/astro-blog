@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: The Pearce Sisters
 description: Um conto  sombrio de amor, solidão, coragem, nudez, violência, tabagismo e xícaras de chá
 date: 2011-11-13
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/Pearce.jpg
   alt: Um conto  sombrio de amor, solidão, coragem, nudez, violência, tabagismo e
 vimeo: 11616547
-tags: []
 category: Animação 2D
 categories:
 - anima mundi
@@ -20,7 +18,9 @@ categories:
 - aardman
 draft: true
 director: "Luis Cook"
-production: "[Aardman Animations](http://www.aardman.com/) Reino Unido, 2007 <http://www.pearcesisters.co.uk"
+production: "[Aardman Animations](http://www.aardman.com/)"
+country: "Reino Unido"
+year: 2007
 website: "http://www.aardman.com"
 ---
 

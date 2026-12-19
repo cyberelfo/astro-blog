@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: Une Histoire Vertebrale
 description: Um homem singular em busca do par perfeito
 date: 2011-12-04
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/UneHistoireVertebrale.jpg
   alt: Um homem singular em busca do par perfeito
 youtube: Pq2hPgSzIwg
-tags: []
 category: Animação 3D
 categories:
 - anima mundi

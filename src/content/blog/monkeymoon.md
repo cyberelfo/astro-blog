@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: MonkeyMoon!
 description: Animação 3D de Eric Villeneuve, Antoine Rouleau e Emmanuel Gatera
 date: 2011-12-19
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/MonkeyMoon.jpg
   alt: Animação 3D de Eric Villeneuve, Antoine Rouleau e Emmanuel Gatera
 vimeo: 33440713
-tags: []
 category: Animação 3D
 categories:
 - animacao

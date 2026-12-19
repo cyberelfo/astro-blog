@@ -1,5 +1,4 @@
 ---
-layout: "../../layouts/BlogPostLayout.astro"
 title: The Lonely Orbit
 description: Premiada animação curta-metragem de ficção científica
 date: 2021-02-14

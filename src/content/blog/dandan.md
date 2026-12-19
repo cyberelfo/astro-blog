@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: DanDan
 description: Um macaco viaja pelo espaço nessa bela animação do coletivo Paf Paf
 date: 2011-12-29
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/dandan.jpg
   alt: Um macaco viaja pelo espaço nessa bela animação do coletivo Paf Paf
 vimeo: 33651441
-tags: []
 category: Animação 3D
 categories:
 - animacao

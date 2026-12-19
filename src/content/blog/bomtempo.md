@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: Bomtempo
 description: Ótima animação brasileira
 date: 2011-09-08
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/033.jpg
   alt: Ótima animação brasileira
 youtube: yT8Int-7I7Q
-tags: []
 category: Animação 2D
 categories:
 - anima mundi 2011

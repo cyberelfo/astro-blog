@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: Mais Valia
 description: Simplicidade e muita bossa nessa animação brasileira
 date: 2011-09-14
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/039.jpg
   alt: Simplicidade e muita bossa nessa animação brasileira
 youtube: zn7ADZRh53I
-tags: []
 category: Animação 2D
 categories:
 - anima mundi

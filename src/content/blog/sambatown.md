@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: Sambatown
 description: Um triângulo amoroso na cidade do carnaval
 date: 2011-10-13
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/Sambatown.jpg
   alt: Um triângulo amoroso na cidade do carnaval
 vimeo: 14679729
-tags: []
 category: Animação 2D
 categories:
 - anima mundi

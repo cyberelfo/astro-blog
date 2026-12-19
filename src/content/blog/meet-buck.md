@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: Meet Buck
 description: Conhecer o sogro pode ser pior do que se imagina
 date: 2011-09-01
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/MeetBuck0.1.jpg
   alt: Conhecer o sogro pode ser pior do que se imagina
 vimeo: 17535548
-tags: []
 category: Animação 3D
 categories:
 - anima mundi 2011

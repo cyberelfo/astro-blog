@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: Carrot Crazy
 description: Dois caçadores fazem de tudo para atrair esse coelho
 date: 2011-12-09
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/rabbit_comp1.jpg
   alt: Dois caçadores fazem de tudo para atrair esse coelho
 vimeo: 27588379
-tags: []
 category: Animação 3D
 categories:
 - animacao

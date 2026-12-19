@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: Lucky Day Forever
 description: No futuro, a loteria pode ser o caminho para uma vida perfeita
 date: 2012-07-12
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/LuckyDayForever.jpeg
   alt: No futuro, a loteria pode ser o caminho para uma vida perfeita
 vimeo: 43199217
-tags: []
 category: Animação 2D
 categories:
 - animacao

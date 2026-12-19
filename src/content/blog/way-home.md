@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: Way Home
 description: Assista a esse persistente besouro e sua longa jornada
 date: 2011-11-29
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/way_home.jpg
   alt: Assista a esse persistente besouro e sua longa jornada
 vimeo: 14660512
-tags: []
 category: Animação 2D
 categories:
 - animacao
@@ -19,7 +17,9 @@ categories:
 draft: false
 director: "Erick Oh"
 music: "Beatweiser"
-production: "[SBA Seoul Animation Center](http://sba.seoul.kr/eng/jsp/business/animation.jsp) Estados Unidos, 2008 <http://www.erickoh.com/way_home.html"
+production: "[SBA Seoul Animation Center](http://sba.seoul.kr/eng/jsp/business/animation.jsp)"
+country: "Estados Unidos"
+year: 2008
 website: "http://sba.seoul.kr/eng/jsp/business/animation.jsp"
 ---
 

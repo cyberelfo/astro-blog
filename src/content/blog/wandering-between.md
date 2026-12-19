@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: Wandering Between...
 description: Animação 2D de Anatoliy Lavrenishyn
 date: 2012-01-03
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/WanderingBetween.jpg
   alt: Animação 2D de Anatoliy Lavrenishyn
 vimeo: 34247908
-tags: []
 category: Animação 3D
 categories:
 - animacao

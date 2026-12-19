@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: A Shadow of Blue
 description: Deslumbrada com uma borboleta esta garotinha vai descobrir um mundo novo de sombras e fantasias
 date: 2012-02-29
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/shadow_of_blue_660.jpg
   alt: Deslumbrada com uma borboleta esta garotinha vai descobrir um mundo novo de
 vimeo: 37665659
-tags: []
 category: Animação 3D
 categories:
 - anima mundi

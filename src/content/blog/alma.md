@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: Alma
 description: Um conto de terror em 3D
 date: 2011-10-30
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/ALMA_04w_640.jpg
   alt: Um conto de terror em 3D
 vimeo: 4749536
-tags: []
 category: Animação 3D
 categories:
 - anima mundi

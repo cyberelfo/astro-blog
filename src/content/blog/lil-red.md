@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: Lil' Red
 description: Chapeuzinho Vermelho com cores fortes e uma ótima trilha sonora
 date: 2012-06-19
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/LilRed.jpg
   alt: Chapeuzinho Vermelho com cores fortes e uma ótima trilha sonora
 vimeo: 44122539
-tags: []
 category: Animação 2D
 categories:
 - animacao

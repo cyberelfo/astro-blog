@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: Happy Life
 description: Uma estranha e deliciosa animação sobre isolamento e felicidade
 date: 2012-06-20
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/Happy-Life.jpg
   alt: Uma estranha e deliciosa animação sobre isolamento e felicidade
 vimeo: 43977985
-tags: []
 category: Animação 2D
 categories:
 - animacao

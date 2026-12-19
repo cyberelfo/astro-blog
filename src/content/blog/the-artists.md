@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: The Artists
 description: Animação 3D de Sean Mullen
 date: 2011-12-20
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/6510834785_2ea9d63bca_z.jpg
   alt: Animação 3D de Sean Mullen
 vimeo: 33670490
-tags: []
 category: Animação 3D
 categories:
 - animacao

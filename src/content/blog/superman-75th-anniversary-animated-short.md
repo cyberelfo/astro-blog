@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: Superman 75th Anniversary Animated Short
 description: Uma retrospectiva da história do Superman
 date: 2013-10-16
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/Superman-75th-Anniversary-Animated-Short-Directed-by-Zack-Snyder-630x335.jpg
   alt: Uma retrospectiva da história do Superman
 youtube: ebXB0lBoaQ0
-tags: []
 category: Animação 2D
 categories:
 - animacao

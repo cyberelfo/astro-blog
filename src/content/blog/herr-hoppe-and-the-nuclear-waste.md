@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: Herr Hoppe and the Nuclear Waste
 description: Um simpático senhor tenta se livrar de um barril de lixo radioativo
 date: 2012-07-16
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/Herr-Hoppe-and-the-Nuclear-Waste.jpeg
   alt: Um simpático senhor tenta se livrar de um barril de lixo radioativo
 youtube: BLeYKkA2V7E
-tags: []
 category: Animação 3D
 categories:
 - anima mundi
@@ -23,7 +21,9 @@ categories:
 draft: false
 director: "Jan Lachauer, Thorsten Löffler Direção técnica: Marcel Reinhard"
 music: "Christina Zenk, Sarah Griffel, Till Moses Kammertöns Som: Martin Kerschbaum, Alexander Zlamal"
-production: "Filmakademie BW Alemanha, 2012 <http://www.hilf-herrn-hoppe.de"
+production: "Filmakademie BW"
+country: "Alemanha"
+year: 2012
 website: "http://www.hilf-herrn-hoppe.de"
 ---
 

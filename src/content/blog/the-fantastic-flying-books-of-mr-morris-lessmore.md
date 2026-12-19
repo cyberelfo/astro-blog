@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: The Fantastic Flying Books of Mr. Morris Lessmore
 description: Animação 3D de William Joyce e Brandon Oldenburg
 date: 2012-01-30
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/FlyingBooks.jpeg
   alt: Animação 3D de William Joyce e Brandon Oldenburg
 youtube: Ad3CMri3hOs
-tags: []
 category: Animação 3D
 categories:
 - animacao

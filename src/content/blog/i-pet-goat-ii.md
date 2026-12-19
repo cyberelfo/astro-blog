@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: I, Pet Goat II
 description: Uma incrível e surreal animação recheada de referências
 date: 2012-06-27
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/PetGoat.jpg
   alt: Uma incrível e surreal animação recheada de referências
 vimeo: 44583147
-tags: []
 category: Animação 3D
 categories:
 - animacao
@@ -19,7 +17,7 @@ categories:
 - Canada
 draft: true
 director: "Louis Lefebvre"
-production: "[Heliofant](http://heliofant.com) Música original \"the Stream\", escrita e executada por"
+production: "[Heliofant](http://heliofant.com)"
 website: "http://heliofant.com"
 ---
 

@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: Style Frames Opening Titles
 description: Criaturas Fantásticas Respondem a um Chamado Misterioso
 date: 2016-11-13
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/styles-opening6.jpg
   alt: Criaturas Fantásticas Respondem a um Chamado Misterioso
 vimeo: 190537820
-tags: []
 category: Animação 3D
 categories:
 - animacao

@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: Elevator Operator
 description: Uma secretária sonha ser ascensorista nesse videoclip com estilo retro
 date: 2011-10-17
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/EO-01-1024x576.jpg
   alt: Uma secretária sonha ser ascensorista nesse videoclip com estilo retro
 youtube: uYmTraX8nVk
-tags: []
 category: Animação 2D
 categories:
 - animacao

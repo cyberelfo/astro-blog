@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: O Anão Que Virou Gigante
 description: Animação brasileira da Marão Filmes sobre o único homem da história a ser clinicamente anão e gigante — uma história real tão improvável quanto extraordinária, premiada no Anima Mundi 2009.
 date: 2011-11-04
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/anao07.jpg
   alt: A improvável, todavia autêntica, história do anão que virou gigante
 youtube: BAXHzuKs-L0
-tags: []
 category: Animação 2D
 categories:
 - anima mundi

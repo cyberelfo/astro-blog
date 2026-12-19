@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: Baltimore Clap
 description: Siga este infeliz camarada em uma aterrorizante viagem através desta fábrica de batidas
 date: 2011-12-01
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/baltimore_clap.jpg
   alt: Siga este infeliz camarada em uma aterrorizante viagem através desta fábrica
 vimeo: 12390409
-tags: []
 category: Animação 2D
 categories:
 - animacao

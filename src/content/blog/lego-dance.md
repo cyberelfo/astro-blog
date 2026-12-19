@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: Lego Dance
 description: Michael Jackson dançando em uma animação com Lego
 date: 2013-04-16
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/Lego-Dance.jpg
   alt: Michael Jackson dançando em uma animação com Lego
 vimeo: 60169112
-tags: []
 category: Animação 2D
 categories:
 - animacao

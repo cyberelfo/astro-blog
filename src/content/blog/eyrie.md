@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: Eyrie
 description: Mesmo contra a sua vontade este garoto fará de tudo para proteger um rebanho de ovelhas
 date: 2012-05-10
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/Eyrie2_640px.jpg
   alt: Mesmo contra a sua vontade este garoto fará de tudo para proteger um rebanho
 vimeo: 27011971
-tags: []
 category: Animação 2D
 categories:
 - animacao

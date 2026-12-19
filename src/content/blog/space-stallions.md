@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: Space Stallions
 description: Uma divertida homenagem aos desenhos dos anos 80
 date: 2012-02-16
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/SpaceStallions_660.jpg
   alt: Uma divertida homenagem aos desenhos dos anos 80
 youtube: 5Otaq2tmNMM
-tags: []
 category: Animação 3D
 categories:
 - animacao

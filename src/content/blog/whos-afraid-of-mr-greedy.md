@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: Who's Afraid of Mr Greedy?
 description: Animação francesa bonita e assutadora
 date: 2011-10-31
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/whos-afraid-of-mr-greedy-1.jpg
   alt: Animação francesa bonita e assutadora
 vimeo: 25679178
-tags: []
 category: Animação 2D
 categories:
 - animacao

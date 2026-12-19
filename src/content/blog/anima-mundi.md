@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: Anima Mundi
 description: Assista aos curtas de 2013 online
 date: 2014-07-22
@@ -7,8 +6,7 @@ author: Franklin Amorim
 image:
   src: ../../assets/images/blog/anima-mundi-2013-programacao.jpg
   alt: Assista aos curtas de 2013 online
-tags: []
-category: anima mundi
+category: Anima Mundi
 categories:
 - anima mundi
 - anima mundi 2013

@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: Have You Seen My Sister Evelyn
 description: Fazendo animação em um vidro embaçado
 date: 2011-10-23
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/Have-You-Seen-My-Sister-Evelyn.png
   alt: Fazendo animação em um vidro embaçado
 youtube: skUK-OlU4H0
-tags: []
 category: Animação 2D
 categories:
 - animacao
@@ -16,9 +14,6 @@ categories:
 - curta
 - video
 - youtube
-heroImage: /images/Have-You-Seen-My-Sister-Evelyn.png
-okvideo: <iframe src="http://www.youtube.com/embed/skUK-OlU4H0?&amp;autohide=1&amp;rel=0&amp;showinfo=0";wmode=transparent"
-  frameborder="0" width="640" height="360"></iframe>
 draft: false
 director: "Hoku Uchiyama - [hokuuchiyama.com](http://hokuuchiyama.com)"
 production: "Erich Lochner, Matt Miller e Adam Bolt"

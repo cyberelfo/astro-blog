@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: Fly
 description: Animação 3D da Aardman Animation
 date: 2011-09-12
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/037.jpg
   alt: Animação 3D da Aardman Animation
 youtube: VkuszoQV5F8
-tags: []
 category: Animação 3D
 categories:
 - anima mundi

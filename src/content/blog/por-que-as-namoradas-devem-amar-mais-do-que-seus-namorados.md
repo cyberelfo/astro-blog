@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: Por que as namoradas devem amar mais do que seus namorados?
 description: "Curta de animação 2D do diretor Iuri Araújo, seleção Anima Mundi 2011: uma análise cômica sobre o desequilíbrio entre o amor dos namorados e o das namoradas nos relacionamentos."
 date: 2011-09-30
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/header02.jpg
   alt: Por que as namoradas devem amar mais do que seus namorados?
 vimeo: 29458655
-tags: []
 category: Animação 2D
 categories:
 - anima mundi

@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: "The Shins : The Rifle's Spiral"
 description: Videoclip mistura circo com stop-motion e animação 2D
 date: 2012-05-15
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/the_shins_new_video_the_rifles_spiral_646.jpg
   alt: Videoclip mistura circo com stop-motion e animação 2D
 vimeo: 41266095
-tags: []
 category: Animação 2D
 categories:
 - animacao
@@ -19,7 +17,7 @@ categories:
 - vimeo
 - Estados Unidos
 draft: true
-director: "[Jamie Caliri](http://www.jamiecaliri.com/) Designer de produção / Co"
+director: "[Jamie Caliri](http://www.jamiecaliri.com/)"
 production: "Elyse Kelly, Susan Bell Diretor de cena: Matthew Manning"
 country: "Estados Unidos"
 year: 2012

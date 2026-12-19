@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: Don't Swim After Lunch
 description: Coisas fantásticas aparecem em uma mesa de cozinha
 date: 2011-11-15
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/DontSwimAfterLunch.jpeg
   alt: Coisas fantásticas aparecem em uma mesa de cozinha
 vimeo: 25568485
-tags: []
 category: Animação 3D
 categories:
 - animacao

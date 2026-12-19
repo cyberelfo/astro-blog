@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: The Saga Of Biorn
 description: Um velho guerreiro viking em busca de passagem para Valhalla
 date: 2011-09-02
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/029.jpg
   alt: Um velho guerreiro viking em busca de passagem para Valhalla
 youtube: lQKlBxf1YKY
-tags: []
 category: Animação 3D
 categories:
 - anima mundi 2011

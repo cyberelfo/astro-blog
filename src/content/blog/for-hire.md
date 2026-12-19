@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: For Hire!
 description: Um dia na vida de um motorista de riquixá na Índia
 date: 2012-06-11
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/ForHire.jpg
   alt: Um dia na vida de um motorista de riquixá na Índia
 vimeo: 43397805
-tags: []
 category: Animação 2D
 categories:
 - animacao

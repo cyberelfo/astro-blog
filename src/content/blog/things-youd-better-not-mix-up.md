@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: Things You’d Better Not Mix Up
 description: Um curta animado por Joost Lieuwma
 date: 2012-10-08
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/thingsyoudbetternotmixup.jpeg
   alt: Um curta animado por Joost Lieuwma
 vimeo: 50148883
-tags: []
 category: Animação 2D
 categories:
 - animacao

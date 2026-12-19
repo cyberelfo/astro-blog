@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: How To Eat Your Apple
 description: Filme independente de animador da Pixar é um saboroso delírio surreal
 date: 2011-10-15
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/HowToEatYourApple.jpg
   alt: Filme independente de animador da Pixar é um saboroso delírio surreal
 vimeo: 29081666
-tags: []
 category: Animação 2D
 categories:
 - anima mundi
@@ -21,7 +19,7 @@ categories:
 - annecy 2012
 - anima mundi 2012
 draft: false
-director: "Erick Oh design de Som: David Ochs, Andrew Vernon Mixagem: Andrew Vernon <http://www.erickoh.com"
+director: "Erick Oh design de Som: David Ochs, Andrew Vernon Mixagem: Andrew Vernon"
 website: "http://www.erickoh.com"
 ---
 

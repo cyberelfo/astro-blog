@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: Plugs
 description: A bizarra estória de um homem lutando para limpar sua casa
 date: 2011-12-03
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/plugs.jpg
   alt: A bizarra estória de um homem lutando para limpar sua casa
 vimeo: 30431722
-tags: []
 category: Animação 2D
 categories:
 - animacao

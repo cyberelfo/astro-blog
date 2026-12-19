@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: ROSA
 description: Uma das mais belas animações do ano é uma mistura perfeita de anime com computação gráfica
 date: 2011-11-11
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/ROSA_PROMO_06.jpg
   alt: Uma das mais belas animações do ano é uma mistura perfeita de anime com computação
 vimeo: 31894179
-tags: []
 category: Animação 3D
 categories:
 - anima mundi
@@ -19,7 +17,9 @@ categories:
 - video
 - vimeo
 draft: false
-production: "Jesús Orellana Espanha, 2011 <http://www.rosamovie.com"
+production: "Jesús Orellana"
+country: "Espanha"
+year: 2011
 website: "http://www.rosamovie.com"
 ---
 

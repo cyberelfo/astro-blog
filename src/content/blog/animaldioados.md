@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: Animaldiçoados
 description: Festival de animação de horror, terror e suspense começa nesse sábado
 date: 2013-09-06
@@ -7,8 +6,7 @@ author: Franklin Amorim
 image:
   src: ../../assets/images/blog/Animaldicoados-2013.jpg
   alt: Festival de animação de horror, terror e suspense começa nesse sábado
-tags: []
-category: festival
+category: Festivais e Especiais
 categories:
 - festival
 draft: false

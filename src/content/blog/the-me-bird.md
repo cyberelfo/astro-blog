@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: The Me Bird
 description: Um poema animado com recortes de papel
 date: 2014-04-08
@@ -8,8 +7,7 @@ image:
   src: ../../assets/images/blog/The-Me-Bird5.jpg
   alt: Um poema animado com recortes de papel
 vimeo: 60763684
-tags: []
-category: anima mundi
+category: Stop-motion
 categories:
 - anima mundi
 - animacao

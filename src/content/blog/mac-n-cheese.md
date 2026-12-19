@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: Mac 'n' Cheese
 description: Uma perseguição alucinante e piscodélica de tirar o fôlego
 date: 2011-10-25
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/MacnCheese.jpg
   alt: Uma perseguição alucinante e piscodélica de tirar o fôlego
 vimeo: 27127177
-tags: []
 category: Animação 3D
 categories:
 - animacao

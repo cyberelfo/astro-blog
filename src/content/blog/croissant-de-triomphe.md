@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: Croissant de Triomphe
 description: Mickey Mouse estreia novo curta da Disney
 date: 2013-04-05
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/Mickey-Mouse-Croissant-de-Triomphe1.jpg
   alt: Mickey Mouse estreia novo curta da Disney
 youtube: WAZRc3zmK9s
-tags: []
 category: Animação 2D
 categories:
 - animacao

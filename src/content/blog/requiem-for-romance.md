@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: Requiem for Romance
 description: O fim de um relacionamento em forma de arte marcial
 date: 2013-09-10
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/RequiemForARomance.jpg
   alt: O fim de um relacionamento em forma de arte marcial
 vimeo: 35699279
-tags: []
 category: Animação 2D
 categories:
 - anima mundi
@@ -21,7 +19,9 @@ categories:
 - anima mundi 2013
 draft: false
 director: "Jonathan Ng"
-production: "Alexandre Dostie Canadá, 2013 <http://jonjonphenomenon.com/2012/requiem-for-romance/> Relacionado"
+production: "Alexandre Dostie"
+country: "Canadá"
+year: 2013
 website: "http://jonjonphenomenon.com/2012/requiem-for-romance"
 ---
 

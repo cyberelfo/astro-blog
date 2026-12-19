@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: Red
 description: Chapeuzinho Vermelho em versão sombria e estilizada
 date: 2012-03-20
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/Red640.jpg
   alt: Chapeuzinho Vermelho em versão sombria e estilizada
 vimeo: 38704159
-tags: []
 category: Animação 2D
 categories:
 - animacao
@@ -18,8 +16,10 @@ categories:
 - vimeo
 - Colômbia
 draft: false
-director: "[Jorge Jaramillo](http://www.jorge-jaramillo.com) &"
-music: "Manuel Borda Colombia, 2012"
+director: "[Jorge Jaramillo](http://www.jorge-jaramillo.com)"
+music: "Manuel Borda"
+country: "Colômbia"
+year: 2012
 website: "http://www.youtube.com/carloguillot"
 ---
 

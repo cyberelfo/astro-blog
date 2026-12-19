@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: Fata Morgana
 description: No meio do deserto este vendedor tenta resistir a tentação de beber a última garrafa de limonada
 date: 2012-07-24
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/fata-morgana.jpeg
   alt: No meio do deserto este vendedor tenta resistir a tentação de beber a última
 vimeo: 34165189
-tags: []
 category: Animação 2D
 categories:
 - anima mundi

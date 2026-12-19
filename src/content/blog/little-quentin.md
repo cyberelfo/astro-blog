@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: Little Quentin
 description: Animação com visual de Film Noir cheia de suspense e mistério
 date: 2012-06-14
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/little-quentin.jpg
   alt: Animação com visual de Film Noir cheia de suspense e mistério
 vimeo: 43387513
-tags: []
 category: Animação 2D
 categories:
 - animacao

@@ -1,5 +1,4 @@
 ---
-layout: "../../layouts/BlogPostLayout.astro"
 title: Scavengers
 description: Animação sci-fi fantástica e surreal que mais tarde inspirou a série da HBO.
 date: 2025-06-17

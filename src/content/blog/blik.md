@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: Blik
 description: A descoberta do primeiro amor nesta linda animação holandesa
 date: 2011-10-12
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/blikStillGroot_02.jpg
   alt: A descoberta do primeiro amor nesta linda animação holandesa
 vimeo: 25475500
-tags: []
 category: Animação 3D
 categories:
 - animacao

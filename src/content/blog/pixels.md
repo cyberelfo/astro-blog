@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: Pixels
 description: Grande vencedor do festival Annecy 2011
 date: 2011-10-11
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/pixels.jpg
   alt: Grande vencedor do festival Annecy 2011
 vimeo: 10829255
-tags: []
 category: Animação 3D
 categories:
 - animacao

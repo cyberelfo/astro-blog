@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: The Scarecrow
 description: Nova animação da Moonbot Studios
 date: 2013-09-23
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/on-the-outside-looking-in.jpg
   alt: Nova animação da Moonbot Studios
 youtube: lUtnas5ScSE
-tags: []
 category: Animação 3D
 categories:
 - animacao

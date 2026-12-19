@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: Europe In 8 Bits
 description: Documentário sobre "chip music" tem bela abertura animada
 date: 2014-04-14
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/Europe-In-8-Bits.png
   alt: Documentário sobre "chip music" tem bela abertura animada
 vimeo: 90556803
-tags: []
 category: Animação 3D
 categories:
 - animacao

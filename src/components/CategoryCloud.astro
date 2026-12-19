@@ -10,23 +10,33 @@ interface Props {
 const { showCount, posts: passedPosts } = Astro.props;
 
 // Use posts passed by the parent when available, avoiding a duplicate getCollection call
-const allPosts = passedPosts ?? await getCollection("blog");
+const allPosts = passedPosts ?? (await getCollection("blog"));
 const formattedPosts = formatBlogPosts(allPosts);
 
-const allCategories = formattedPosts.map((post) => post.data.category.toLowerCase());
+const processedCats = formattedPosts.reduce<Record<string, { label: string; count: number }>>(
+    (acc, post) => {
+        const label = post.data.category.trim();
+        const slug = slugify(label);
+        if (!acc[slug]) {
+            acc[slug] = { label, count: 0 };
+        }
+        acc[slug].count += 1;
+        return acc;
+    },
+    {},
+);
 
-const processedCats = allCategories.reduce<Record<string, number>>((acc, category) => {
-    acc[category] = (acc[category] ?? 0) + 1;
-    return acc;
-}, {});
+const sortedCats = Object.entries(processedCats).sort(
+    ([, a], [, b]) => b.count - a.count || a.label.localeCompare(b.label, "pt-BR"),
+);
 ---
 
 <ul class="categories">
     {
-        Object.entries(processedCats).map(([key, val]) => (
+        sortedCats.map(([slug, { label, count }]) => (
             <li>
-                <a class="badge" href={`/category/${slugify(key)}/`}>
-                    {key} {showCount && `(${val})`}
+                <a class="badge" href={`/category/${slug}/`}>
+                    {label} {showCount && `(${count})`}
                 </a>
             </li>
         ))

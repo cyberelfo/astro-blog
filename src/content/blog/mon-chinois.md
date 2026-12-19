@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: Mon Chinois
 description: Todos os estereótipos orientais em um filme de cinco minutos
 date: 2011-09-26
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/mon_chinois.jpg
   alt: Todos os estereótipos orientais em um filme de cinco minutos
 youtube: 5DHnf8MXiT8
-tags: []
 category: Animação 2D
 categories:
 - anima mundi
@@ -18,7 +16,7 @@ categories:
 - video
 - youtube
 draft: true
-director: "Cédric Villain <http://www.cedric-villain.info/defi12"
+director: "Cédric Villain"
 country: "França"
 year: 2008
 website: "http://www.cedric-villain.info/defi12"

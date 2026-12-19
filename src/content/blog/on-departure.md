@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: On Departure
 description: um viajante solitário em uma jornada melancolica
 date: 2013-07-31
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/gallery_01.jpg
   alt: um viajante solitário em uma jornada melancolica
 vimeo: 68175219
-tags: []
 category: Animação 2D
 categories:
 - animacao

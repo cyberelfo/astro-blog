@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: Passion Ski
 description: Um apaixonado esquiador ansioso por sua próxima descida
 date: 2013-06-16
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/PassionSki.jpg
   alt: Um apaixonado esquiador ansioso por sua próxima descida
 vimeo: 63813986
-tags: []
 category: Animação 3D
 categories:
 - animacao 3D

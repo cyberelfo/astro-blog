@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: Mr. Schwartz, Mr. Hazen & Mr. Horlocker
 description: Confusões e reviravoltas nessa animação alemã
 date: 2011-10-16
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/animationshow404.jpg
   alt: Confusões e reviravoltas nessa animação alemã
 youtube: RyOPWxMUt_A
-tags: []
 category: Animação 2D
 categories:
 - anima mundi

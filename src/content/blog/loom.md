@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: Loom
 description: A luta para fugir de uma teia de aranha nessa animação hiperrealista
 date: 2011-09-15
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/040.jpg
   alt: A luta para fugir de uma teia de aranha nessa animação hiperrealista
 youtube: SqVJdXMOp0I
-tags: []
 category: Animação 3D
 categories:
 - anima mundi

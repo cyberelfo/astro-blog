@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: Cachoeira
 description: Uma animação feita de água
 date: 2014-10-01
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/cachoeira02.jpg
   alt: Uma animação feita de água
 vimeo: 26747671
-tags: []
 category: Stop-motion
 categories:
 - animacao

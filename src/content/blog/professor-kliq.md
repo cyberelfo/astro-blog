@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: Professor Kliq
 description: Plastic and Flashing Lights
 date: 2013-05-29
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/professo_kliq.jpg
   alt: Plastic and Flashing Lights
 vimeo: 65902068
-tags: []
 category: Stop-motion
 categories:
 - animacao

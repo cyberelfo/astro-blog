@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: Little Boat
 description: Um pequeno barco, uma grande jornada
 date: 2011-10-24
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/little_boat2.jpg
   alt: Um pequeno barco, uma grande jornada
 vimeo: 22894261
-tags: []
 category: Animação 2D
 categories:
 - animacao

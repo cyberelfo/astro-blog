@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: SubWars
 description: Uma batalha épica está preste a ocorrer caso você... não dê seu lugar a este velhinho!
 date: 2012-04-27
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/SubWars.jpg
   alt: 'Uma batalha épica está preste a ocorrer caso você... não dê seu lugar a este velhinho!'
 vimeo: 40847329
-tags: []
 category: Animação 2D
 categories:
 - animacao
@@ -18,7 +16,7 @@ categories:
 - vimeo
 - China
 draft: false
-director: "[Sean Soong](http://seansoong.diandian.com) Musica"
+director: "[Sean Soong](http://seansoong.diandian.com)"
 country: "China"
 year: 2012
 website: "http://china-wave.cn"

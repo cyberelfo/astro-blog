@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: The Girl And The Fox
 description: Uma animação assustadoramente bela
 date: 2012-06-15
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/TheGirlAndTheFox.jpg
   alt: Uma animação assustadoramente bela
 vimeo: 43332921
-tags: []
 category: Animação 2D
 categories:
 - animacao
@@ -18,7 +16,9 @@ categories:
 - vimeo
 - Estados Unidos
 draft: true
-director: "Tyler J. Kupferer Estados Unidos, 2011 <http://www.girlandthefox.com"
+director: "Tyler J. Kupferer"
+country: "Estados Unidos"
+year: 2011
 website: "http://www.girlandthefox.com"
 ---
 

@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: Robot Chicken Couch Gag
 description: Abertura dos Simpsons animada pela equipe de Frango Robô
 date: 2013-05-16
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/rb.jpg
   alt: Abertura dos Simpsons animada pela equipe de Frango Robô
 youtube: XNdNLNFZBmk
-tags: []
 category: Stop-motion
 categories:
 - animacao

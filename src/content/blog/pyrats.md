@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: Pyrats
 description: Animação de abertura do Festiva de Annecy 2006
 date: 2011-10-03
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/pyrats_01.jpg
   alt: Animação de abertura do Festiva de Annecy 2006
 youtube: rnod13_Xsf0
-tags: []
 category: Animação 2D
 categories:
 - anima mundi

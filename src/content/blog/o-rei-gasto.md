@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: O Rei Gastão
 description: Animação vencedora do Anima Mundi 2012 - Prêmio Carlos Saldanha
 date: 2012-09-21
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/rei_gastao.jpeg
   alt: Animação vencedora do Anima Mundi 2012 - Prêmio Carlos Saldanha
 youtube: 7FTko7M8FRo
-tags: []
 category: Animação 2D
 categories:
 - anima mundi

@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: Fable
 description: Um homem e uma mulher presos em uma maldição
 date: 2012-07-09
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/fable.jpeg
   alt: Um homem e uma mulher presos em uma maldição
 vimeo: 44050783
-tags: []
 category: Animação 2D
 categories:
 - anima mundi

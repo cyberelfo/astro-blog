@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: "Kagemono: The Shadow Folk"
 description: Uma pequena raposa sai para caçar e encontra algo inesperado
 date: 2012-05-17
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/Kagemono-The-Shadow-Folk_640px.jpg
   alt: Uma pequena raposa sai para caçar e encontra algo inesperado
 vimeo: 41205967
-tags: []
 category: Animação 2D
 categories:
 - animacao

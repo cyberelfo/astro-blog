@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: Monsterbox
 description: Uma animação 3D fofinha para começar bem o dia
 date: 2012-09-24
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/monsterbox.jpeg
   alt: Uma animação 3D fofinha para começar bem o dia
 vimeo: 49224248
-tags: []
 category: Animação 3D
 categories:
 - animacao

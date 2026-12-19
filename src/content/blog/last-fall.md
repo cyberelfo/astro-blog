@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: Last Fall
 description: Um pai decidido a salvar sua filha
 date: 2011-09-09
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/034.jpg
   alt: Um pai decidido a salvar sua filha
 youtube: 65XIy3B80gg
-tags: []
 category: Animação 3D
 categories:
 - anima mundi 2011

@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: Yulia
 description: Presa em um quarto fechado, ela precisa achar um jeito de sair
 date: 2011-12-05
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/yulia.jpg
   alt: Presa em um quarto fechado, ela precisa achar um jeito de sair
 vimeo: 22788359
-tags: []
 category: Animação 3D
 categories:
 - anima mundi
@@ -22,7 +20,9 @@ categories:
 - vimeo
 draft: false
 director: "Antoine Arditti"
-production: "[Metronomic](http://www.metronomic.fr/) França, 2009 <http://www.yulia-themovie.com"
+production: "[Metronomic](http://www.metronomic.fr/)"
+country: "França"
+year: 2009
 website: "http://www.metronomic.fr"
 ---
 

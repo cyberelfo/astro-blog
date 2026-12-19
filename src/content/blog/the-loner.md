@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: The Loner
 description: Solidão e pixel art nesta linda animação coreana
 date: 2011-11-26
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/The-Loner.jpg
   alt: Solidão e pixel art nesta linda animação coreana
 vimeo: 32364450
-tags: []
 category: Animação 2D
 categories:
 - animacao

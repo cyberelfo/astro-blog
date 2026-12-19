@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: All We Ever Wanted Was Everything
 description: Cover da música do MGMT ganha vídeo bacana
 date: 2011-12-02
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/AllWeEverWantedWasEverything.jpg
   alt: Cover da música do MGMT ganha vídeo bacana
 vimeo: 32590845
-tags: []
 category: Animação 2D
 categories:
 - animacao

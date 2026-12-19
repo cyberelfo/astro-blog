@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: Wing
 description: Bela animação 3D de graduação do The Animation Workshop
 date: 2012-02-10
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/wing.png
   alt: Bela animação 3D de graduação do The Animation Workshop
 vimeo: 36276188
-tags: []
 category: Animação 3D
 categories:
 - animacao

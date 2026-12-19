@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: Plato
 description: O mito da caverna de Platão revisitado por esta instigante animação
 date: 2011-11-05
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/plato_660x300.jpg
   alt: O mito da caverna de Platão revisitado por esta instigante animação
 vimeo: 29504730
-tags: []
 category: Animação 2D
 categories:
 - anima mundi

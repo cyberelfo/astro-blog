@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: 12 Drawings a Day
 description: Animacao de Denis Chapon
 date: 2011-12-22
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/12-Drawings-a-Day-Denis-Chapon.jpg
   alt: Animacao de Denis Chapon
 vimeo: 33211636
-tags: []
 category: Animação 2D
 categories:
 - anima mundi

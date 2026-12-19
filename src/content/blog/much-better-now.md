@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: Much Better Now
 description: Um marcador de páginas surfando em ondas de papel
 date: 2012-06-21
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/MuchBetterNow.jpg
   alt: Um marcador de páginas surfando em ondas de papel
 vimeo: 33822223
-tags: []
 category: Stop-motion
 categories:
 - animacao

@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: Love & Theft
 description: Animação 2D de Andreas Hykade
 date: 2011-12-10
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/LoveTheft.jpg
   alt: Animação 2D de Andreas Hykade
 vimeo: 16245334
-tags: []
 category: Animação 2D
 categories:
 - animacao

@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: Kiss
 description: A Love Story - Uma história de amor entre o sol e a lua
 date: 2012-02-13
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/Kiss_660.jpg
   alt: A Love Story - Uma história de amor entre o sol e a lua
 vimeo: 25548481
-tags: []
 category: Animação 3D
 categories:
 - animacao
@@ -18,7 +16,9 @@ categories:
 - Noruega
 draft: false
 director: "Joseph Hodgson & Franck Aubry Animação & Direção de Arte: Joseph Hodgson & Franck Aubry"
-production: "[Racecar](http://www.racecar.no/) Noruega, 2011 <http://kiss.racecar.no"
+production: "[Racecar](http://www.racecar.no/)"
+country: "Noruega"
+year: 2011
 website: "http://www.racecar.no"
 ---
 

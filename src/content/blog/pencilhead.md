@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: PencilHead
 description: Música de Fatboy Slim vira uma viajante animação colagem repleta de referências
 date: 2011-10-27
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/qwaqa-1.jpeg
   alt: Música de Fatboy Slim vira uma viajante animação colagem repleta de referências
 vimeo: 25588544
-tags: []
 category: Animação 2D
 categories:
 - animacao
@@ -17,7 +15,9 @@ categories:
 - video
 - vimeo
 draft: false
-director: "Qwaqa Russia, 2011"
+director: "Qwaqa"
+country: "Rússia"
+year: 2011
 website: "http://pencilhead.me"
 ---
 

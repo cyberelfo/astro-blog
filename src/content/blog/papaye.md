@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: Papaye
 description: Este chef de cozinha descobre que não é tão fácil prepara uma pequena tartaruga
 date: 2012-04-21
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/papaye.jpg
   alt: Este chef de cozinha descobre que não é tão fácil prepara uma pequena tartaruga
 vimeo: 39945517
-tags: []
 category: Animação 3D
 categories:
 - animacao

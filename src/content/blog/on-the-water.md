@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: On The Water
 description: Aprecie o ciclo da vida nesse belo filme holandês
 date: 2011-09-21
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/OnTheWater.jpg
   alt: Aprecie o ciclo da vida nesse belo filme holandês
 vimeo: 13483867
-tags: []
 category: Animação 2D
 categories:
 - anima mundi

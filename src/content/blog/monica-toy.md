@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: Mônica Toy
 description: Chaminé (Especial de Natal)
 date: 2014-12-18

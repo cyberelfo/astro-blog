@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: Oktapodi
 description: "Curta 3D da escola francesa Gobelins indicado ao Oscar 2007: dois polvos apaixonados fogem desesperadamente de um peixeiro numa perseguição frenética pelas ruas da Grécia."
 date: 2011-08-30
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/oktapodi-gobelins.jpg
   alt: Oktapodi
 youtube: uhQu4HqT7y8
-tags: []
 category: Animação 3D
 categories:
 - anima mundi

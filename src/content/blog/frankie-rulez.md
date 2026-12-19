@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: Frankie Rulez!!!
 description: Um alienígena disposto a conquistar o universo
 date: 2012-06-06
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/FrankieRulez.jpg
   alt: Um alienígena disposto a conquistar o universo
 vimeo: 30355648
-tags: []
 category: Animação 3D
 categories:
 - animacao
@@ -18,7 +16,7 @@ categories:
 - vimeo
 - Estados Unidos
 draft: false
-director: "San Charoenchai <http://www.mulletproof.com"
+director: "San Charoenchai"
 country: "Estados Unidos"
 year: 2012
 website: "http://www.mulletproof.com"

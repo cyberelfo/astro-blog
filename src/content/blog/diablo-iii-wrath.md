@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: "Diablo III: Wrath"
 description: Criador de Aeon Flux dirige curta com batalha entre o Céu e o Inferno
 date: 2012-05-21
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/Diablo3wrath_THUMB.jpg
   alt: Criador de Aeon Flux dirige curta com batalha entre o Céu e o Inferno
 youtube: LEAPxgMCEA8
-tags: []
 category: Animação 2D
 categories:
 - animacao

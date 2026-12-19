@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: Festival DIV.A
 description: Diversidade em Animação 2012
 date: 2012-04-22
@@ -8,8 +7,7 @@ image:
   src: ../../assets/images/blog/CARTAZ-DIVA-2012-600px.jpg
   alt: Diversidade em Animação 2012
 youtube: 4zZ40FGb9yw
-tags: []
-category: festival
+category: Festivais e Especiais
 categories:
 - festival
 draft: false

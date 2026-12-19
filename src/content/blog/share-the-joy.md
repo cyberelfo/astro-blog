@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: Share The Joy
 description: Uma mensagem de Natal animada do estúdio SHED
 date: 2011-12-24
@@ -8,8 +7,7 @@ image:
   src: ../../assets/images/blog/ShareTheJoy.jpg
   alt: Uma mensagem de Natal animada do estúdio SHED
 vimeo: 34075855
-tags: []
-category: animacao
+category: Animação 3D
 categories:
 - animacao
 - Annecy

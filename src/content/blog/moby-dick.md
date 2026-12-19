@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: Moby Dick
 description: Bela animação de Alessandro Corrêa é um conto de amor singular
 date: 2012-02-25
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/Moby_Dick_660.jpg
   alt: Bela animação de Alessandro Corrêa é um conto de amor singular
 vimeo: 23672190
-tags: []
 category: Animação 2D
 categories:
 - animacao

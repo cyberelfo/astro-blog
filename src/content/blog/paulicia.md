@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: Paulicéia
 description: Animação em homenagem à Mário de Andrade
 date: 2011-12-15
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/Pauliceia2.jpg
   alt: Animação em homenagem à Mário de Andrade
 vimeo: 30902825
-tags: []
 category: Animação 3D
 categories:
 - animacao

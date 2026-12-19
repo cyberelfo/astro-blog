@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: SketchTravel
 description: Uma pintura em forma de animação que te faz querer chorar de tão linda
 date: 2011-10-26
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/sketchtravel2.jpg
   alt: Uma pintura em forma de animação que te faz querer chorar de tão linda
 vimeo: 30312312
-tags: []
 category: Animação 2D
 categories:
 - animacao

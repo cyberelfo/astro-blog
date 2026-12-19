@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: The Danish Poet
 description: Uma animação sobre amor, desencontros e cabras famintas
 date: 2011-10-01
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/main-danishPoet1.jpg
   alt: Uma animação sobre amor, desencontros e cabras famintas
 youtube: nL1oB-HT7n0
-tags: []
 category: Animação 2D
 categories:
 - anima mundi
@@ -21,7 +19,9 @@ categories:
 - National Film Board of Canada
 draft: true
 director: "Torill Kove"
-production: "Lise Fearnley; Marcy Page Narração: Liv Ullmann [ National Film Board of Canada](http://www.nfb.ca/) Noruega / Canada, 2006 Abaixo a versão original em inglês"
+production: "Lise Fearnley, Marcy Page — [National Film Board of Canada](http://www.nfb.ca/)"
+country: "Noruega / Canadá"
+year: 2006
 website: "http://www.nfb.ca"
 ---
 

@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: Anima Mundi 2012
 description: Saiu a lista dos selecionados para próxima edição do festival
 date: 2012-05-28
@@ -7,8 +6,7 @@ author: Franklin Amorim
 image:
   src: ../../assets/images/blog/anima-mundi-2012.jpg
   alt: Saiu a lista dos selecionados para próxima edição do festival
-tags: []
-category: anima mundi
+category: Anima Mundi
 categories:
 - anima mundi
 - video

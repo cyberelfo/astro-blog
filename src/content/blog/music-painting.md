@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: Music Painting
 description: Música e animação se complementam neste vídeo
 date: 2011-10-14
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/MusicalArt.jpg
   alt: Música e animação se complementam neste vídeo
 youtube: MAY1UoQYMHk
-tags: []
 category: Animação 2D
 categories:
 - animacao
