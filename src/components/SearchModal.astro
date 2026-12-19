@@ -1,9 +1,9 @@
-<dialog id="search-modal">
+<dialog id="search-modal" aria-labelledby="search-modal-title">
     <div class="modal-content">
         <div class="modal-header">
-            <h2>Busca</h2>
-            <button id="close-search-btn" aria-label="Fechar busca" class="close-btn">
-                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <h2 id="search-modal-title">Busca</h2>
+            <button type="button" id="close-search-btn" aria-label="Fechar busca" class="close-btn">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                     <line x1="18" y1="6" x2="6" y2="18"></line>
                     <line x1="6" y1="6" x2="18" y2="18"></line>
                 </svg>
@@ -15,115 +15,169 @@
     </div>
 </dialog>
 
-<script is:inline>
-    let pagefindLoaded = false;
-    let pagefindUI = null;
+<script>
+    declare global {
+        interface Window {
+            PagefindUI?: new (options: Record<string, unknown>) => unknown;
+        }
+    }
 
-    window.loadPagefind = function(callback) {
-        if (pagefindLoaded) {
-            if (callback) callback();
+    let pagefindScriptPromise: Promise<void> | null = null;
+    let activeObserver: MutationObserver | null = null;
+
+    function ensurePagefindStyles() {
+        if (!document.querySelector('link[href="/pagefind/pagefind-ui.css"]')) {
+            const link = document.createElement("link");
+            link.rel = "stylesheet";
+            link.href = "/pagefind/pagefind-ui.css";
+            document.head.appendChild(link);
+        }
+    }
+
+    function loadPagefind(): Promise<void> {
+        ensurePagefindStyles();
+
+        if (typeof window.PagefindUI !== "undefined") {
+            return Promise.resolve();
+        }
+
+        if (!pagefindScriptPromise) {
+            pagefindScriptPromise = new Promise<void>((resolve, reject) => {
+                const script = document.createElement("script");
+                script.src = "/pagefind/pagefind-ui.js";
+                script.onload = () => resolve();
+                script.onerror = () => {
+                    pagefindScriptPromise = null;
+                    reject(new Error("Falha ao carregar o índice de busca."));
+                };
+                document.head.appendChild(script);
+            });
+        }
+
+        return pagefindScriptPromise;
+    }
+
+    function initPagefindContainer(container: HTMLElement) {
+        if (container.dataset.initialized === "true" || typeof window.PagefindUI === "undefined") {
             return;
         }
 
-        // Inject CSS
-        const link = document.createElement('link');
-        link.rel = 'stylesheet';
-        link.href = '/pagefind/pagefind-ui.css';
-        document.head.appendChild(link);
+        container.dataset.initialized = "true";
+        new window.PagefindUI({
+            element: "#search-container",
+            showSubresults: true,
+            showImages: true,
+            translations: {
+                placeholder: "Pesquisar por posts...",
+                clear_search: "Limpar",
+                load_more: "Carregar mais resultados",
+                search_label: "Buscar",
+                filters_label: "Filtros",
+                zero_results: "Nenhum resultado encontrado para '[SEARCH_TERM]'",
+                many_results: "[COUNT] resultados encontrados para '[SEARCH_TERM]'",
+                one_result: "[COUNT] resultado encontrado para '[SEARCH_TERM]'",
+                alt_search: "Nenhum resultado para '[SEARCH_TERM]'. Mostrando resultados para '[ALT_TERM]' no lugar.",
+                search_suggestion: "Nenhum resultado para '[SEARCH_TERM]'. Tente um dos seguintes termos:",
+                searching: "Buscando por '[SEARCH_TERM]'...",
+            },
+        });
 
-        // Inject JS
-        const script = document.createElement('script');
-        script.src = '/pagefind/pagefind-ui.js';
-        script.onload = () => {
-            pagefindLoaded = true;
-            if (callback) callback();
-        };
-        document.head.appendChild(script);
-    };
+        activeObserver?.disconnect();
+        activeObserver = new MutationObserver(() => {
+            container.querySelectorAll(".pagefind-ui__result-thumb:not([data-linked])").forEach((thumb) => {
+                const result = thumb.closest(".pagefind-ui__result");
+                if (!result) return;
+                const link = result.querySelector<HTMLAnchorElement>(".pagefind-ui__result-link");
+                if (!link) return;
 
-    window.initPagefind = function() {
-        if (typeof PagefindUI !== 'undefined' && !pagefindUI) {
-            pagefindUI = new PagefindUI({
-                element: "#search-container",
-                showSubresults: true,
-                showImages: true,
-                translations: {
-                    placeholder: "Pesquisar por posts...",
-                    clear_search: "Limpar",
-                    load_more: "Carregar mais resultados",
-                    search_label: "Buscar",
-                    filters_label: "Filtros",
-                    zero_results: "Nenhum resultado encontrado para '[SEARCH_TERM]'",
-                    many_results: "[COUNT] resultados encontrados para '[SEARCH_TERM]'",
-                    one_result: "[COUNT] resultado encontrado para '[SEARCH_TERM]'",
-                    alt_search: "Nenhum resultado para '[SEARCH_TERM]'. Mostrando resultados para '[ALT_TERM]' no lugar.",
-                    search_suggestion: "Nenhum resultado para '[SEARCH_TERM]'. Tente um dos seguintes termos:",
-                    searching: "Buscando por '[SEARCH_TERM]'..."
-                }
+                const anchor = document.createElement("a");
+                anchor.href = link.href;
+                anchor.tabIndex = -1;
+                anchor.setAttribute("aria-hidden", "true");
+                anchor.style.display = "contents";
+                thumb.parentNode?.insertBefore(anchor, thumb);
+                anchor.appendChild(thumb);
+                thumb.setAttribute("data-linked", "");
             });
+        });
+        activeObserver.observe(container, { childList: true, subtree: true });
+    }
 
-            // Make result thumbnails clickable: Pagefind renders result-thumb as a
-            // plain <div>; we wrap it in an <a> to the same URL as the result title.
-            const container = document.getElementById('search-container');
-            if (container) {
-                const observer = new MutationObserver(() => {
-                    container.querySelectorAll('.pagefind-ui__result-thumb:not([data-linked])').forEach((thumb) => {
-                        const result = thumb.closest('.pagefind-ui__result');
-                        if (!result) return;
-                        const link = result.querySelector('.pagefind-ui__result-link');
-                        if (!link) return;
+    function closeDialog(dialog: HTMLDialogElement) {
+        if (!dialog.open || dialog.classList.contains("fade-out")) return;
 
-                        const anchor = document.createElement('a');
-                        anchor.href = link.href;
-                        anchor.tabIndex = -1; // title link is the accessible target
-                        anchor.setAttribute('aria-hidden', 'true');
-                        anchor.style.display = 'contents'; // no layout impact
-                        thumb.parentNode.insertBefore(anchor, thumb);
-                        anchor.appendChild(thumb);
-                        thumb.setAttribute('data-linked', ''); // mark as processed
-                    });
-                });
-                observer.observe(container, { childList: true, subtree: true });
-            }
-        }
-    };
-
-    // Setup close behaviors
-    const dialog = document.getElementById("search-modal");
-    const closeBtn = document.getElementById("close-search-btn");
-
-    function closeDialog() {
-        dialog.classList.add("fade-out");
-        dialog.addEventListener("animationend", function handler() {
-            dialog.classList.remove("fade-out");
+        if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
             dialog.close();
-            dialog.removeEventListener("animationend", handler);
-        }, { once: true });
+            return;
+        }
+
+        dialog.classList.add("fade-out");
+        let finished = false;
+        const finish = () => {
+            if (finished) return;
+            finished = true;
+            dialog.classList.remove("fade-out");
+            if (dialog.open) dialog.close();
+        };
+
+        dialog.addEventListener("animationend", finish, { once: true });
+        window.setTimeout(finish, 350);
     }
 
-    if (closeBtn && dialog) {
-        closeBtn.addEventListener("click", closeDialog);
+    async function openSearchModal() {
+        const dialog = document.getElementById("search-modal");
+        const container = document.getElementById("search-container");
+        if (!(dialog instanceof HTMLDialogElement) || !container) return;
 
-        // Close when clicking on the backdrop (outside the main content box)
+        if (!dialog.open) {
+            dialog.showModal();
+        }
+
+        try {
+            await loadPagefind();
+            initPagefindContainer(container);
+            const searchInput = dialog.querySelector<HTMLInputElement>(".pagefind-ui__search-input");
+            searchInput?.focus();
+        } catch {
+            container.innerHTML =
+                '<p class="search-error">Índice de busca indisponível no momento. Execute <code>npm run pagefind:dev</code> para gerar o índice localmente.</p>';
+        }
+    }
+
+    function setupSearchModal() {
+        activeObserver?.disconnect();
+        activeObserver = null;
+
+        const dialog = document.getElementById("search-modal");
+        const closeBtn = document.getElementById("close-search-btn");
+        if (!(dialog instanceof HTMLDialogElement) || dialog.dataset.bound === "true") return;
+
+        dialog.dataset.bound = "true";
+
+        closeBtn?.addEventListener("click", () => closeDialog(dialog));
+
+        // Only close when both pointerdown and click happen directly on the backdrop
+        let pointerDownOnBackdrop = false;
+        dialog.addEventListener("pointerdown", (e) => {
+            pointerDownOnBackdrop = e.target === dialog;
+        });
         dialog.addEventListener("click", (e) => {
-            const rect = dialog.getBoundingClientRect();
-            const isInDialog = (
-                e.clientX >= rect.left &&
-                e.clientX <= rect.right &&
-                e.clientY >= rect.top &&
-                e.clientY <= rect.bottom
-            );
-            if (!isInDialog) {
-                closeDialog();
+            if (pointerDownOnBackdrop && e.target === dialog) {
+                closeDialog(dialog);
             }
+            pointerDownOnBackdrop = false;
         });
 
-        // Close on Escape key press with transition
         dialog.addEventListener("cancel", (e) => {
-            e.preventDefault(); // Prevent instant close
-            closeDialog();
+            e.preventDefault();
+            closeDialog(dialog);
         });
     }
+
+    document.addEventListener("astro:page-load", setupSearchModal);
+    document.addEventListener("open-search-modal", () => {
+        void openSearchModal();
+    });
 </script>
 
 <style>
@@ -133,13 +187,13 @@
         -webkit-backdrop-filter: blur(12px);
         border: 1px solid hsla(var(--txt) / 0.08);
         border-radius: var(--radius-md);
-        padding: var(--space-md);
+        padding: 0;
         width: 90%;
         max-width: 650px;
         height: min(80dvh, 600px);
         box-shadow: var(--shadow-lg);
         color: hsl(var(--txt));
-        
+
         /* Reset center placement */
         position: fixed;
         inset: 0;
@@ -151,6 +205,7 @@
         display: flex;
         flex-direction: column;
         height: 100%;
+        padding: var(--space-md);
     }
 
     .modal-header {
@@ -192,7 +247,9 @@
         flex: 1;
         overflow-y: auto;
         padding-inline-end: var(--space-2xs);
-        
+        scrollbar-width: thin;
+        scrollbar-color: hsla(var(--txt) / 0.2) transparent;
+
         /* Custom scrollbar to keep layout elegant */
         &::-webkit-scrollbar {
             width: 6px;
@@ -207,6 +264,13 @@
         &::-webkit-scrollbar-thumb:hover {
             background: hsla(var(--txt) / 0.3);
         }
+    }
+
+    :global(.search-error) {
+        font-family: 'Karla', sans-serif;
+        font-size: var(--fs-sm);
+        color: hsla(var(--txt) / 0.8);
+        padding-block: var(--space-sm);
     }
 
     /* Animations for Open & Close state */

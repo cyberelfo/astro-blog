@@ -11,7 +11,8 @@ Features: static full-text search (Pagefind), premium related posts, dark/light 
 ```
 /
 ├── public/                   # Static assets served as-is
-│   ├── favicon.svg
+│   ├── _headers              # Cloudflare Pages security & cache headers
+│   ├── favicon.ico
 │   ├── robots.txt
 │   └── images/               # Post images
 ├── src/
@@ -19,17 +20,18 @@ Features: static full-text search (Pagefind), premium related posts, dark/light 
 │   ├── components/           # Reusable Astro UI components
 │   │   ├── Nav.astro
 │   │   ├── PostCard.astro
-│   │   ├── PostHeader.astro
+│   │   ├── CreditsBox.astro
+│   │   ├── ShareButtons.astro
 │   │   ├── VideoEmbed.astro  # Shared YouTube/Vimeo embed with oEmbed aspect-ratio fetch
 │   │   ├── CategoryCloud.astro
 │   │   ├── RelatedPosts.astro
 │   │   ├── SearchModal.astro # Pagefind-powered full-text search
 │   │   ├── Seo.astro         # Open Graph, Twitter Card, and JSON-LD tags
 │   │   └── ...
+│   ├── content.config.ts     # Zod schema for the blog collection
 │   ├── content/
-│   │   ├── blog/             # Markdown posts (.md) — one file per post
-│   │   │   └── _template.md  # Starter template (excluded from build by glob)
-│   │   └── content.config.ts # Zod schema for the blog collection
+│   │   └── blog/             # Markdown posts (.md) — one file per post
+│   │       └── _template.md  # Starter template (excluded from build by glob)
 │   ├── data/
 │   │   ├── navData.ts        # Navigation items
 │   │   └── siteData.json     # Site-wide metadata (title, description, GA ID)
@@ -105,7 +107,7 @@ npm run format    # Prettier (prettier-plugin-astro)
 
 ## 📝 Adding a blog post
 
-Create a new Markdown file in `src/content/blog/`. The frontmatter is validated against the schema in [`src/content/content.config.ts`](src/content/content.config.ts). Copy [`_template.md`](src/content/blog/_template.md) as a starting point.
+Create a new Markdown file in `src/content/blog/`. The frontmatter is validated against the schema in [`src/content.config.ts`](src/content.config.ts). Copy [`_template.md`](src/content/blog/_template.md) as a starting point.
 
 ### Required frontmatter fields
 

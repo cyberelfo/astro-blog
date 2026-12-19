@@ -10,42 +10,52 @@ import ShareButtons from "../components/ShareButtons.astro";
 import 'lite-youtube-embed/src/lite-yt-embed.css';
 
 // Content & Util imports
-import { getCollection } from "astro:content";
+import { getCollection, type CollectionEntry } from "astro:content";
 import { slugify, formatDate, formatBlogPosts, getReadingTime } from "../lib/utils";
 
-const { frontmatter, rawContent = "" } = Astro.props;
+interface Props {
+    frontmatter: CollectionEntry<"blog">["data"];
+    rawContent?: string;
+    postId?: string;
+    relatedPosts?: CollectionEntry<"blog">[];
+}
+
+const { frontmatter, rawContent = "", postId, relatedPosts: passedRelatedPosts } = Astro.props;
 const { title, description, date, category, author, image, youtube, vimeo } = frontmatter;
 
 const readingTime = getReadingTime(rawContent);
-const hasVideo = youtube || vimeo;
+const hasVideo = Boolean(youtube || vimeo);
 
-// Fetch and filter related posts
-const allPosts = await getCollection("blog");
-const formattedPosts = formatBlogPosts(allPosts, {
-    sortByDate: true,
-    limit: 0,
-});
+// Use precomputed related posts passed by [...slug].astro to avoid calling getCollection 200+ times
+let relatedPosts = passedRelatedPosts;
+if (!relatedPosts) {
+    const allPosts = await getCollection("blog");
+    const formattedPosts = formatBlogPosts(allPosts, {
+        sortByDate: true,
+        limit: 0,
+    });
 
-// 1. Get posts from the same category (excluding current post)
-const categoryPosts = formattedPosts.filter(
-    (post) =>
-        post.data.category?.toLowerCase() === category?.toLowerCase() &&
-        post.data.title !== title
-);
+    const isCurrentPost = (post: CollectionEntry<"blog">) =>
+        postId ? post.id === postId : post.data.title === title;
 
-// 2. Fallback to other recent posts if less than 3 (excluding current post and category posts)
-let relatedPosts = [...categoryPosts];
-if (relatedPosts.length < 3) {
-    const fallbackPosts = formattedPosts.filter(
+    const categoryPosts = formattedPosts.filter(
         (post) =>
-            post.data.title !== title &&
-            !relatedPosts.some((p) => p.data.title === post.data.title)
+            post.data.category?.toLowerCase() === category?.toLowerCase() &&
+            !isCurrentPost(post),
     );
-    relatedPosts = [...relatedPosts, ...fallbackPosts];
-}
 
-// 3. Limit to 3 posts
-relatedPosts = relatedPosts.slice(0, 3);
+    relatedPosts = [...categoryPosts];
+    if (relatedPosts.length < 3) {
+        const fallbackPosts = formattedPosts.filter(
+            (post) =>
+                !isCurrentPost(post) &&
+                !relatedPosts!.some((p) => p.id === post.id),
+        );
+        relatedPosts = [...relatedPosts, ...fallbackPosts];
+    }
+
+    relatedPosts = relatedPosts.slice(0, 3);
+}
 ---
 
 <MainLayout
@@ -55,7 +65,11 @@ relatedPosts = relatedPosts.slice(0, 3);
     {frontmatter}
     robots={frontmatter.robots}
 >
-    <article class="editorial-post" data-pagefind-filter={`categoria:${category}`}>
+    <article
+        class="editorial-post"
+        data-pagefind-body
+        data-pagefind-filter={`categoria:${category}`}
+    >
         {/* Explicit image hint for Pagefind search results.
             Pagefind reads the first <img> in data-pagefind-body for its thumbnail.
             Posts with a video hero render an <iframe>, not an <img>, so without this
@@ -121,7 +135,6 @@ relatedPosts = relatedPosts.slice(0, 3);
         color: hsl(var(--txt));
         margin: 0;
         padding-bottom: var(--space-2xl);
-        min-height: 100vh;
     }
 
     .editorial-header {
@@ -288,10 +301,11 @@ relatedPosts = relatedPosts.slice(0, 3);
             const playLink = this.querySelector('a');
             if (playLink) {
                 const playBtn = document.createElement('button');
+                playBtn.type = 'button';
                 playBtn.classList.add(...playLink.classList.values());
                 playBtn.setAttribute(
                     'aria-label',
-                    playLink.getAttribute('aria-label')!
+                    playLink.getAttribute('aria-label') || 'Reproduzir vídeo'
                 );
                 playLink.replaceWith(playBtn);
             }
@@ -338,21 +352,30 @@ relatedPosts = relatedPosts.slice(0, 3);
         customElements.define('lite-vimeo', LiteVimeo);
     }
 
-    // Client-side oEmbed thumbnail loader for inline lite-vimeo elements
-    document.querySelectorAll('lite-vimeo').forEach(el => {
-        const htmlEl = el as HTMLElement;
-        if (!htmlEl.style.backgroundImage) {
-            const id = htmlEl.getAttribute('data-id');
-            if (id) {
-                fetch(`https://vimeo.com/api/oembed.json?url=https://vimeo.com/${id}`)
-                    .then(res => res.json())
-                    .then(data => {
-                        if (data.thumbnail_url) {
-                            htmlEl.style.backgroundImage = `url('${data.thumbnail_url}')`;
-                        }
-                    })
-                    .catch(err => console.error('Error fetching Vimeo thumbnail:', err));
+    // Client-side oEmbed thumbnail loader for inline (body) lite-vimeo elements only
+    // (Hero lite-vimeo embeds inside .video-embed-container are handled by VideoEmbed.astro)
+    function loadInlineVimeoThumbnails() {
+        document.querySelectorAll<HTMLElement>('lite-vimeo').forEach((htmlEl) => {
+            if (htmlEl.closest('.video-embed-container') || htmlEl.dataset.thumbLoaded === 'true') {
+                return;
             }
-        }
-    });
+            const bgImage = htmlEl.style.backgroundImage;
+            if (!bgImage) {
+                const id = htmlEl.getAttribute('data-id');
+                if (id) {
+                    htmlEl.dataset.thumbLoaded = 'true';
+                    fetch(`https://vimeo.com/api/oembed.json?url=https://vimeo.com/${encodeURIComponent(id)}`)
+                        .then((res) => (res.ok ? res.json() : null))
+                        .then((data) => {
+                            if (data?.thumbnail_url) {
+                                htmlEl.style.backgroundImage = `url("${data.thumbnail_url}")`;
+                            }
+                        })
+                        .catch((err) => console.error('Error fetching Vimeo thumbnail:', err));
+                }
+            }
+        });
+    }
+
+    document.addEventListener('astro:page-load', loadInlineVimeoThumbnails);
 </script>

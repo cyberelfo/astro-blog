@@ -9,14 +9,26 @@ interface Props {
 }
 
 const { director, music, production, country, year, website } = Astro.props;
-const hasCredits = director || music || production || country || year || website;
+const safeWebsite =
+    website && /^https?:\/\//i.test(website.trim()) ? website.trim() : undefined;
+const hasCredits = Boolean(director || music || production || country || year || safeWebsite);
 
-// Simple markdown link parser
-function renderMarkdownLinks(text: string | undefined) {
+function escapeHtml(text: string): string {
+    return text
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;")
+        .replace(/'/g, "&#39;");
+}
+
+// Safe markdown link parser (escapes raw HTML before turning [label](https://...) into links)
+function renderMarkdownLinks(text: string | undefined): string {
     if (!text) return "";
-    return text.replace(
-        /\[([^\]]+)\]\((https?:\/\/[^\s)]+)\)/g,
-        '<a href="$2" target="_blank" rel="noopener noreferrer" class="credit-link">$1</a>'
+    const escaped = escapeHtml(text);
+    return escaped.replace(
+        /\[([^\]]+)\]\((https?:\/\/[^\s)&"<>]+)\)/g,
+        '<a href="$2" target="_blank" rel="noopener noreferrer" class="credit-link">$1</a>',
     );
 }
 
@@ -73,13 +85,13 @@ if (country && year) {
                             <span class="credit-value" set:html={renderMarkdownLinks(origin)} />
                         </div>
                     )}
-                    {website && (
+                    {safeWebsite && (
                         <div class="credit-item website-item">
                             <span class="credit-label">Website</span>
                             <span class="credit-value">
-                                <a href={website} target="_blank" rel="noopener noreferrer" class="credit-link website-link">
-                                    {website.replace(/^https?:\/\/(?:www\.)?/, '')}
-                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="external-icon">
+                                <a href={safeWebsite} target="_blank" rel="noopener noreferrer" class="credit-link website-link">
+                                    {safeWebsite.replace(/^https?:\/\/(?:www\.)?/, '')}
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="external-icon" aria-hidden="true">
                                         <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
                                         <polyline points="15 3 21 3 21 9"></polyline>
                                         <line x1="10" y1="14" x2="21" y2="3"></line>

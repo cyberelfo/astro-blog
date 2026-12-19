@@ -18,31 +18,33 @@ type JsonLDOptions = JsonLDPost | JsonLDWebsite;
 
 const siteUrl = import.meta.env.SITE || "https://www.cafeetv.com.br";
 
+function safeJsonStringify(data: unknown): string {
+    return JSON.stringify(data, null, 2).replace(/</g, "\\u003c");
+}
+
 export default function jsonLDGenerator({ type, post, url }: JsonLDOptions): string {
     if (type === "post" && post) {
         let videoObject: object | undefined;
         const embedUrl = post.youtube
             ? `https://www.youtube.com/embed/${post.youtube}`
             : post.vimeo
-            ? `https://player.vimeo.com/video/${post.vimeo}`
-            : undefined;
+              ? `https://player.vimeo.com/video/${post.vimeo}`
+              : undefined;
 
         if (embedUrl) {
             videoObject = {
-                "@context": "https://schema.org",
                 "@type": "VideoObject",
                 name: post.title,
                 description: post.description,
                 thumbnailUrl: [new URL(post.image.src, siteUrl).toString()],
                 uploadDate: post.date,
-                embedUrl: embedUrl,
+                embedUrl,
                 ...(post.director ? { director: { "@type": "Person", name: post.director } } : {}),
                 ...(post.author ? { author: { "@type": "Person", name: post.author } } : {}),
             };
         }
 
         const blogPosting = {
-            "@context": "https://schema.org",
             "@type": "BlogPosting",
             mainEntityOfPage: {
                 "@type": "WebPage",
@@ -54,7 +56,7 @@ export default function jsonLDGenerator({ type, post, url }: JsonLDOptions): str
             author: {
                 "@type": "Person",
                 name: post.author,
-                url: new URL(`/author/${slugify(post.author)}`, siteUrl).toString(),
+                url: new URL(`/author/${slugify(post.author)}/`, siteUrl).toString(),
             },
             datePublished: post.date,
             dateModified: post.date,
@@ -93,33 +95,24 @@ export default function jsonLDGenerator({ type, post, url }: JsonLDOptions): str
         }
 
         const breadcrumbList = {
-            "@context": "https://schema.org",
             "@type": "BreadcrumbList",
             itemListElement: breadcrumbItems,
         };
 
-        const scripts = [
-            `<script type="application/ld+json">\n${JSON.stringify(blogPosting, null, 2)}\n</script>`,
-            `<script type="application/ld+json">\n${JSON.stringify(breadcrumbList, null, 2)}\n</script>`,
-        ];
+        const graphPayload = {
+            "@context": "https://schema.org",
+            "@graph": [blogPosting, breadcrumbList],
+        };
 
-        if (videoObject) {
-            scripts.push(`<script type="application/ld+json">\n${JSON.stringify(videoObject, null, 2)}\n</script>`);
-        }
-
-        return scripts.join("\n");
+        return `<script type="application/ld+json">\n${safeJsonStringify(graphPayload)}\n</script>`;
     }
 
     return `<script type="application/ld+json">
-${JSON.stringify(
-    {
-        "@context": "https://schema.org/",
-        "@type": "WebSite",
-        name: siteData.title,
-        url: import.meta.env.SITE,
-    },
-    null,
-    2,
-)}
+${safeJsonStringify({
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    name: siteData.title,
+    url: siteUrl,
+})}
 </script>`;
 }

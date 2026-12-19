@@ -1,22 +1,56 @@
 ---
-import { getCollection, render } from "astro:content";
+import { getCollection, render, type CollectionEntry } from "astro:content";
 import EditorialPostLayout from "../../layouts/EditorialPostLayout.astro";
+import { formatBlogPosts } from "../../lib/utils";
 
 export async function getStaticPaths() {
-    const posts = await getCollection("blog");
-    const publishedPosts = posts.filter((post) => !import.meta.env.PROD || !post.data.draft);
-    return publishedPosts.map((post) => ({
-        params: { slug: post.id },
-        props: { post },
-    }));
+    const allPosts = await getCollection("blog");
+    const publishedPosts = formatBlogPosts(allPosts, {
+        filterOutDrafts: import.meta.env.PROD,
+        filterOutFuturePosts: import.meta.env.PROD,
+        sortByDate: true,
+    });
+
+    // Related posts should always show published, non-future posts
+    const publicRelatedPool = formatBlogPosts(allPosts, {
+        filterOutDrafts: true,
+        filterOutFuturePosts: true,
+        sortByDate: true,
+    });
+
+    return publishedPosts.map((post) => {
+        const categoryPosts = publicRelatedPool.filter(
+            (candidate) =>
+                candidate.id !== post.id &&
+                candidate.data.category?.toLowerCase() === post.data.category?.toLowerCase(),
+        );
+
+        let relatedPosts: CollectionEntry<"blog">[] = [...categoryPosts];
+        if (relatedPosts.length < 3) {
+            const fallbackPosts = publicRelatedPool.filter(
+                (candidate) =>
+                    candidate.id !== post.id &&
+                    !relatedPosts.some((existing) => existing.id === candidate.id),
+            );
+            relatedPosts = [...relatedPosts, ...fallbackPosts];
+        }
+
+        return {
+            params: { slug: post.id },
+            props: { post, relatedPosts: relatedPosts.slice(0, 3) },
+        };
+    });
 }
 
-const { post } = Astro.props;
+const { post, relatedPosts } = Astro.props;
 const { Content } = await render(post);
-
-const Layout = EditorialPostLayout;
 ---
 
-<Layout frontmatter={post.data} rawContent={post.body}>
+<EditorialPostLayout
+    frontmatter={post.data}
+    rawContent={post.body}
+    postId={post.id}
+    {relatedPosts}
+>
     <Content />
-</Layout>
+</EditorialPostLayout>

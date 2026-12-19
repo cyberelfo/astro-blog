@@ -1,10 +1,18 @@
 ---
 // component imports
+import type { CollectionEntry } from "astro:content";
 import { Image } from "astro:assets";
 import { slugify, formatDate } from "../lib/utils";
 import Link from "./Link.astro";
 
-const { frontmatter, url, tagType } = Astro.props;
+interface Props {
+    frontmatter: CollectionEntry<"blog">["data"];
+    url: string;
+    tagType: "h2" | "h3" | "h4";
+    eager?: boolean;
+}
+
+const { frontmatter, url, tagType, eager = false } = Astro.props;
 
 const Tag = tagType;
 
@@ -16,7 +24,16 @@ const { title, description, date, category, author, image } = frontmatter;
         <a href={`/category/${slugify(category)}/`} class="badge">{category}</a>
     </small>
     <a href={url} aria-hidden="true" tabindex="-1">
-        <Image src={image.src} alt="" inferSize loading="lazy" decoding="async" width={400} height={225} />
+        <Image
+            src={image.src}
+            alt=""
+            inferSize
+            loading={eager ? "eager" : "lazy"}
+            fetchpriority={eager ? "high" : undefined}
+            decoding="async"
+            width={400}
+            height={225}
+        />
     </a>
     <div class="content">
         <div>
