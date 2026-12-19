@@ -29,6 +29,14 @@ const hasVideo = Boolean(youtube || vimeo);
 const searchThumb = image?.src
     ? await getImage({ src: image.src, width: 400, format: "webp" })
     : null;
+const vimeoPoster =
+    vimeo && image?.src
+        ? await getImage({
+              src: image.src,
+              width: Math.min(image.src.width, 1210),
+              format: "webp",
+          })
+        : null;
 
 // Use precomputed related posts passed by [...slug].astro to avoid calling getCollection 200+ times
 let relatedPosts = passedRelatedPosts;
@@ -100,7 +108,7 @@ if (!relatedPosts) {
         {
             hasVideo ? (
                 <div class="editorial-media-wrapper">
-                    <VideoEmbed {youtube} {vimeo} />
+                    <VideoEmbed {youtube} {vimeo} poster={vimeoPoster?.src} />
                 </div>
             ) : (
                 image && image.src && (

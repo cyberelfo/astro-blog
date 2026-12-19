@@ -4,9 +4,10 @@ import { YouTube, Vimeo } from "astro-embed";
 interface Props {
     youtube?: string;
     vimeo?: string;
+    poster?: string;
 }
 
-const { youtube, vimeo } = Astro.props;
+const { youtube, vimeo, poster } = Astro.props;
 ---
 
 <div class="video-embed-container" data-youtube={youtube} data-vimeo={vimeo}>
@@ -16,6 +17,7 @@ const { youtube, vimeo } = Astro.props;
                 id={youtube}
                 class="responsive-video"
                 posterQuality="max"
+                playlabel="Reproduzir vídeo"
             />
         )
     }
@@ -23,6 +25,8 @@ const { youtube, vimeo } = Astro.props;
         vimeo && (
             <Vimeo
                 id={vimeo}
+                poster={poster}
+                playlabel="Reproduzir vídeo"
                 class="responsive-video"
                 params="color=f0603f&title=0&byline=0"
             />
@@ -69,7 +73,7 @@ const { youtube, vimeo } = Astro.props;
                     }
                     if (data.thumbnail_url) {
                         const liteVimeo = container.querySelector<HTMLElement>("lite-vimeo");
-                        if (liteVimeo) {
+                        if (liteVimeo && !liteVimeo.style.backgroundImage) {
                             liteVimeo.style.backgroundImage = `url("${data.thumbnail_url}")`;
                             liteVimeo.dataset.thumbLoaded = "true";
                         }
