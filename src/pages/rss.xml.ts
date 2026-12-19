@@ -1,4 +1,5 @@
 import rss from "@astrojs/rss";
+import type { APIContext } from "astro";
 import { getImage } from "astro:assets";
 import { getCollection } from "astro:content";
 import siteData from "../data/siteData.json";
@@ -6,15 +7,16 @@ import { formatBlogPosts } from "../lib/utils";
 
 const RSS_ITEM_LIMIT = 30;
 
-function escapeXmlAttr(value) {
-    return String(value)
+function escapeXmlAttr(value: string): string {
+    return value
         .replace(/&/g, "&amp;")
         .replace(/"/g, "&quot;")
         .replace(/</g, "&lt;")
         .replace(/>/g, "&gt;");
 }
 
-export async function GET(context) {
+export async function GET(context: APIContext) {
+    const site = context.site ?? new URL("https://www.cafeetv.com.br");
     const allPosts = await getCollection("blog");
     const publishedPosts = formatBlogPosts(allPosts, { limit: RSS_ITEM_LIMIT });
 
@@ -30,7 +32,7 @@ export async function GET(context) {
                     width: Math.min(imgMeta.width, 800),
                     format: targetFormat,
                 });
-                const imageUrl = new URL(optimized.src, context.site).toString();
+                const imageUrl = new URL(optimized.src, site).toString();
                 const imageType = targetFormat === "png" ? "image/png" : "image/jpeg";
                 const width = optimized.attributes.width || imgMeta.width;
                 const height = optimized.attributes.height || imgMeta.height;
@@ -50,7 +52,7 @@ export async function GET(context) {
     return rss({
         title: siteData.title,
         description: siteData.description,
-        site: context.site,
+        site,
         xmlns: {
             media: "http://search.yahoo.com/mrss/",
         },

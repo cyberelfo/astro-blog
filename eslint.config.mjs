@@ -1,7 +1,8 @@
+import { defineConfig } from "eslint/config";
 import eslintPluginAstro from "eslint-plugin-astro";
 import tseslint from "typescript-eslint";
 
-export default tseslint.config(
+export default defineConfig(
     // Astro files — use eslint-plugin-astro recommended rules only
     ...eslintPluginAstro.configs.recommended,
 

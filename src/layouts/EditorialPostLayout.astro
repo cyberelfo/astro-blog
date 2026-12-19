@@ -291,10 +291,8 @@ if (!relatedPosts) {
 </style>
 
 <script>
-    import 'lite-youtube-embed';
-
     class LiteVimeo extends HTMLElement {
-        videoId = encodeURIComponent(this.dataset.id!);
+        videoId = encodeURIComponent(this.dataset.id ?? '');
         static preconnected = false;
 
         connectedCallback() {
@@ -358,9 +356,18 @@ if (!relatedPosts) {
         customElements.define('lite-vimeo', LiteVimeo);
     }
 
+    // Lazily load lite-youtube-embed JS only on pages that contain a YouTube embed
+    let youtubeEmbedLoaded = false;
+    function ensureYoutubeEmbed() {
+        if (youtubeEmbedLoaded || !document.querySelector('lite-youtube')) return;
+        youtubeEmbedLoaded = true;
+        void import('lite-youtube-embed');
+    }
+
     // Client-side oEmbed thumbnail loader for inline (body) lite-vimeo elements only
     // (Hero lite-vimeo embeds inside .video-embed-container are handled by VideoEmbed.astro)
     function loadInlineVimeoThumbnails() {
+        ensureYoutubeEmbed();
         document.querySelectorAll<HTMLElement>('lite-vimeo').forEach((htmlEl) => {
             if (htmlEl.closest('.video-embed-container') || htmlEl.dataset.thumbLoaded === 'true') {
                 return;

@@ -15,7 +15,7 @@ const { youtube, vimeo } = Astro.props;
             <YouTube
                 id={youtube}
                 class="responsive-video"
-                posterQuality="maxresdefault"
+                posterQuality="max"
             />
         )
     }
@@ -111,15 +111,6 @@ const { youtube, vimeo } = Astro.props;
         height: 100% !important;
         max-width: 100% !important;
         border: none;
-    }
-
-    .video-embed-container :global(lite-vimeo) :global(.ltv-playbtn) {
-        width: 100% !important;
-        height: 100% !important;
-        background: transparent !important;
-        box-shadow: none !important;
-        border: none !important;
-        display: block !important;
     }
 
     .responsive-video {
