@@ -699,6 +699,10 @@ header {
     box-shadow: var(--shadow-md);
 }
 
+.video-container :is(lite-youtube, lite-vimeo)::after {
+    display: none;
+}
+
 .responsive-video {
     position: absolute;
     top: 0;
