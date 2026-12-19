@@ -64,7 +64,9 @@ const { youtube, vimeo, poster } = Astro.props;
             const youtubeId = container.getAttribute("data-youtube");
 
             if (vimeoId) {
-                const oembedUrl = `https://vimeo.com/api/oembed.json?url=https://vimeo.com/${encodeURIComponent(vimeoId)}&width=1280&height=720`;
+                // Omit `height` so Vimeo returns the video's true native aspect ratio
+                // (passing both width & height forces Vimeo to box-fit to 16:9)
+                const oembedUrl = `https://vimeo.com/api/oembed.json?url=https://vimeo.com/${encodeURIComponent(vimeoId)}&width=1280`;
                 void fetchOEmbed(oembedUrl).then((data) => {
                     if (!data) return;
                     if (data.width && data.height) {
@@ -115,6 +117,11 @@ const { youtube, vimeo, poster } = Astro.props;
         height: 100% !important;
         max-width: 100% !important;
         border: none;
+    }
+
+    .video-embed-container :global(lite-youtube::after),
+    .video-embed-container :global(lite-vimeo::after) {
+        display: none;
     }
 
     .responsive-video {

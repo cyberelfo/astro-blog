@@ -372,7 +372,7 @@ if (!relatedPosts) {
         void import('lite-youtube-embed');
     }
 
-    // Client-side oEmbed thumbnail loader for inline (body) lite-vimeo elements only
+    // Client-side oEmbed thumbnail & aspect-ratio loader for inline (body) lite-vimeo elements only
     // (Hero lite-vimeo embeds inside .video-embed-container are handled by VideoEmbed.astro)
     function loadInlineVimeoThumbnails() {
         ensureYoutubeEmbed();
@@ -380,20 +380,27 @@ if (!relatedPosts) {
             if (htmlEl.closest('.video-embed-container') || htmlEl.dataset.thumbLoaded === 'true') {
                 return;
             }
-            const bgImage = htmlEl.style.backgroundImage;
-            if (!bgImage) {
-                const id = htmlEl.getAttribute('data-id');
-                if (id) {
-                    htmlEl.dataset.thumbLoaded = 'true';
-                    fetch(`https://vimeo.com/api/oembed.json?url=https://vimeo.com/${encodeURIComponent(id)}`)
-                        .then((res) => (res.ok ? res.json() : null))
-                        .then((data) => {
-                            if (data?.thumbnail_url) {
-                                htmlEl.style.backgroundImage = `url("${data.thumbnail_url}")`;
+            const id = htmlEl.getAttribute('data-id');
+            if (id) {
+                htmlEl.dataset.thumbLoaded = 'true';
+                fetch(
+                    `https://vimeo.com/api/oembed.json?url=https://vimeo.com/${encodeURIComponent(id)}&width=1280`,
+                )
+                    .then((res) => (res.ok ? res.json() : null))
+                    .then((data) => {
+                        if (!data) return;
+                        if (data.thumbnail_url && !htmlEl.style.backgroundImage) {
+                            htmlEl.style.backgroundImage = `url("${data.thumbnail_url}")`;
+                        }
+                        if (data.width && data.height) {
+                            const container = htmlEl.closest<HTMLElement>('.video-container');
+                            if (container) {
+                                container.style.aspectRatio = `${data.width} / ${data.height}`;
+                                container.style.height = 'auto';
                             }
-                        })
-                        .catch((err) => console.error('Error fetching Vimeo thumbnail:', err));
-                }
+                        }
+                    })
+                    .catch((err) => console.error('Error fetching Vimeo oEmbed:', err));
             }
         });
     }
