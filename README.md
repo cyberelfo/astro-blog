@@ -166,7 +166,7 @@ Individual post pages display a premium related posts section at the bottom, hig
 
 | Package | Purpose |
 |---|---|
-| [Astro](https://astro.build/) v6 | Static site framework |
+| [Astro](https://astro.build/) v7 | Static site framework |
 | [Pagefind](https://pagefind.app/) | Static full-text search |
 | [astro-embed](https://www.npmjs.com/package/astro-embed) | Optimised YouTube lite embed |
 | [@astrojs/sitemap](https://docs.astro.build/en/guides/integrations-guide/sitemap/) | Auto-generated XML sitemap |
@@ -186,7 +186,7 @@ The site deploys automatically to **Cloudflare Pages** on every push to `main`.
 |---|---|
 | Build command | `npm run build` |
 | Build output directory | `dist` |
-| Node.js version | 22 |
+| Node.js version | 22.12+ |
 
 The [`wrangler.jsonc`](wrangler.jsonc) file configures the Cloudflare project name and serves `dist/` as static assets. The `compatibility_date` should be updated when Cloudflare releases new runtime features you want to adopt.
 
