@@ -5,7 +5,7 @@ description: Animação de Carlos de Carvalho
 date: 2012-01-05
 author: Franklin Amorim
 image:
-  src: /images/DoIHavePower.jpg
+  src: ../../assets/images/blog/DoIHavePower.jpg
   alt: Animação de Carlos de Carvalho
 vimeo: 28826615
 tags: []

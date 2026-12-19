@@ -5,7 +5,7 @@ description: No futuro, a loteria pode ser o caminho para uma vida perfeita
 date: 2012-07-12
 author: Franklin Amorim
 image:
-  src: /images/LuckyDayForever.jpeg
+  src: ../../assets/images/blog/LuckyDayForever.jpeg
   alt: No futuro, a loteria pode ser o caminho para uma vida perfeita
 vimeo: 43199217
 tags: []

@@ -6,12 +6,14 @@ interface JsonLDPost {
     post: CollectionEntry<"blog">["data"];
     type: "post";
     url: URL | string;
+    imageUrl?: string;
 }
 
 interface JsonLDWebsite {
     type: "website";
     url: URL | string;
     post?: undefined;
+    imageUrl?: string;
 }
 
 type JsonLDOptions = JsonLDPost | JsonLDWebsite;
@@ -22,8 +24,10 @@ function safeJsonStringify(data: unknown): string {
     return JSON.stringify(data, null, 2).replace(/</g, "\\u003c");
 }
 
-export default function jsonLDGenerator({ type, post, url }: JsonLDOptions): string {
+export default function jsonLDGenerator({ type, post, url, imageUrl }: JsonLDOptions): string {
     if (type === "post" && post) {
+        const rawImageSrc = typeof post.image.src === "string" ? post.image.src : post.image.src.src;
+        const resolvedImageUrl = imageUrl || new URL(rawImageSrc, siteUrl).toString();
         let videoObject: object | undefined;
         const embedUrl = post.youtube
             ? `https://www.youtube.com/embed/${post.youtube}`
@@ -36,7 +40,7 @@ export default function jsonLDGenerator({ type, post, url }: JsonLDOptions): str
                 "@type": "VideoObject",
                 name: post.title,
                 description: post.description,
-                thumbnailUrl: [new URL(post.image.src, siteUrl).toString()],
+                thumbnailUrl: [resolvedImageUrl],
                 uploadDate: post.date,
                 embedUrl,
                 ...(post.director ? { director: { "@type": "Person", name: post.director } } : {}),
@@ -52,7 +56,7 @@ export default function jsonLDGenerator({ type, post, url }: JsonLDOptions): str
             },
             headline: post.title,
             description: post.description,
-            image: new URL(post.image.src, siteUrl).toString(),
+            image: resolvedImageUrl,
             author: {
                 "@type": "Person",
                 name: post.author,

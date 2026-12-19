@@ -5,7 +5,7 @@ description: Um triângulo amoroso na cidade do carnaval
 date: 2011-10-13
 author: Franklin Amorim
 image:
-  src: /images/Sambatown.jpg
+  src: ../../assets/images/blog/Sambatown.jpg
   alt: Um triângulo amoroso na cidade do carnaval
 vimeo: 14679729
 tags: []

@@ -5,7 +5,7 @@ description: Animação 3D de Moo-hyun Jang
 date: 2011-12-11
 author: Franklin Amorim
 image:
-  src: /images/Alarm.jpg
+  src: ../../assets/images/blog/Alarm.jpg
   alt: Animação 3D de Moo-hyun Jang
 youtube: vN83DfmH9Tw
 tags: []

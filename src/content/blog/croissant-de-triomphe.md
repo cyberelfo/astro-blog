@@ -5,7 +5,7 @@ description: Mickey Mouse estreia novo curta da Disney
 date: 2013-04-05
 author: Franklin Amorim
 image:
-  src: /images/Mickey-Mouse-Croissant-de-Triomphe1.jpg
+  src: ../../assets/images/blog/Mickey-Mouse-Croissant-de-Triomphe1.jpg
   alt: Mickey Mouse estreia novo curta da Disney
 youtube: WAZRc3zmK9s
 tags: []
@@ -20,4 +20,4 @@ categories:
 draft: true
 ---
 
-**Croissant de Triomphe** é o primeiro de uma leva de 19 novos curtas do Mickey que serão lançados no Disney Channel e no site Disney.com. A Disney escolheu Paul Rudish para criar a nova série. Paul é um excelente animador americano formado no CalArts e que ajudou Genndy Tartakovsky a criar séries como o Laboratório de Dexter, As Meninas Super Poderosas, Samurai Jack e Guerra nas Estrelas: As Guerras Clônicas. Ele trabalhou na Hanna-Barbera e depois no Cartoon Network Studios. [![Mickey Mouse Croissant de Triomphe](/images/Mickey-Mouse-Croissant-de-Triomphe1.jpg)](/images/Mickey-Mouse-Croissant-de-Triomphe1.jpg)
+**Croissant de Triomphe** é o primeiro de uma leva de 19 novos curtas do Mickey que serão lançados no Disney Channel e no site Disney.com. A Disney escolheu Paul Rudish para criar a nova série. Paul é um excelente animador americano formado no CalArts e que ajudou Genndy Tartakovsky a criar séries como o Laboratório de Dexter, As Meninas Super Poderosas, Samurai Jack e Guerra nas Estrelas: As Guerras Clônicas. Ele trabalhou na Hanna-Barbera e depois no Cartoon Network Studios. ![Mickey Mouse Croissant de Triomphe](../../assets/images/blog/Mickey-Mouse-Croissant-de-Triomphe1.jpg)

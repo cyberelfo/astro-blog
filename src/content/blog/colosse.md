@@ -5,7 +5,7 @@ description: A Wood Tale - Animação sobre a amizade de um robô de madeira e u
 date: 2012-05-23
 author: Franklin Amorim
 image:
-  src: /images/Colosse.jpg
+  src: ../../assets/images/blog/Colosse.jpg
   alt: A Wood Tale - Animação sobre a amizade de um robô de madeira e um pequeno pássaro
 vimeo: 41986271
 tags: []

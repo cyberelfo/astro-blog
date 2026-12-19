@@ -5,7 +5,7 @@ description: Um homem singular em busca do par perfeito
 date: 2011-12-04
 author: Franklin Amorim
 image:
-  src: /images/UneHistoireVertebrale.jpg
+  src: ../../assets/images/blog/UneHistoireVertebrale.jpg
   alt: Um homem singular em busca do par perfeito
 youtube: Pq2hPgSzIwg
 tags: []

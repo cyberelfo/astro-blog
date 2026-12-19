@@ -5,7 +5,7 @@ description: Trens, maquetes e uma história no estilo Além da Imaginação
 date: 2011-10-28
 author: Franklin Amorim
 image:
-  src: /images/AICP-Southwest-2011-Sponsor-Reel.jpg
+  src: ../../assets/images/blog/AICP-Southwest-2011-Sponsor-Reel.jpg
   alt: Trens, maquetes e uma história no estilo Além da Imaginação
 youtube: KNRbocWYA5M
 tags: []

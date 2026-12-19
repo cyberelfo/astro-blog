@@ -5,7 +5,7 @@ description: Para sobreviver este piloto da Segunda Guerra precisa separar sonho
 date: 2011-11-23
 author: Franklin Amorim
 image:
-  src: /images/YankeeGal.jpg
+  src: ../../assets/images/blog/YankeeGal.jpg
   alt: Para sobreviver este piloto da Segunda Guerra precisa separar sonho de realidade
 youtube: QhAz34IMydM
 tags: []

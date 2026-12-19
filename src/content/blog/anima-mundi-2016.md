@@ -5,7 +5,7 @@ description: Assista online os curtas do festival
 date: 2016-11-21
 author: Franklin Amorim
 image:
-  src: /images/Anima-Mundi-Capa-Facebook-11.png
+  src: ../../assets/images/blog/Anima-Mundi-Capa-Facebook-11.png
   alt: Assista online os curtas do festival
 tags: []
 category: anima mundi
@@ -15,7 +15,7 @@ categories:
 draft: false
 ---
 
-[![Anima Mundi 2016 XL](/images/AnimaMundi2016XL.jpg)](/images/AnimaMundi2016XL.jpg) 
+![Anima Mundi 2016 XL](../../assets/images/blog/AnimaMundi2016XL.jpg) 
 
 O Anima Mundi 2016 foi um grande sucesso. Apesar dos diversos problemas econômicos do país, que afetaram seu tamanho, a 24ª edição do maior festival de animação da América Latina trouxe ao Brasil mais de 400 filmes utilizando as mais diversas técnicas, como computacão gráfica, massinha, stop-motion, aquarela e etc. No total foram exibidas animações de 45 países, incluindo Rússia, Irã, Chile, Moçambique, Japão e Austrália. Fizemos abaixo uma seleção de animações que foram exibidas no festival e que estão disponiveis para assistir online. Divirta-se! 
 

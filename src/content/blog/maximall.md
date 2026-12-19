@@ -5,7 +5,7 @@ description: Um curta de perseguição assustador, bonito e absurdo
 date: 2011-09-22
 author: Franklin Amorim
 image:
-  src: /images/maximall1.jpg
+  src: ../../assets/images/blog/maximall1.jpg
   alt: Um curta de perseguição assustador, bonito e absurdo
 vimeo: 14137276
 tags: []

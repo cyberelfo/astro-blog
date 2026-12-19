@@ -5,7 +5,7 @@ description: Um arqueólogo e seu camelo descobrem o segredo das Pirâmides
 date: 2014-06-04
 author: Franklin Amorim
 image:
-  src: /images/The-Pyramids-of-Egypt-1.jpg
+  src: ../../assets/images/blog/The-Pyramids-of-Egypt-1.jpg
   alt: Um arqueólogo e seu camelo descobrem o segredo das Pirâmides
 youtube: j6PbonHsqW0
 tags: []

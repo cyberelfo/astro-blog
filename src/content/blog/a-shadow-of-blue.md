@@ -5,7 +5,7 @@ description: Deslumbrada com uma borboleta esta garotinha vai descobrir um mundo
 date: 2012-02-29
 author: Franklin Amorim
 image:
-  src: /images/shadow_of_blue_660.jpg
+  src: ../../assets/images/blog/shadow_of_blue_660.jpg
   alt: Deslumbrada com uma borboleta esta garotinha vai descobrir um mundo novo de
 vimeo: 37665659
 tags: []

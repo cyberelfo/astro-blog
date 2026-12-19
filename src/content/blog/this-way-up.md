@@ -5,7 +5,7 @@ description: Um pequeno acidente traz consequências inesperadas a esses dois ag
 date: 2011-10-21
 author: Franklin Amorim
 image:
-  src: /images/ThisWayUp2.jpg
+  src: ../../assets/images/blog/ThisWayUp2.jpg
   alt: Um pequeno acidente traz consequências inesperadas a esses dois agentes funerários
 youtube: aGQBYjrVjZc
 tags: []

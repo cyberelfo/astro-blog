@@ -5,7 +5,7 @@ description: Animação 3D francesa do diretor Fabrice O. Joubert, produzida pel
 date: 2011-08-30
 author: Franklin Amorim
 image:
-  src: /images/french_roast.jpg
+  src: ../../assets/images/blog/french_roast.jpg
   alt: French Roast
 youtube: MXaKWm0vj8o
 tags: []

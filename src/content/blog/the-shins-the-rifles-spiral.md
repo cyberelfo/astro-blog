@@ -5,7 +5,7 @@ description: Videoclip mistura circo com stop-motion e animação 2D
 date: 2012-05-15
 author: Franklin Amorim
 image:
-  src: /images/the_shins_new_video_the_rifles_spiral_646.jpg
+  src: ../../assets/images/blog/the_shins_new_video_the_rifles_spiral_646.jpg
   alt: Videoclip mistura circo com stop-motion e animação 2D
 vimeo: 41266095
 tags: []

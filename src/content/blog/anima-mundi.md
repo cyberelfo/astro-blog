@@ -5,7 +5,7 @@ description: Assista aos curtas de 2013 online
 date: 2014-07-22
 author: Franklin Amorim
 image:
-  src: /images/anima-mundi-2013-programacao.jpg
+  src: ../../assets/images/blog/anima-mundi-2013-programacao.jpg
   alt: Assista aos curtas de 2013 online
 tags: []
 category: anima mundi
@@ -36,7 +36,7 @@ O [Anima Mundi 2014](http://www.animamundi.com.br/festival/festival2014/) começ
 [youtube:vVw9-_ZvQC4]
 
 **Eentje voor onderweg / One for the road** 
-[![Eentje voor onderweg](/images/25146_eentje-voor-onderweg.jpeg)](https://vimeo.com/groups/111759/videos/46436392)
+[![Eentje voor onderweg](../../assets/images/blog/25146_eentje-voor-onderweg.jpeg)](https://vimeo.com/groups/111759/videos/46436392)
 
 **Caldera** 
 [vimeo:62596239]

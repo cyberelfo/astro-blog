@@ -5,7 +5,7 @@ description: Um pastor e suas sagradas ovelhas
 date: 2011-12-07
 author: Franklin Amorim
 image:
-  src: /images/HollySheep.jpg
+  src: ../../assets/images/blog/HollySheep.jpg
   alt: Um pastor e suas sagradas ovelhas
 vimeo: 24474457
 tags: []

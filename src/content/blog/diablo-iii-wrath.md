@@ -5,7 +5,7 @@ description: Criador de Aeon Flux dirige curta com batalha entre o Céu e o Infe
 date: 2012-05-21
 author: Franklin Amorim
 image:
-  src: /images/Diablo3wrath_THUMB.jpg
+  src: ../../assets/images/blog/Diablo3wrath_THUMB.jpg
   alt: Criador de Aeon Flux dirige curta com batalha entre o Céu e o Inferno
 youtube: LEAPxgMCEA8
 tags: []

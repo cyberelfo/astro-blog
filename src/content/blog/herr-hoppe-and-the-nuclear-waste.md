@@ -5,7 +5,7 @@ description: Um simpático senhor tenta se livrar de um barril de lixo radioativ
 date: 2012-07-16
 author: Franklin Amorim
 image:
-  src: /images/Herr-Hoppe-and-the-Nuclear-Waste.jpeg
+  src: ../../assets/images/blog/Herr-Hoppe-and-the-Nuclear-Waste.jpeg
   alt: Um simpático senhor tenta se livrar de um barril de lixo radioativo
 youtube: BLeYKkA2V7E
 tags: []

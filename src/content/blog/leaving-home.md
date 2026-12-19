@@ -5,7 +5,7 @@ description: Animação de Mario Greco
 date: 2011-12-28
 author: Franklin Amorim
 image:
-  src: /images/Leaving-Home.jpg
+  src: ../../assets/images/blog/Leaving-Home.jpg
   alt: Animação de Mario Greco
 vimeo: 18007602
 tags: []

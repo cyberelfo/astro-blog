@@ -5,7 +5,7 @@ description: Um apaixonado esquiador ansioso por sua próxima descida
 date: 2013-06-16
 author: Franklin Amorim
 image:
-  src: /images/PassionSki.jpg
+  src: ../../assets/images/blog/PassionSki.jpg
   alt: Um apaixonado esquiador ansioso por sua próxima descida
 vimeo: 63813986
 tags: []

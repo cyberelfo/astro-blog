@@ -5,7 +5,7 @@ description: O bater de asas de uma borboleta tem conseqüências inesperadas
 date: 2012-09-27
 author: Franklin Amorim
 image:
-  src: /images/butterflyeffect.jpeg
+  src: ../../assets/images/blog/butterflyeffect.jpeg
   alt: O bater de asas de uma borboleta tem conseqüências inesperadas
 vimeo: 48952914
 tags: []

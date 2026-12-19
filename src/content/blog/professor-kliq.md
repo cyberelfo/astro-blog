@@ -5,7 +5,7 @@ description: Plastic and Flashing Lights
 date: 2013-05-29
 author: Franklin Amorim
 image:
-  src: /images/professo_kliq.jpg
+  src: ../../assets/images/blog/professo_kliq.jpg
   alt: Plastic and Flashing Lights
 vimeo: 65902068
 tags: []

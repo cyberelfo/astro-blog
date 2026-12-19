@@ -5,7 +5,7 @@ description: Animação Stop-Motion de Cristobal Leon e Nina Wehrle
 date: 2011-12-14
 author: Franklin Amorim
 image:
-  src: /images/Der-Kleinere-Raum.jpg
+  src: ../../assets/images/blog/Der-Kleinere-Raum.jpg
   alt: Animação Stop-Motion de Cristobal Leon e Nina Wehrle
 vimeo: 22840392
 tags: []

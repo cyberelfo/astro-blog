@@ -5,7 +5,7 @@ description: A Love Story - Uma história de amor entre o sol e a lua
 date: 2012-02-13
 author: Franklin Amorim
 image:
-  src: /images/Kiss_660.jpg
+  src: ../../assets/images/blog/Kiss_660.jpg
   alt: A Love Story - Uma história de amor entre o sol e a lua
 vimeo: 25548481
 tags: []

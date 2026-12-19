@@ -5,7 +5,7 @@ description: Uma pintura animada em 3D que conta os últimos momentos de um velh
 date: 2012-03-05
 author: Franklin Amorim
 image:
-  src: /images/ForTheRemainder.jpg
+  src: ../../assets/images/blog/ForTheRemainder.jpg
   alt: Uma pintura animada em 3D que conta os últimos momentos de um velho gato
 vimeo: 36818561
 tags: []

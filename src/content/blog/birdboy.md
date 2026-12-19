@@ -5,7 +5,7 @@ description: Um conto de fadas denso e sombrio de Alberto Vázquez e Pedro River
 date: 2012-01-10
 author: Franklin Amorim
 image:
-  src: /images/BIRDBOY_Frame06_660.jpg
+  src: ../../assets/images/blog/BIRDBOY_Frame06_660.jpg
   alt: Um conto de fadas denso e sombrio de Alberto Vázquez e Pedro Rivero
 vimeo: 38028071
 tags: []
@@ -30,4 +30,4 @@ website: "http://www.birdboy.net"
 Baseado na graphic novel PSICONAUTAS de Alberto Vázquez.
 
 
-![Birdboy](/images/BIRDBOY_Frame06_660.jpg)
+![Birdboy](../../assets/images/blog/BIRDBOY_Frame06_660.jpg)

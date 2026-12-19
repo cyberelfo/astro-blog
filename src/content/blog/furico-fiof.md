@@ -5,7 +5,7 @@ description: Dois meninos de rua aprontando nas ruas do Rio de Janeiro
 date: 2012-01-18
 author: Franklin Amorim
 image:
-  src: /images/Furico_Fiofo.jpg
+  src: ../../assets/images/blog/Furico_Fiofo.jpg
   alt: Dois meninos de rua aprontando nas ruas do Rio de Janeiro
 youtube: EoiRKsbu3FM
 tags: []

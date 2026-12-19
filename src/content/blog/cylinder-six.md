@@ -5,7 +5,7 @@ description: Bela animação da CalArts sobre espíritos e garotas andando em sc
 date: 2012-05-31
 author: Franklin Amorim
 image:
-  src: /images/CylinderSix.jpg
+  src: ../../assets/images/blog/CylinderSix.jpg
   alt: Bela animação da CalArts sobre espíritos e garotas andando em scooters
 vimeo: 41388397
 tags: []

@@ -5,7 +5,7 @@ description: A inacreditável história de um homem vivendo dentro de um gato
 date: 2012-07-17
 author: Franklin Amorim
 image:
-  src: /images/all-consuming-love-man-in-a-cat.jpeg
+  src: ../../assets/images/blog/all-consuming-love-man-in-a-cat.jpeg
   alt: A inacreditável história de um homem vivendo dentro de um gato
 vimeo: 22510719
 tags: []

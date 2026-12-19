@@ -5,7 +5,7 @@ description: Animação 2D de Anatoliy Lavrenishyn
 date: 2012-01-03
 author: Franklin Amorim
 image:
-  src: /images/WanderingBetween.jpg
+  src: ../../assets/images/blog/WanderingBetween.jpg
   alt: Animação 2D de Anatoliy Lavrenishyn
 vimeo: 34247908
 tags: []

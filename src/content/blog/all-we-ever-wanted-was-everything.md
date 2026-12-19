@@ -5,7 +5,7 @@ description: Cover da música do MGMT ganha vídeo bacana
 date: 2011-12-02
 author: Franklin Amorim
 image:
-  src: /images/AllWeEverWantedWasEverything.jpg
+  src: ../../assets/images/blog/AllWeEverWantedWasEverything.jpg
   alt: Cover da música do MGMT ganha vídeo bacana
 vimeo: 32590845
 tags: []

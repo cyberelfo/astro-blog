@@ -5,7 +5,7 @@ description: Vencedor do Oscar 2011 de animação curta-metragem
 date: 2011-09-28
 author: Franklin Amorim
 image:
-  src: /images/LOST-THING-560x329.png
+  src: ../../assets/images/blog/LOST-THING-560x329.png
   alt: Vencedor do Oscar 2011 de animação curta-metragem
 youtube: wExXAFx6dZQ
 tags: []

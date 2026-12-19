@@ -5,7 +5,7 @@ description: Uma piscina no meio da cidade é o cenário de uma história de amo
 date: 2012-05-29
 author: Franklin Amorim
 image:
-  src: /images/swimming-pool.jpg
+  src: ../../assets/images/blog/swimming-pool.jpg
   alt: Uma piscina no meio da cidade é o cenário de uma história de amor e fantasia
 vimeo: 42326726
 tags: []

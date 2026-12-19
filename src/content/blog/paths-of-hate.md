@@ -5,7 +5,7 @@ description: Vencedor do Anima Mundi 2011 de melhor filme pelo juri profissional
 date: 2011-10-05
 author: Franklin Amorim
 image:
-  src: /images/Paths_of_Hate_13.jpg
+  src: ../../assets/images/blog/Paths_of_Hate_13.jpg
   alt: Vencedor do Anima Mundi 2011 de melhor filme pelo juri profissional
 vimeo: 70633467
 tags: []

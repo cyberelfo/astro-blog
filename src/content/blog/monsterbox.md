@@ -5,7 +5,7 @@ description: Uma animação 3D fofinha para começar bem o dia
 date: 2012-09-24
 author: Franklin Amorim
 image:
-  src: /images/monsterbox.jpeg
+  src: ../../assets/images/blog/monsterbox.jpeg
   alt: Uma animação 3D fofinha para começar bem o dia
 vimeo: 49224248
 tags: []

@@ -5,7 +5,7 @@ description: Um lobo uivante, um momento constrangedor e uma oportunidade perdid
 date: 2012-05-09
 author: Franklin Amorim
 image:
-  src: /images/Rafael-Sommerhalder-Wolves.jpg
+  src: ../../assets/images/blog/Rafael-Sommerhalder-Wolves.jpg
   alt: Um lobo uivante, um momento constrangedor e uma oportunidade perdida. O amor
 vimeo: 6109423
 tags: []

@@ -5,7 +5,7 @@ description: O trio animal mais hardcore da floresta
 date: 2011-09-27
 author: Franklin Amorim
 image:
-  src: /images/B_KJFG_No5_1.jpg
+  src: ../../assets/images/blog/B_KJFG_No5_1.jpg
   alt: O trio animal mais hardcore da floresta
 youtube: a-vSS5S3VqU
 tags: []

@@ -5,7 +5,7 @@ description: Siga este infeliz camarada em uma aterrorizante viagem através des
 date: 2011-12-01
 author: Franklin Amorim
 image:
-  src: /images/baltimore_clap.jpg
+  src: ../../assets/images/blog/baltimore_clap.jpg
   alt: Siga este infeliz camarada em uma aterrorizante viagem através desta fábrica
 vimeo: 12390409
 tags: []
@@ -27,4 +27,4 @@ website: "http://ljudbilden.com"
 Clipe para a música do artista de dubstep [Benga](http://www.bengamusic.com).
 
 
-![Baltimore Clap](/images/baltimore_clap.jpg)
+![Baltimore Clap](../../assets/images/blog/baltimore_clap.jpg)

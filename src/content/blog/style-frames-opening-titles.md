@@ -5,7 +5,7 @@ description: Criaturas Fantásticas Respondem a um Chamado Misterioso
 date: 2016-11-13
 author: Franklin Amorim
 image:
-  src: /images/styles-opening6.jpg
+  src: ../../assets/images/blog/styles-opening6.jpg
   alt: Criaturas Fantásticas Respondem a um Chamado Misterioso
 vimeo: 190537820
 tags: []

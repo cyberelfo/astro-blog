@@ -5,7 +5,7 @@ description: Um resgate dramático está em andamento!
 date: 2012-04-20
 author: Franklin Amorim
 image: {
-  src: "/images/chopchop.jpg",
+  src: "../../assets/images/blog/chopchop.jpg",
   alt: "Chop Chop por Birdbox Studio",
 }
 youtube: If3wzG43PD8

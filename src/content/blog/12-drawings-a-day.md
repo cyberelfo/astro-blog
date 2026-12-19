@@ -5,7 +5,7 @@ description: Animacao de Denis Chapon
 date: 2011-12-22
 author: Franklin Amorim
 image:
-  src: /images/12-Drawings-a-Day-Denis-Chapon.jpg
+  src: ../../assets/images/blog/12-Drawings-a-Day-Denis-Chapon.jpg
   alt: Animacao de Denis Chapon
 vimeo: 33211636
 tags: []

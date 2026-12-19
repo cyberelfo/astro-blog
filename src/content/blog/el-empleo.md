@@ -5,7 +5,7 @@ description: Melancolia e crítica social nessa excelente animação argentina
 date: 2011-10-02
 author: Franklin Amorim
 image:
-  src: /images/el_empleo.png
+  src: ../../assets/images/blog/el_empleo.png
   alt: El Empleo - Melancolia e crítica social nessa excelente animação argentina
 youtube: cxUuU1jwMgM
 category: Animação 2D

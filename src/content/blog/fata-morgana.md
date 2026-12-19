@@ -5,7 +5,7 @@ description: No meio do deserto este vendedor tenta resistir a tentação de beb
 date: 2012-07-24
 author: Franklin Amorim
 image:
-  src: /images/fata-morgana.jpeg
+  src: ../../assets/images/blog/fata-morgana.jpeg
   alt: No meio do deserto este vendedor tenta resistir a tentação de beber a última
 vimeo: 34165189
 tags: []

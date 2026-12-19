@@ -5,7 +5,7 @@ description: Animação de Patrick Doyon
 date: 2012-01-06
 author: Franklin Amorim
 image:
-  src: /images/Sunday.jpg
+  src: ../../assets/images/blog/Sunday.jpg
   alt: Animação de Patrick Doyon
 tags: []
 category: Animação 2D

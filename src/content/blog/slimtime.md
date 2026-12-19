@@ -5,7 +5,7 @@ description: Estilosa animação 3D francesa com visual futurista-retrô
 date: 2011-09-13
 author: Franklin Amorim
 image:
-  src: /images/038.jpg
+  src: ../../assets/images/blog/038.jpg
   alt: Estilosa animação 3D francesa com visual futurista-retrô
 youtube: 4ZYVogCYsdA
 tags: []

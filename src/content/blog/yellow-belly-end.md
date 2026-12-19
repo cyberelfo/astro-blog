@@ -5,7 +5,7 @@ description: Animação surreal usa técnica de rotoscopia e muitas metáforas
 date: 2012-04-17
 author: Franklin Amorim
 image:
-  src: /images/Philip-Bacon-Yellow-Belly-End-British-Animation-Awards.jpg
+  src: ../../assets/images/blog/Philip-Bacon-Yellow-Belly-End-British-Animation-Awards.jpg
   alt: Animação surreal usa técnica de rotoscopia e muitas metáforas
 vimeo: 37101515
 tags: []

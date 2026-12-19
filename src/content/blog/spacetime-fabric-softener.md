@@ -5,7 +5,7 @@ description: Uma aventura interestelar, musical, linda e relaxante
 date: 2013-06-28
 author: Franklin Amorim
 image:
-  src: /images/profsoap.jpg
+  src: ../../assets/images/blog/profsoap.jpg
   alt: Uma aventura interestelar, musical, linda e relaxante
 vimeo: 66903521
 tags: []

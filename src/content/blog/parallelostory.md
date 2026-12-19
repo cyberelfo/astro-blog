@@ -5,7 +5,7 @@ description: Animação viajante de Kelly Meador & Daniel Elwing
 date: 2012-01-13
 author: Franklin Amorim
 image:
-  src: /images/Parallelostory.jpg
+  src: ../../assets/images/blog/Parallelostory.jpg
   alt: Animação viajante de Kelly Meador & Daniel Elwing
 vimeo: 4143170
 tags: []

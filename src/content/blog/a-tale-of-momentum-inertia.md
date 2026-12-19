@@ -5,7 +5,7 @@ description: Um gigante de pedra tenta evitar a destruição de uma cidade
 date: 2014-10-18
 author: Franklin Amorim
 image:
-  src: /images/A-Tale-of-Momentum-Inertia-1200x520.jpg
+  src: ../../assets/images/blog/A-Tale-of-Momentum-Inertia-1200x520.jpg
   alt: Um gigante de pedra tenta evitar a destruição de uma cidade
 vimeo: 105788896
 tags: []

@@ -5,7 +5,7 @@ description: Chapeuzinho Vermelho com cores fortes e uma ótima trilha sonora
 date: 2012-06-19
 author: Franklin Amorim
 image:
-  src: /images/LilRed.jpg
+  src: ../../assets/images/blog/LilRed.jpg
   alt: Chapeuzinho Vermelho com cores fortes e uma ótima trilha sonora
 vimeo: 44122539
 tags: []

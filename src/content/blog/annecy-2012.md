@@ -5,7 +5,7 @@ description: Assista as vinhetas da Gobelins para o festival
 date: 2012-06-13
 author: Franklin Amorim
 image:
-  src: /images/Annecy2012.jpg
+  src: ../../assets/images/blog/Annecy2012.jpg
   alt: Assista as vinhetas da Gobelins para o festival
 tags: []
 category: Annecy

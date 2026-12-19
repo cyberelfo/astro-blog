@@ -5,7 +5,7 @@ description: Presa em um quarto fechado, ela precisa achar um jeito de sair
 date: 2011-12-05
 author: Franklin Amorim
 image:
-  src: /images/yulia.jpg
+  src: ../../assets/images/blog/yulia.jpg
   alt: Presa em um quarto fechado, ela precisa achar um jeito de sair
 vimeo: 22788359
 tags: []

@@ -5,7 +5,7 @@ description: Um marcador de páginas surfando em ondas de papel
 date: 2012-06-21
 author: Franklin Amorim
 image:
-  src: /images/MuchBetterNow.jpg
+  src: ../../assets/images/blog/MuchBetterNow.jpg
   alt: Um marcador de páginas surfando em ondas de papel
 vimeo: 33822223
 tags: []

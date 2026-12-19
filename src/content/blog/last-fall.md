@@ -5,7 +5,7 @@ description: Um pai decidido a salvar sua filha
 date: 2011-09-09
 author: Franklin Amorim
 image:
-  src: /images/034.jpg
+  src: ../../assets/images/blog/034.jpg
   alt: Um pai decidido a salvar sua filha
 youtube: 65XIy3B80gg
 tags: []

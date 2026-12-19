@@ -5,7 +5,7 @@ description: Uma animação assustadoramente bela
 date: 2012-06-15
 author: Franklin Amorim
 image:
-  src: /images/TheGirlAndTheFox.jpg
+  src: ../../assets/images/blog/TheGirlAndTheFox.jpg
   alt: Uma animação assustadoramente bela
 vimeo: 43332921
 tags: []

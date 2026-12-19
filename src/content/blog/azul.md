@@ -5,7 +5,7 @@ description: Qual segredo esconde esta ilha misteriosa?
 date: 2013-09-02
 author: Franklin Amorim
 image:
-  src: /images/AZUL_KAK_1.jpg
+  src: ../../assets/images/blog/AZUL_KAK_1.jpg
   alt: Qual segredo esconde esta ilha misteriosa?
 vimeo: 70764352
 tags: []
@@ -35,4 +35,4 @@ Making of:
 
 [vimeo:71840581]
 
-![Azul](/images/AZUL_KAK_1.jpg)
+![Azul](../../assets/images/blog/AZUL_KAK_1.jpg)

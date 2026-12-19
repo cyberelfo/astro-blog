@@ -5,7 +5,7 @@ description: Animação de Hampa Studio
 date: 2012-02-12
 author: Franklin Amorim
 image:
-  src: /images/UsaElCoco_660.jpg
+  src: ../../assets/images/blog/UsaElCoco_660.jpg
   alt: Animação de Hampa Studio
 vimeo: 31503903
 tags: []

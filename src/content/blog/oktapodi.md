@@ -5,7 +5,7 @@ description: "Curta 3D da escola francesa Gobelins indicado ao Oscar 2007: dois 
 date: 2011-08-30
 author: Franklin Amorim
 image:
-  src: /images/oktapodi-gobelins.jpg
+  src: ../../assets/images/blog/oktapodi-gobelins.jpg
   alt: Oktapodi
 youtube: uhQu4HqT7y8
 tags: []

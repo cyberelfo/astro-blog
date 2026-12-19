@@ -5,7 +5,7 @@ description: Um rapaz passa os dias de cabeça para baixo, até que um dia algo 
 date: 2012-06-29
 author: Franklin Amorim
 image:
-  src: /images/Reverso.jpg
+  src: ../../assets/images/blog/Reverso.jpg
   alt: Um rapaz passa os dias de cabeça para baixo, até que um dia algo muda
 vimeo: 44644179
 tags: []

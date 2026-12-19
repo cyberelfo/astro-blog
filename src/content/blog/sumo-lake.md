@@ -5,7 +5,7 @@ description: Uma inusitada versão de O Lago dos Cisnes com lutadores de sumô
 date: 2011-11-01
 author: Franklin Amorim
 image:
-  src: /images/SumoLake_still01.jpg
+  src: ../../assets/images/blog/SumoLake_still01.jpg
   alt: Uma inusitada versão de O Lago dos Cisnes com lutadores de sumô
 vimeo: 22835484
 tags: []

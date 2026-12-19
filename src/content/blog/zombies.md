@@ -5,7 +5,7 @@ description: Durante o apocalipse zumbi, um grupo de animais luta para salvar um
 date: 2012-07-11
 author: Franklin Amorim
 image:
-  src: /images/Zombies.jpeg
+  src: ../../assets/images/blog/Zombies.jpeg
   alt: Durante o apocalipse zumbi, um grupo de animais luta para salvar uma garotinha
 youtube: LDJIvWGYIho
 tags: []

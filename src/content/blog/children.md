@@ -5,7 +5,7 @@ description: Em um mundo de educação massificada, como uma criança pode mante
 date: 2011-11-25
 author: Franklin Amorim
 image:
-  src: /images/children.jpg
+  src: ../../assets/images/blog/children.jpg
   alt: 'Em um mundo de educação massificada, como uma criança pode manter sua individualidade? '
 youtube: BE4oz2u6OHY
 tags: []

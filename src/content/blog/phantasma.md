@@ -5,7 +5,7 @@ description: Nova animação de Alessandro Corrêa é um deleite visual
 date: 2012-06-18
 author: Franklin Amorim
 image:
-  src: /images/phantasma.jpg
+  src: ../../assets/images/blog/phantasma.jpg
   alt: Nova animação de Alessandro Corrêa é um deleite visual
 vimeo: 44115943
 tags: []

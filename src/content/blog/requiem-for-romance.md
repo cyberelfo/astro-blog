@@ -5,7 +5,7 @@ description: O fim de um relacionamento em forma de arte marcial
 date: 2013-09-10
 author: Franklin Amorim
 image:
-  src: /images/RequiemForARomance.jpg
+  src: ../../assets/images/blog/RequiemForARomance.jpg
   alt: O fim de um relacionamento em forma de arte marcial
 vimeo: 35699279
 tags: []
@@ -25,4 +25,4 @@ production: "Alexandre Dostie Canadá, 2013 <http://jonjonphenomenon.com/2012/re
 website: "http://jonjonphenomenon.com/2012/requiem-for-romance"
 ---
 
-**Requiem For Romance** é uma história inspirada em filmes de kung fu & na animação da Xangai dos anos 50, onde uma conversa telefônica sobre o fim de um namoro secreto acontece enquanto um tango de artes marciais fornece o pano de fundo visual.  [![Requiem For Romance 1](/images/RFR_BoardFormat001_ForWeb.jpg)](/images/RFR_BoardFormat001_ForWeb.jpg) [![Requiem For Romance 2](/images/RFR_BoardFormat006_ForWeb.jpg)](/images/RFR_BoardFormat006_ForWeb.jpg) [![Requiem For Romance 3](/images/RFR_BoardFormat007_ForWeb.jpg)](/images/RFR_BoardFormat007_ForWeb.jpg) [![Requiem For Romance 4](/images/RFR_BoardFormat019_ForWeb.jpg)](/images/RFR_BoardFormat019_ForWeb.jpg) [![Requiem For Romance 5](/images/RFR_BoardFormat020_ForWeb.jpg)](/images/RFR_BoardFormat020_ForWeb.jpg)
+**Requiem For Romance** é uma história inspirada em filmes de kung fu & na animação da Xangai dos anos 50, onde uma conversa telefônica sobre o fim de um namoro secreto acontece enquanto um tango de artes marciais fornece o pano de fundo visual.  ![Requiem For Romance 1](../../assets/images/blog/RFR_BoardFormat001_ForWeb.jpg) ![Requiem For Romance 2](../../assets/images/blog/RFR_BoardFormat006_ForWeb.jpg) ![Requiem For Romance 3](../../assets/images/blog/RFR_BoardFormat007_ForWeb.jpg) ![Requiem For Romance 4](../../assets/images/blog/RFR_BoardFormat019_ForWeb.jpg) ![Requiem For Romance 5](../../assets/images/blog/RFR_BoardFormat020_ForWeb.jpg)

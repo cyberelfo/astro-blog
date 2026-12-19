@@ -5,7 +5,7 @@ description: Uma animação francesa sobre o primeiro amor e desenhos que ganham
 date: 2011-11-24
 author: Franklin Amorim
 image:
-  src: /images/gary_cut.jpg
+  src: ../../assets/images/blog/gary_cut.jpg
   alt: Uma animação francesa sobre o primeiro amor e desenhos que ganham vida
 vimeo: 3270158
 tags: []

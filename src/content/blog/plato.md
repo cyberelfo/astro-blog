@@ -5,7 +5,7 @@ description: O mito da caverna de Platão revisitado por esta instigante animaç
 date: 2011-11-05
 author: Franklin Amorim
 image:
-  src: /images/plato_660x300.jpg
+  src: ../../assets/images/blog/plato_660x300.jpg
   alt: O mito da caverna de Platão revisitado por esta instigante animação
 vimeo: 29504730
 tags: []

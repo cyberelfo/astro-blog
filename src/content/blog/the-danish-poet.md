@@ -5,7 +5,7 @@ description: Uma animação sobre amor, desencontros e cabras famintas
 date: 2011-10-01
 author: Franklin Amorim
 image:
-  src: /images/main-danishPoet1.jpg
+  src: ../../assets/images/blog/main-danishPoet1.jpg
   alt: Uma animação sobre amor, desencontros e cabras famintas
 youtube: nL1oB-HT7n0
 tags: []

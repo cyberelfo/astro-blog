@@ -5,7 +5,7 @@ description: Animação 3D de Eric Villeneuve, Antoine Rouleau e Emmanuel Gatera
 date: 2011-12-19
 author: Franklin Amorim
 image:
-  src: /images/MonkeyMoon.jpg
+  src: ../../assets/images/blog/MonkeyMoon.jpg
   alt: Animação 3D de Eric Villeneuve, Antoine Rouleau e Emmanuel Gatera
 vimeo: 33440713
 tags: []

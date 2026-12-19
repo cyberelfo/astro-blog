@@ -5,7 +5,7 @@ description: Mais um excelente curta de estudante da CalArts
 date: 2012-12-29
 author: Franklin Amorim
 image:
-  src: /images/The-Renter_002.jpg
+  src: ../../assets/images/blog/The-Renter_002.jpg
   alt: Mais um excelente curta de estudante da CalArts
 vimeo: 49349299
 tags: []

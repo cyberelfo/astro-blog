@@ -5,7 +5,7 @@ description: Juan Pablo Zaramella conta uma história fantástica usando pixilat
 date: 2012-04-04
 author: Franklin Amorim
 image:
-  src: /images/luminaris_660.jpg
+  src: ../../assets/images/blog/luminaris_660.jpg
   alt: Juan Pablo Zaramella conta uma história fantástica usando pixilation no seu
 vimeo: 24051768
 tags: []

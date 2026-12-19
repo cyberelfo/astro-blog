@@ -5,7 +5,7 @@ description: Comercial animado para companhia telefonica italiana
 date: 2012-06-25
 author: Franklin Amorim
 image:
-  src: /images/TISparkle.jpg
+  src: ../../assets/images/blog/TISparkle.jpg
   alt: Comercial animado para companhia telefonica italiana
 vimeo: 44034946
 tags: []

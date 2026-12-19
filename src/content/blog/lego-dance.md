@@ -5,7 +5,7 @@ description: Michael Jackson dançando em uma animação com Lego
 date: 2013-04-16
 author: Franklin Amorim
 image:
-  src: /images/Lego-Dance.jpg
+  src: ../../assets/images/blog/Lego-Dance.jpg
   alt: Michael Jackson dançando em uma animação com Lego
 vimeo: 60169112
 tags: []

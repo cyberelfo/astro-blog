@@ -5,7 +5,7 @@ description: Este chef de cozinha descobre que não é tão fácil prepara uma p
 date: 2012-04-21
 author: Franklin Amorim
 image:
-  src: /images/papaye.jpg
+  src: ../../assets/images/blog/papaye.jpg
   alt: Este chef de cozinha descobre que não é tão fácil prepara uma pequena tartaruga
 vimeo: 39945517
 tags: []

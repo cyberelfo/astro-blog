@@ -5,7 +5,7 @@ description: Um conto de terror em 3D
 date: 2011-10-30
 author: Franklin Amorim
 image:
-  src: /images/ALMA_04w_640.jpg
+  src: ../../assets/images/blog/ALMA_04w_640.jpg
   alt: Um conto de terror em 3D
 vimeo: 4749536
 tags: []

@@ -5,7 +5,7 @@ description: "Animação japonesa vencedora do Oscar 2009: um velho constrói an
 date: 2011-08-30
 author: Franklin Amorim
 image:
-  src: /images/024.jpg
+  src: ../../assets/images/blog/024.jpg
   alt: La Maison en Petits Cubes
 vimeo: 12422039
 tags: []

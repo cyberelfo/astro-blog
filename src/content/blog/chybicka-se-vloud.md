@@ -5,7 +5,7 @@ description: "Animação tcheca premiada com o Juri Popular Anima Mundi 2011: e 
 date: 2011-09-03
 author: Franklin Amorim
 image:
-  src: /images/030.jpg
+  src: ../../assets/images/blog/030.jpg
   alt: Chybicka Se Vloudí
 youtube: OdodpJB4HfM
 tags: []

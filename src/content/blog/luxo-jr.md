@@ -5,7 +5,7 @@ description: Primeiro filme da Pixar é nossa homenagem à Steve Jobs
 date: 2011-10-06
 author: Franklin Amorim
 image:
-  src: /images/LuxoJr.jpg
+  src: ../../assets/images/blog/LuxoJr.jpg
   alt: Primeiro filme da Pixar é nossa homenagem à Steve Jobs
 youtube: 46mcpqOVN08
 tags: []
@@ -19,4 +19,4 @@ categories:
 draft: true
 ---
 
-"Em 1986 a Pixar Studios produziu seu primeiro filme. Este é o motivo pelo qual temos uma luminária no nosso logo." Este também foi o ano em que Steve Jobs comprou a empresa de ninguém menos que George Lucas, mudando radicalmente o futuro da industria de cinema e animação. Descanse em paz, Steve. [![](/images/610SteveJobsPasses_2.jpg)](/images/610SteveJobsPasses_2.jpg)
+"Em 1986 a Pixar Studios produziu seu primeiro filme. Este é o motivo pelo qual temos uma luminária no nosso logo." Este também foi o ano em que Steve Jobs comprou a empresa de ninguém menos que George Lucas, mudando radicalmente o futuro da industria de cinema e animação. Descanse em paz, Steve. ![](../../assets/images/blog/610SteveJobsPasses_2.jpg)

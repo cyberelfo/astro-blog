@@ -5,7 +5,7 @@ description: Em um metrô assustador, uma criança tenta lutar contra seus medos
 date: 2011-10-20
 author: Franklin Amorim
 image:
-  src: /images/HaiPuka.jpg
+  src: ../../assets/images/blog/HaiPuka.jpg
   alt: Em um metrô assustador, uma criança tenta lutar contra seus medos
 vimeo: 12898669
 tags: []

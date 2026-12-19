@@ -5,7 +5,7 @@ description: Um grupo de soldados alienígenas se prepara para entrar em batalha
 date: 2012-02-21
 author: Franklin Amorim
 image:
-  src: /images/234042110_640.jpg
+  src: ../../assets/images/blog/234042110_640.jpg
   alt: Um grupo de soldados alienígenas se prepara para entrar em batalha
 vimeo: 34374715
 tags: []

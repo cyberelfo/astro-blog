@@ -5,7 +5,7 @@ description: Cuidado com quem você convida pra jogar bola
 date: 2013-04-29
 author: Franklin Amorim
 image:
-  src: /images/everythingicansee-580x326.jpg
+  src: ../../assets/images/blog/everythingicansee-580x326.jpg
   alt: Cuidado com quem você convida pra jogar bola
 tags: []
 vimeo: 63823593

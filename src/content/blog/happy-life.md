@@ -5,7 +5,7 @@ description: Uma estranha e deliciosa animação sobre isolamento e felicidade
 date: 2012-06-20
 author: Franklin Amorim
 image:
-  src: /images/Happy-Life.jpg
+  src: ../../assets/images/blog/Happy-Life.jpg
   alt: Uma estranha e deliciosa animação sobre isolamento e felicidade
 vimeo: 43977985
 tags: []

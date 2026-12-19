@@ -5,7 +5,7 @@ description: Um homem obsessivo desenha linhas por todo seu apartamento
 date: 2012-05-11
 author: Franklin Amorim
 image:
-  src: /images/Drawing-The-Line_640px.jpg
+  src: ../../assets/images/blog/Drawing-The-Line_640px.jpg
   alt: Um homem obsessivo desenha linhas por todo seu apartamento
 tags: []
 category: Animação 2D

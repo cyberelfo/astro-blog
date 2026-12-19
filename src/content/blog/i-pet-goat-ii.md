@@ -5,7 +5,7 @@ description: Uma incrível e surreal animação recheada de referências
 date: 2012-06-27
 author: Franklin Amorim
 image:
-  src: /images/PetGoat.jpg
+  src: ../../assets/images/blog/PetGoat.jpg
   alt: Uma incrível e surreal animação recheada de referências
 vimeo: 44583147
 tags: []

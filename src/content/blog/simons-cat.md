@@ -5,7 +5,7 @@ description: Um gato pra lá de animado e bagunceiro que virou um sucesso na int
 date: 2012-05-07
 author: Franklin Amorim
 image:
-  src: /images/SimonsCat.jpeg
+  src: ../../assets/images/blog/SimonsCat.jpeg
   alt: Um gato pra lá de animado e bagunceiro que virou um sucesso na internet!
 youtube: I1qHVVbYG8Y
 tags: []

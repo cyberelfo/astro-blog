@@ -5,7 +5,7 @@ description: "O Café & TV e o festival DIV.A - Diversidade em Animação sortei
 date: 2012-04-30
 author: Franklin Amorim
 image:
-  src: /images/DIVA2012_670px.jpg
+  src: ../../assets/images/blog/DIVA2012_670px.jpg
   alt: 'Promoção DIV.A + Café & TV: ganhe convites para a noite de abertura!'
 tags: []
 category: promoção

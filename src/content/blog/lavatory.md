@@ -5,7 +5,7 @@ description: Lovestory - Mesmo um banheiro público pode ser o cenário de uma s
 date: 2011-10-04
 author: Franklin Amorim
 image:
-  src: /images/Lavatory-Lovestory.jpg
+  src: ../../assets/images/blog/Lavatory-Lovestory.jpg
   alt: Lovestory - Mesmo um banheiro público pode ser o cenário de uma singela história
 youtube: ajLrFugsdMw
 tags: []

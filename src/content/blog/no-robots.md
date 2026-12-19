@@ -5,7 +5,7 @@ description: Animação de Kimberly Knoll e Yunghan Chang
 date: 2012-01-25
 author: Franklin Amorim
 image:
-  src: /images/NoRobots.jpg
+  src: ../../assets/images/blog/NoRobots.jpg
   alt: Animação de Kimberly Knoll e Yunghan Chang
 vimeo: 23017365
 tags: []

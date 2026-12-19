@@ -5,7 +5,7 @@ description: Linda animação feita apenas com recortes de papel
 date: 2012-02-24
 author: Franklin Amorim
 image:
-  src: /images/253121531_640.jpg
+  src: ../../assets/images/blog/253121531_640.jpg
   alt: Linda animação feita apenas com recortes de papel
 vimeo: 36873964
 tags: []

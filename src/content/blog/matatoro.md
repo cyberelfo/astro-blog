@@ -5,7 +5,7 @@ description: O mundo hermético das touradas e seu público, reinventado e reint
 date: 2011-11-06
 author: Franklin Amorim
 image:
-  src: /images/matatoro.jpg
+  src: ../../assets/images/blog/matatoro.jpg
   alt: O mundo hermético das touradas e seu público, reinventado e reinterpretado
 vimeo: 13487624
 tags: []

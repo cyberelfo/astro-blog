@@ -5,7 +5,7 @@ description: Estamos todos conectados
 date: 2011-09-25
 author: Franklin Amorim
 image:
-  src: /images/caixa_01.jpg
+  src: ../../assets/images/blog/caixa_01.jpg
   alt: Estamos todos conectados
 vimeo: 13588459
 tags: []

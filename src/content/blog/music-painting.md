@@ -5,7 +5,7 @@ description: Música e animação se complementam neste vídeo
 date: 2011-10-14
 author: Franklin Amorim
 image:
-  src: /images/MusicalArt.jpg
+  src: ../../assets/images/blog/MusicalArt.jpg
   alt: Música e animação se complementam neste vídeo
 youtube: MAY1UoQYMHk
 tags: []

@@ -5,7 +5,7 @@ description: Uma animação sobre lobos, ovelhas, primeiro emprego e a amizade n
 date: 2012-05-08
 author: Franklin Amorim
 image:
-  src: /images/friendsheep.jpg
+  src: ../../assets/images/blog/friendsheep.jpg
   alt: Uma animação sobre lobos, ovelhas, primeiro emprego e a amizade no ambiente
 vimeo: 33776370
 tags: []

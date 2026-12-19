@@ -5,7 +5,7 @@ description: Sonhos e pesadelos se misturam neste belo curta de Tyler Carter
 date: 2012-02-17
 author: Franklin Amorim
 image:
-  src: /images/252764435_640.jpg
+  src: ../../assets/images/blog/252764435_640.jpg
   alt: Sonhos e pesadelos se misturam neste belo curta de Tyler Carter
 vimeo: 36833415
 tags: []

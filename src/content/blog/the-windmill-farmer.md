@@ -5,7 +5,7 @@ description: Um fazendeiro e sua peculiar plantação de moinhos de vento
 date: 2011-11-09
 author: Franklin Amorim
 image:
-  src: /images/still_the_windmill_farmer_01.jpg
+  src: ../../assets/images/blog/still_the_windmill_farmer_01.jpg
   alt: Um fazendeiro e sua peculiar plantação de moinhos de vento
 youtube: 0nd9OuX7Bd4
 tags: []

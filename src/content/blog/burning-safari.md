@@ -5,7 +5,7 @@ description: Curta de animação 3D dirigido por Florent de La Taille, produzido
 date: 2011-08-30
 author: Franklin Amorim
 image:
-  src: /images/13101546_6401.jpg
+  src: ../../assets/images/blog/13101546_6401.jpg
   alt: Burning Safari
 vimeo: 4782353
 tags: []

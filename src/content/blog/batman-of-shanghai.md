@@ -5,7 +5,7 @@ description: Mulher-Gato, Batman e Bane lutam na Shangai dos anos 30
 date: 2012-09-03
 author: Franklin Amorim
 image:
-  src: /images/shanghai-catwoman2.jpeg
+  src: ../../assets/images/blog/shanghai-catwoman2.jpeg
   alt: Mulher-Gato, Batman e Bane lutam na Shangai dos anos 30
 youtube: IrDiTjsAOFs
 # original video 

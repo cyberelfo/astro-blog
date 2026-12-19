@@ -5,7 +5,7 @@ description: A amizade de um cachorro com seu rabo.
 date: 2013-06-24
 author: Franklin Amorim
 image:
-  src: /images/MyHappyEnd3_300.jpg
+  src: ../../assets/images/blog/MyHappyEnd3_300.jpg
   alt: A amizade de um cachorro com seu rabo.
 vimeo: 67554203
 tags: []

@@ -5,7 +5,7 @@ description: Dois astronautas, um burraco negro e muito mistério nessa ficção
 date: 2012-06-22
 author: Franklin Amorim
 image:
-  src: /images/TheEidolon.jpg
+  src: ../../assets/images/blog/TheEidolon.jpg
   alt: Dois astronautas, um burraco negro e muito mistério nessa ficção científica
 vimeo: 40676110
 tags: []

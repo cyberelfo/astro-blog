@@ -5,7 +5,7 @@ description: Bela homenagem à Pollock com muito Jazz
 date: 2011-09-11
 author: Franklin Amorim
 image:
-  src: /images/036.jpg
+  src: ../../assets/images/blog/036.jpg
   alt: Bela homenagem à Pollock com muito Jazz
 youtube: 0Rbs8OvB_QI
 tags: []

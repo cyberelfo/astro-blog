@@ -5,7 +5,7 @@ description: Uma pintura em forma de animação que te faz querer chorar de tão
 date: 2011-10-26
 author: Franklin Amorim
 image:
-  src: /images/sketchtravel2.jpg
+  src: ../../assets/images/blog/sketchtravel2.jpg
   alt: Uma pintura em forma de animação que te faz querer chorar de tão linda
 vimeo: 30312312
 tags: []

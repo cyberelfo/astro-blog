@@ -5,7 +5,7 @@ description: Animação 3D de Sean Mullen
 date: 2011-12-20
 author: Franklin Amorim
 image:
-  src: /images/6510834785_2ea9d63bca_z.jpg
+  src: ../../assets/images/blog/6510834785_2ea9d63bca_z.jpg
   alt: Animação 3D de Sean Mullen
 vimeo: 33670490
 tags: []

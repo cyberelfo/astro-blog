@@ -5,7 +5,7 @@ description: um viajante solitário em uma jornada melancolica
 date: 2013-07-31
 author: Franklin Amorim
 image:
-  src: /images/gallery_01.jpg
+  src: ../../assets/images/blog/gallery_01.jpg
   alt: um viajante solitário em uma jornada melancolica
 vimeo: 68175219
 tags: []

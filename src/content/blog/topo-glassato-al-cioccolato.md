@@ -5,7 +5,7 @@ description: Animação experimental de Donato Sansone
 date: 2011-12-26
 author: Franklin Amorim
 image:
-  src: /images/topo_glassato.jpg
+  src: ../../assets/images/blog/topo_glassato.jpg
   alt: Animação experimental de Donato Sansone
 vimeo: 33237459
 tags: []

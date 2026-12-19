@@ -5,7 +5,7 @@ description: Mistura de animação 3D com 2D parece um conto de fadas moderno...
 date: 2012-05-22
 author: Franklin Amorim
 image:
-  src: /images/moving_pictures.jpg
+  src: ../../assets/images/blog/moving_pictures.jpg
   alt: Mistura de animação 3D com 2D parece um conto de fadas moderno... ou não?
 vimeo: 27110799
 tags: []

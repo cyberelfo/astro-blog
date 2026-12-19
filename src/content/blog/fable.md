@@ -5,7 +5,7 @@ description: Um homem e uma mulher presos em uma maldição
 date: 2012-07-09
 author: Franklin Amorim
 image:
-  src: /images/fable.jpeg
+  src: ../../assets/images/blog/fable.jpeg
   alt: Um homem e uma mulher presos em uma maldição
 vimeo: 44050783
 tags: []

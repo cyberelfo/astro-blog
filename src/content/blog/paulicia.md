@@ -5,7 +5,7 @@ description: Animação em homenagem à Mário de Andrade
 date: 2011-12-15
 author: Franklin Amorim
 image:
-  src: /images/Pauliceia2.jpg
+  src: ../../assets/images/blog/Pauliceia2.jpg
   alt: Animação em homenagem à Mário de Andrade
 vimeo: 30902825
 tags: []

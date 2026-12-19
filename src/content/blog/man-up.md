@@ -5,7 +5,7 @@ description: Animação de Ed Barrett
 date: 2012-01-04
 author: Franklin Amorim
 image:
-  src: /images/ManUp.jpg
+  src: ../../assets/images/blog/ManUp.jpg
   alt: Animação de Ed Barrett
 vimeo: 30845684
 tags: []

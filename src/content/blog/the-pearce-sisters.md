@@ -5,7 +5,7 @@ description: Um conto  sombrio de amor, solidão, coragem, nudez, violência, ta
 date: 2011-11-13
 author: Franklin Amorim
 image:
-  src: /images/Pearce.jpg
+  src: ../../assets/images/blog/Pearce.jpg
   alt: Um conto  sombrio de amor, solidão, coragem, nudez, violência, tabagismo e
 vimeo: 11616547
 tags: []

@@ -5,7 +5,7 @@ description: Divertida animação 2D do Studio Ronda
 date: 2011-12-16
 author: Franklin Amorim
 image:
-  src: /images/DominoParty.jpg
+  src: ../../assets/images/blog/DominoParty.jpg
   alt: Divertida animação 2D do Studio Ronda
 vimeo: 33683303
 tags: []

@@ -5,7 +5,7 @@ description: Curta de animação 3D produzido por Alexis Fradier, Julien Regnard
 date: 2013-05-25
 author: Franklin Amorim
 image:
-  src: /images/lanuitdelours_3_2011.png
+  src: ../../assets/images/blog/lanuitdelours_3_2011.png
   alt: La Nuit de l’Ours
 vimeo: 12796900
 tags: []

@@ -5,7 +5,7 @@ description: Abertura dos Simpsons animada pela equipe de Frango Robô
 date: 2013-05-16
 author: Franklin Amorim
 image:
-  src: /images/rb.jpg
+  src: ../../assets/images/blog/rb.jpg
   alt: Abertura dos Simpsons animada pela equipe de Frango Robô
 youtube: XNdNLNFZBmk
 tags: []

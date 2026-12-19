@@ -5,7 +5,7 @@ description: Música de Fatboy Slim vira uma viajante animação colagem repleta
 date: 2011-10-27
 author: Franklin Amorim
 image:
-  src: /images/qwaqa-1.jpeg
+  src: ../../assets/images/blog/qwaqa-1.jpeg
   alt: Música de Fatboy Slim vira uma viajante animação colagem repleta de referências
 vimeo: 25588544
 tags: []

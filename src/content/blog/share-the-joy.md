@@ -5,7 +5,7 @@ description: Uma mensagem de Natal animada do estúdio SHED
 date: 2011-12-24
 author: Franklin Amorim
 image:
-  src: /images/ShareTheJoy.jpg
+  src: ../../assets/images/blog/ShareTheJoy.jpg
   alt: Uma mensagem de Natal animada do estúdio SHED
 vimeo: 34075855
 tags: []

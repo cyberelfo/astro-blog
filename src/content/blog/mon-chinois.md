@@ -5,7 +5,7 @@ description: Todos os estereótipos orientais em um filme de cinco minutos
 date: 2011-09-26
 author: Franklin Amorim
 image:
-  src: /images/mon_chinois.jpg
+  src: ../../assets/images/blog/mon_chinois.jpg
   alt: Todos os estereótipos orientais em um filme de cinco minutos
 youtube: 5DHnf8MXiT8
 tags: []
