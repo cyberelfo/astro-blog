@@ -24,7 +24,7 @@ const blogCollection = defineCollection({
         production: z.string().optional(),
         country: z.string().optional(),
         year: z.union([z.number(), z.string()]).optional(),
-        website: z.string().optional(),
+        website: z.string().url().optional(),
     }),
 });
 

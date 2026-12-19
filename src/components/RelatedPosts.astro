@@ -12,7 +12,7 @@ const { relatedPosts } = Astro.props;
 
 {
     relatedPosts.length > 0 && (
-        <aside aria-label="Posts relacionados" class="related-posts-section">
+        <aside aria-label="Posts relacionados" class="related-posts-section" data-pagefind-ignore>
             <h2 class="h3 related-heading">Posts Relacionados</h2>
             <div class="related-grid">
                 {relatedPosts.map((post) => {
@@ -21,10 +21,10 @@ const { relatedPosts } = Astro.props;
                     return (
                         <article class="post-card">
                             {image?.src && (
-                                <a href={url} class="card-image-link" tabindex="-1">
+                                <a href={url} class="card-image-link" tabindex="-1" aria-hidden="true">
                                     <Image
                                         src={image.src}
-                                        alt={image.alt || ""}
+                                        alt=""
                                         class="card-thumbnail"
                                         width={400}
                                         height={225}
@@ -60,9 +60,8 @@ const { relatedPosts } = Astro.props;
         padding-top: var(--space-lg);
         border-top: 1px solid hsla(var(--txt) / 0.1);
         width: 100%;
-        /* Override global styles applied by [aria-label="Posts relacionados"] */
-        text-align: left !important;
-        display: block !important;
+        text-align: left;
+        display: block;
     }
     
     .related-heading {

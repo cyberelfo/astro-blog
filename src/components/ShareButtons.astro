@@ -16,7 +16,7 @@ const twitterUrl = `https://twitter.com/intent/tweet?text=${shareText}&url=${enc
 const blueskyUrl = `https://bsky.app/intent/compose?text=${shareText}%20${encodedUrl}`;
 ---
 
-<div class="share-buttons-wrapper">
+<div class="share-buttons-wrapper" data-pagefind-ignore>
     <span class="share-label">Compartilhar:</span>
     <div class="share-buttons">
         <a
@@ -47,7 +47,7 @@ const blueskyUrl = `https://bsky.app/intent/compose?text=${shareText}%20${encode
             aria-label="Compartilhar no Bluesky"
             title="Compartilhar no Bluesky"
         >
-            <Icon name="tabler:share" class="share-icon" />
+            <Icon name="tabler:brand-bluesky" class="share-icon" aria-hidden="true" />
         </a>
         <button
             type="button"
@@ -57,32 +57,50 @@ const blueskyUrl = `https://bsky.app/intent/compose?text=${shareText}%20${encode
             aria-label="Copiar link do artigo"
             title="Copiar link"
         >
-            <Icon name="tabler:copy" class="share-icon copy-icon" />
-            <Icon name="tabler:check" class="share-icon check-icon hidden" />
+            <Icon name="tabler:copy" class="share-icon copy-icon" aria-hidden="true" />
+            <Icon name="tabler:check" class="share-icon check-icon hidden" aria-hidden="true" />
         </button>
     </div>
+    <span id="copy-link-status" class="sr-only" role="status" aria-live="polite"></span>
 </div>
 
 <script>
-    const copyBtn = document.getElementById("copy-link-btn");
-    copyBtn?.addEventListener("click", async () => {
-        const url = copyBtn.getAttribute("data-url") || window.location.href;
-        try {
-            await navigator.clipboard.writeText(url);
-            const copyIcon = copyBtn.querySelector(".copy-icon");
-            const checkIcon = copyBtn.querySelector(".check-icon");
+    function initShareButtons() {
+        const copyBtn = document.getElementById("copy-link-btn");
+        const statusEl = document.getElementById("copy-link-status");
+        if (!copyBtn || copyBtn.dataset.bound === "true") return;
 
-            copyIcon?.classList.add("hidden");
-            checkIcon?.classList.remove("hidden");
+        copyBtn.dataset.bound = "true";
+        let resetTimer: number | undefined;
 
-            setTimeout(() => {
-                copyIcon?.classList.remove("hidden");
-                checkIcon?.classList.add("hidden");
-            }, 2000);
-        } catch (err) {
-            console.error("Failed to copy link", err);
-        }
-    });
+        copyBtn.addEventListener("click", async () => {
+            const url = copyBtn.getAttribute("data-url") || window.location.href;
+            try {
+                await navigator.clipboard.writeText(url);
+                const copyIcon = copyBtn.querySelector(".copy-icon");
+                const checkIcon = copyBtn.querySelector(".check-icon");
+
+                copyIcon?.classList.add("hidden");
+                checkIcon?.classList.remove("hidden");
+                if (statusEl) {
+                    statusEl.textContent = "Link copiado para a área de transferência.";
+                }
+
+                window.clearTimeout(resetTimer);
+                resetTimer = window.setTimeout(() => {
+                    copyIcon?.classList.remove("hidden");
+                    checkIcon?.classList.add("hidden");
+                    if (statusEl) {
+                        statusEl.textContent = "";
+                    }
+                }, 2000);
+            } catch (err) {
+                console.error("Failed to copy link", err);
+            }
+        });
+    }
+
+    document.addEventListener("astro:page-load", initShareButtons);
 </script>
 
 <style>

@@ -28,22 +28,24 @@ export async function getStaticPaths() {
     });
 }
 
-const { author } = Astro.params;
 const { posts, authorName } = Astro.props;
+const pageTitle = `${authorName} | Café & TV`;
+const pageDescription = `${posts.length} post${posts.length !== 1 ? "s" : ""} de ${authorName} no Café & TV.`;
 ---
 
-<MainLayout title={authorName}>
+<MainLayout title={pageTitle} description={pageDescription}>
     <section class="container" aria-label={`Posts de ${authorName}`}>
         <h1 class="h1">
-            Posts by <span>{authorName}</span>
+            Posts de <span>{authorName}</span>
         </h1>
         <div class="post-container">
             {
-                posts.map((post) => (
+                posts.map((post, index) => (
                     <PostCard
                         frontmatter={post.data}
                         url={`/blog/${post.id}/`}
                         tagType="h2"
+                        eager={index < 3}
                     />
                 ))
             }

@@ -31,61 +31,63 @@ const { youtube, vimeo } = Astro.props;
 </div>
 
 <script>
-    function setupVideoEmbeds() {
-        // 1. Fetch missing Vimeo thumbnail background images for all lite-vimeo elements
-        const liteVimeoElements = document.querySelectorAll<HTMLElement>("lite-vimeo");
-        liteVimeoElements.forEach((el) => {
-            const vimeoId = el.getAttribute("data-id");
-            const bgImage = el.style.backgroundImage || getComputedStyle(el).backgroundImage;
-            if (vimeoId && (!bgImage || bgImage === "none")) {
-                fetch(`https://vimeo.com/api/oembed.json?url=https://vimeo.com/${vimeoId}&width=1280&height=720`)
-                    .then((res) => res.json())
-                    .then((data) => {
-                        if (data.thumbnail_url) {
-                            el.style.backgroundImage = `url("${data.thumbnail_url}")`;
-                        }
-                    })
-                    .catch((err) => console.error("Error fetching Vimeo thumbnail:", err));
-            }
-        });
+    interface OEmbedData {
+        width?: number;
+        height?: number;
+        thumbnail_url?: string;
+    }
 
-        // 2. Adjust aspect ratios for hero video containers
+    const oEmbedCache = new Map<string, Promise<OEmbedData | null>>();
+
+    function fetchOEmbed(url: string): Promise<OEmbedData | null> {
+        const cached = oEmbedCache.get(url);
+        if (cached) return cached;
+
+        const request = fetch(url)
+            .then((res) => (res.ok ? (res.json() as Promise<OEmbedData>) : null))
+            .catch(() => null);
+        oEmbedCache.set(url, request);
+        return request;
+    }
+
+    function setupVideoEmbeds() {
         const containers = document.querySelectorAll<HTMLElement>(".video-embed-container");
         containers.forEach((container) => {
+            if (container.dataset.oembedLoaded === "true") return;
+            container.dataset.oembedLoaded = "true";
+
             const vimeoId = container.getAttribute("data-vimeo");
             const youtubeId = container.getAttribute("data-youtube");
 
             if (vimeoId) {
-                fetch(`https://vimeo.com/api/oembed.json?url=https://vimeo.com/${vimeoId}&width=1280&height=720`)
-                    .then((res) => res.json())
-                    .then((data) => {
-                        if (data.width && data.height) {
-                            container.style.aspectRatio = `${data.width} / ${data.height}`;
-                            container.style.height = "auto";
+                const oembedUrl = `https://vimeo.com/api/oembed.json?url=https://vimeo.com/${encodeURIComponent(vimeoId)}&width=1280&height=720`;
+                void fetchOEmbed(oembedUrl).then((data) => {
+                    if (!data) return;
+                    if (data.width && data.height) {
+                        container.style.aspectRatio = `${data.width} / ${data.height}`;
+                        container.style.height = "auto";
+                    }
+                    if (data.thumbnail_url) {
+                        const liteVimeo = container.querySelector<HTMLElement>("lite-vimeo");
+                        if (liteVimeo) {
+                            liteVimeo.style.backgroundImage = `url("${data.thumbnail_url}")`;
+                            liteVimeo.dataset.thumbLoaded = "true";
                         }
-                        if (data.thumbnail_url) {
-                            const liteVimeo = container.querySelector<HTMLElement>("lite-vimeo");
-                            if (liteVimeo) {
-                                liteVimeo.style.backgroundImage = `url("${data.thumbnail_url}")`;
-                            }
-                        }
-                    })
-                    .catch((err) => console.error("Error fetching Vimeo ratio:", err));
+                    }
+                });
             } else if (youtubeId) {
-                fetch(`https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=${youtubeId}`)
-                    .then((res) => res.json())
-                    .then((data) => {
-                        if (data.width && data.height) {
-                            container.style.aspectRatio = `${data.width} / ${data.height}`;
-                            container.style.height = "auto";
-                        }
-                    })
-                    .catch((err) => console.error("Error fetching YouTube ratio:", err));
+                const oembedUrl = `https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=${encodeURIComponent(youtubeId)}`;
+                void fetchOEmbed(oembedUrl).then((data) => {
+                    if (!data) return;
+                    if (data.width && data.height) {
+                        container.style.aspectRatio = `${data.width} / ${data.height}`;
+                        container.style.height = "auto";
+                    }
+                });
             }
         });
     }
 
-    setupVideoEmbeds();
     document.addEventListener("astro:page-load", setupVideoEmbeds);
 </script>
 

@@ -11,81 +11,87 @@ import Link from "./Link.astro";
 import navData from "../data/navData";
 ---
 
-<nav aria-label="Primary">
+<nav class="site-nav" aria-label="Navegação principal">
     <div class="navbar">
         <a href="/" class="logomark" aria-label="Ir para a página inicial">
-            <Image src={logoImg} alt="Logo" width={60} />
+            <Image src={logoImg} alt="" width={60} />
         </a>
         <div class="nav-links-container">
             <ul>
                 {
                     navData.map((item) => (
-                        <Link
-                            text={item.name}
-                            href={item.path}
-                            style="primary"
-                            isFilled={false}
-                            data-navLink
-                        />
+                        <li>
+                            <Link
+                                text={item.name}
+                                href={item.path}
+                                style="primary"
+                                isFilled={false}
+                                data-navLink
+                            />
+                        </li>
                     ))
                 }
             </ul>
-            <button id="search-toggle" aria-label="Abrir busca" class="search-toggle" title="Buscar">
-                <Icon name="tabler:search" class="search-icon" />
+            <button
+                type="button"
+                id="search-toggle"
+                aria-label="Abrir busca"
+                class="search-toggle"
+                title="Buscar (Ctrl+K)"
+            >
+                <Icon name="tabler:search" class="search-icon" aria-hidden="true" />
             </button>
-            <button id="theme-toggle" aria-label="Alterar tema" class="theme-toggle">
-                <Icon name="tabler:sun" class="sun-icon" />
-                <Icon name="tabler:moon" class="moon-icon" />
+            <button
+                type="button"
+                id="theme-toggle"
+                aria-label="Alterar tema"
+                class="theme-toggle"
+                title="Alterar tema"
+            >
+                <Icon name="tabler:sun" class="sun-icon" aria-hidden="true" />
+                <Icon name="tabler:moon" class="moon-icon" aria-hidden="true" />
             </button>
         </div>
     </div>
 </nav>
 
 <script>
-    import "../lib/nav.js";
+    import { updateActiveNavLinks } from "../lib/nav.js";
 
-    // Theme toggle
-    const themeToggle = document.getElementById("theme-toggle");
-    themeToggle?.addEventListener("click", () => {
-        const currentTheme = document.documentElement.getAttribute("data-theme");
-        const newTheme = currentTheme === "dark" ? "light" : "dark";
-        document.documentElement.setAttribute("data-theme", newTheme);
-        localStorage.setItem("theme", newTheme);
-    });
+    function initNav() {
+        updateActiveNavLinks();
 
+        // Theme toggle
+        const themeToggle = document.getElementById("theme-toggle");
+        if (themeToggle && themeToggle.dataset.bound !== "true") {
+            themeToggle.dataset.bound = "true";
+            themeToggle.addEventListener("click", () => {
+                const currentTheme = document.documentElement.getAttribute("data-theme");
+                const newTheme = currentTheme === "dark" ? "light" : "dark";
+                document.documentElement.setAttribute("data-theme", newTheme);
+                localStorage.setItem("theme", newTheme);
+            });
+        }
 
-    // Search toggle
-    const searchToggle = document.getElementById("search-toggle");
-    const searchModal = document.getElementById("search-modal");
-
-    if (searchToggle && searchModal) {
-        searchToggle.addEventListener("click", () => {
-            const loadPagefind = window["loadPagefind"];
-            const initPagefind = window["initPagefind"];
-            if (typeof loadPagefind === "function") {
-                loadPagefind(() => {
-                    // @ts-expect-error — showModal() exists on HTMLDialogElement but TS types Element
-                    searchModal.showModal();
-                    if (typeof initPagefind === "function") {
-                        initPagefind();
-                    }
-                    const searchInput = searchModal.querySelector(".pagefind-ui__search-input");
-                    if (searchInput) {
-                        // @ts-expect-error — focus() exists on HTMLInputElement but TS types Element
-                        searchInput.focus();
-                    }
-                });
-            }
-        });
-
-        // Global Cmd+K / Ctrl+K keyboard shortcut
-        window.addEventListener("keydown", (e) => {
-            if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === "k") {
-                e.preventDefault();
-                searchToggle.click();
-            }
-        });
+        // Search toggle
+        const searchToggle = document.getElementById("search-toggle");
+        if (searchToggle && searchToggle.dataset.bound !== "true") {
+            searchToggle.dataset.bound = "true";
+            searchToggle.addEventListener("click", () => {
+                document.dispatchEvent(new CustomEvent("open-search-modal"));
+            });
+        }
     }
+
+    document.addEventListener("astro:page-load", initNav);
+
+    // Global Cmd+K / Ctrl+K keyboard shortcut (bound once across View Transitions)
+    window.addEventListener("keydown", (e) => {
+        if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === "k") {
+            e.preventDefault();
+            document.dispatchEvent(new CustomEvent("open-search-modal"));
+        }
+    });
 </script>
 
 <style>

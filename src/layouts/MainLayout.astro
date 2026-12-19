@@ -18,13 +18,15 @@ const {
     robots,
 } = Astro.props;
 
-const gaId = siteData.gaId;
+const gaId = import.meta.env.PUBLIC_GA_ID || siteData.gaId;
+const enableAnalytics = import.meta.env.PROD && Boolean(gaId);
 ---
 
 <html lang="pt-br">
     <MainHead {title} {description} {image} {frontmatter} {robots} />
     <body>
-        {gaId && (
+        <a href="#main-content" class="skip-link">Pular para o conteúdo</a>
+        {enableAnalytics && (
             <>
                 <!-- Google tag (gtag.js) -->
                 <script async src={`https://www.googletagmanager.com/gtag/js?id=${gaId}`}></script>
@@ -40,7 +42,7 @@ const gaId = siteData.gaId;
             </>
         )}
         <Nav />
-        <main data-pagefind-body>
+        <main id="main-content">
             <slot> Default text</slot>
         </main>
         <Footer />

@@ -52,14 +52,21 @@ const { page, allPosts } = Astro.props;
         )
     }
     <section class="container" aria-label="Últimos posts">
-        <h2 class="h1">{page.currentPage === 1 ? "Últimos posts" : "Posts anteriores"}</h2>
+        {
+            page.currentPage === 1 ? (
+                <h2 class="h1">Últimos posts</h2>
+            ) : (
+                <h1 class="h1">Posts anteriores</h1>
+            )
+        }
         <div class="post-container">
             {
-                page.data.map((post) => (
+                page.data.map((post, index) => (
                     <PostCard
                         frontmatter={post.data}
                         url={`/blog/${post.id}/`}
-                        tagType="h3"
+                        tagType={page.currentPage === 1 ? "h3" : "h2"}
+                        eager={index < 3}
                     />
                 ))
             }

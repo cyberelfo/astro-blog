@@ -9,14 +9,30 @@ const { title, description, image, frontmatter, robots } = Astro.props;
 <head>
     <ClientRouter />
     <script is:inline>
-        const getTheme = () => {
-            if (typeof localStorage !== "undefined" && localStorage.getItem("theme")) {
-                return localStorage.getItem("theme");
+        (() => {
+            const getTheme = () => {
+                if (typeof localStorage !== "undefined" && localStorage.getItem("theme")) {
+                    return localStorage.getItem("theme");
+                }
+                return window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+            };
+
+            const applyTheme = (doc = document) => {
+                doc.documentElement.setAttribute("data-theme", getTheme());
+            };
+
+            applyTheme();
+
+            if (!window.__themeTransitionBound) {
+                window.__themeTransitionBound = true;
+                document.addEventListener("astro:before-swap", (event) => {
+                    applyTheme(event.newDocument);
+                });
+                document.addEventListener("astro:after-swap", () => {
+                    applyTheme();
+                });
             }
-            return window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
-        };
-        const theme = getTheme();
-        document.documentElement.setAttribute("data-theme", theme);
+        })();
     </script>
     <meta charset="utf-8" />
     <link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96" />
@@ -29,18 +45,13 @@ const { title, description, image, frontmatter, robots } = Astro.props;
     <meta name="apple-mobile-web-app-title" content={siteData.title} />
     <link rel="manifest" href="/site.webmanifest" />
     <link rel="alternate" type="application/rss+xml" title={`${siteData.title} — RSS`} href="/rss.xml" />
-    <meta name="viewport" content="width=device-width" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="generator" content={Astro.generator} />
     <meta name="description" content={description} />
 
     <Seo {title} {description} url={Astro.url} {image} {frontmatter} {robots} />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-        rel="preload"
-        as="style"
-        href="https://fonts.googleapis.com/css2?family=Karla:ital,wght@0,300;0,400;0,700;1,400&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap"
-    />
     <link
         href="https://fonts.googleapis.com/css2?family=Karla:ital,wght@0,300;0,400;0,700;1,400&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap"
         rel="stylesheet"

@@ -1,7 +1,13 @@
-const navLinks = document.querySelectorAll("[data-navLink]");
+export function updateActiveNavLinks() {
+    const currentPath = window.location.pathname.replace(/\/+$/, "") || "/";
+    const navLinks = document.querySelectorAll("[data-navLink]");
 
-navLinks.forEach((link) => {
-    if (link.getAttribute("href") === window.location.pathname) {
-        link.setAttribute("aria-current", "page");
-    }
-})
+    navLinks.forEach((link) => {
+        const href = (link.getAttribute("href") || "").replace(/\/+$/, "") || "/";
+        if (href === currentPath) {
+            link.setAttribute("aria-current", "page");
+        } else {
+            link.removeAttribute("aria-current");
+        }
+    });
+}
