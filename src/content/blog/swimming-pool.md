@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: Swimming Pool
 description: Uma piscina no meio da cidade é o cenário de uma história de amor e fantasia em baixo d'água
 date: 2012-05-29
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/swimming-pool.jpg
   alt: Uma piscina no meio da cidade é o cenário de uma história de amor e fantasia
 vimeo: 42326726
-tags: []
 category: Animação 2D
 categories:
 - anima mundi

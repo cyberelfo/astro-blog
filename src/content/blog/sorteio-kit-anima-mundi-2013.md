@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: "Sorteio: kit Anima Mundi 2013"
 description: "O Café & TV sorteia um kit exclusivo do Anima Mundi 2013 com ilustrações de Juan Pablo Zaramella: camisa, bolsa, catálogo, flipbook, lápis e bótons. Veja como participar!"
 date: 2013-08-12
@@ -7,8 +6,7 @@ author: Franklin Amorim
 image:
   src: ../../assets/images/blog/anima-mundi-2013-wide.jpg
   alt: 'Sorteio: kit Anima Mundi 2013'
-tags: []
-category: anima mundi
+category: Anima Mundi
 categories:
 - anima mundi
 - promoção

@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: The Monk & The Monkey
 description: Um jovem aprendiz enfrenta o seu mais difícil desafio
 date: 2011-11-02
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/Home_img_5.jpg
   alt: Um jovem aprendiz enfrenta o seu mais difícil desafio
 youtube: uyaZBNbsLgo
-tags: []
 category: Animação 3D
 categories:
 - animacao

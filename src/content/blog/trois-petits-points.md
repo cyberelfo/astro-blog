@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: Trois Petits Points
 description: Resolvendo todos os problemas do mundo com linha e agulha
 date: 2011-11-07
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/Trois-petits-points_660x300.jpg
   alt: Resolvendo todos os problemas do mundo com linha e agulha
 youtube: G0yC2ldpBFI
-tags: []
 category: Animação 2D
 categories:
 - anima mundi

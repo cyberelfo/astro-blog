@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: Au Bout Du Monde
 description: Uma das animações mais inteligentes e premiadas dos últimos anos
 date: 2011-10-08
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/vlcsnap-00002.jpg
   alt: Uma das animações mais inteligentes e premiadas dos últimos anos
 youtube: S1EVRRdC9pw
-tags: []
 category: Animação 2D
 categories:
 - anima mundi

@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: Draw Poker
 description: Animação Ultra-violenta no melhor estilo Quentin Tarantino
 date: 2011-11-17
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/DrawPoker.jpg
   alt: Animação Ultra-violenta no melhor estilo Quentin Tarantino
 youtube: Y3j-5vxWins
-tags: []
 category: Animação 2D
 categories:
 - anima mundi

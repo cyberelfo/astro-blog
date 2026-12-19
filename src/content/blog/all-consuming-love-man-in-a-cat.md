@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: All Consuming Love (Man In A Cat)
 description: A inacreditável história de um homem vivendo dentro de um gato
 date: 2012-07-17
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/all-consuming-love-man-in-a-cat.jpeg
   alt: A inacreditável história de um homem vivendo dentro de um gato
 vimeo: 22510719
-tags: []
 category: Animação 2D
 categories:
 - anima mundi

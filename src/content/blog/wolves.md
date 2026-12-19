@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: Wolves
 description: Um lobo uivante, um momento constrangedor e uma oportunidade perdida. O amor é feito de coragem.
 date: 2012-05-09
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/Rafael-Sommerhalder-Wolves.jpg
   alt: Um lobo uivante, um momento constrangedor e uma oportunidade perdida. O amor
 vimeo: 6109423
-tags: []
 category: Animação 2D
 categories:
 - anima mundi
@@ -22,7 +20,9 @@ categories:
 - Suiça
 draft: false
 director: "[Rafael Sommerhalder](http://www.crictor.ch/) Som: Zhe Wu"
-production: "[Royal College of Art](http://www.rca.ac.uk/), London Reino Unido; Suiça, 2009 Fonte: <http://www.animationblog.org/2012/04/rafael-sommerhalder-wolves-2009.html"
+production: "[Royal College of Art](http://www.rca.ac.uk/), London"
+country: "Reino Unido / Suíça"
+year: 2009
 website: "http://www.crictor.ch"
 ---
 

@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: Filme de patrocínio da AICP Southwest 2011
 description: Trens, maquetes e uma história no estilo Além da Imaginação
 date: 2011-10-28
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/AICP-Southwest-2011-Sponsor-Reel.jpg
   alt: Trens, maquetes e uma história no estilo Além da Imaginação
 youtube: KNRbocWYA5M
-tags: []
 category: Animação 3D
 categories:
 - animacao

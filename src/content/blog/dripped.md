@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: Dripped
 description: Bela homenagem à Pollock com muito Jazz
 date: 2011-09-11
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/036.jpg
   alt: Bela homenagem à Pollock com muito Jazz
 youtube: 0Rbs8OvB_QI
-tags: []
 category: Animação 2D
 categories:
 - anima mundi 2011

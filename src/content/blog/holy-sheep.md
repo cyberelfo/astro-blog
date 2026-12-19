@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: Holy Sheep
 description: Um pastor e suas sagradas ovelhas
 date: 2011-12-07
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/HollySheep.jpg
   alt: Um pastor e suas sagradas ovelhas
 vimeo: 24474457
-tags: []
 category: Animação 3D
 categories:
 - animacao

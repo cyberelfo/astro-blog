@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: Chroniques de la Poisse
 description: Um homem com cabeça de peixe distribui má sorte pelo mundo
 date: 2011-12-08
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/ChroniquesDeLaPoisse.jpg
   alt: Um homem com cabeça de peixe distribui má sorte pelo mundo
 vimeo: 30596944
-tags: []
 category: Animação 2D
 categories:
 - anima mundi
@@ -21,7 +19,9 @@ categories:
 - vimeo
 draft: false
 director: "Osman Cerfon"
-production: "Je Suis Bien Content França, 2010 <http://www.studio-wasia.com/promofilms/ChP/FrChP/chp-gen.html"
+production: "Je Suis Bien Content"
+country: "França"
+year: 2010
 website: "http://www.studio-wasia.com/promofilms/ChP/FrChP/chp-gen.html"
 ---
 

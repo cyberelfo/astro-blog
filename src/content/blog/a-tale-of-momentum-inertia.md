@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: A Tale of Momentum & Inertia
 description: Um gigante de pedra tenta evitar a destruição de uma cidade
 date: 2014-10-18
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/A-Tale-of-Momentum-Inertia-1200x520.jpg
   alt: Um gigante de pedra tenta evitar a destruição de uma cidade
 vimeo: 105788896
-tags: []
 category: Animação 3D
 categories:
 - animacao

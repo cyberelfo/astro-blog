@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: Whistleless
 description: Um passarinho aprende a assobiar em uma animação musical de encher o coração
 date: 2012-06-05
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/whistless.jpg
   alt: Um passarinho aprende a assobiar em uma animação musical de encher o coração
 vimeo: 31911273
-tags: []
 category: Animação 2D
 categories:
 - animacao

@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: Release Your Imagination
 description: Animação da RealtimeUK
 date: 2012-02-14
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/249737295_640.jpg
   alt: Animação da RealtimeUK
 vimeo: 36406569
-tags: []
 category: Animação 3D
 categories:
 - animacao

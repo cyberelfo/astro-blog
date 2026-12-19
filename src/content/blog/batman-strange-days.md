@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: "Batman: Strange Days"
 description: Animação comemorativa dos 75 anos da criação do personagem
 date: 2014-04-10
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/Batman_Strange_Days_Still031.jpg
   alt: Animação comemorativa dos 75 anos da criação do personagem
 youtube: IFwOS2R9o_8
-tags: []
 category: Animação 2D
 categories:
 - animacao

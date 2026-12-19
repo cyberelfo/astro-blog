@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: Frictions
 description: Um dançarino interagindo com vários pedaços de papel em uma coreografia precisa
 date: 2012-05-25
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/FRICTIONS.jpg
   alt: Um dançarino interagindo com vários pedaços de papel em uma coreografia precisa
 vimeo: 29220752
-tags: []
 category: Stop-motion
 categories:
 - anima mundi
@@ -20,7 +18,7 @@ categories:
 - França
 - anima mundi 2012
 draft: false
-director: "Steven Briand Ator: Julien Jourdain de Muizon Coreografia: Clara Henry Camera: Pierre Yves Dougnac Musica e design de som: Moritz Reich & Agathe Courtin Efeitos visuais: Francis Cutter & Benoit masson Figurino: 2WS - world wild souls Assistentes: Romain Daudet Jahan Assistentes de"
+director: "Steven Briand Ator: Julien Jourdain de Muizon Coreografia: Clara Henry Camera: Pierre Yves Dougnac Musica e design de som: Moritz Reich & Agathe Courtin Efeitos visuais: Francis Cutter & Benoit masson Figurino: 2WS - world wild souls Assistentes: Romain Daudet Jahan"
 country: "França"
 year: 2011
 website: "http://www.ensad.fr"

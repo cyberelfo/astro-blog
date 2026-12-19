@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: Coin
 description: Homenagem aos videogames de luta é um espetáculo frenético
 date: 2014-04-10
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/449060084_640.jpg
   alt: Homenagem aos videogames de luta é um espetáculo frenético
 vimeo: 74645125
-tags: []
 category: Animação 2D
 categories:
 - animacao

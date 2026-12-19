@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: Azul
 description: Qual segredo esconde esta ilha misteriosa?
 date: 2013-09-02
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/AZUL_KAK_1.jpg
   alt: Qual segredo esconde esta ilha misteriosa?
 vimeo: 70764352
-tags: []
 category: Animação 3D
 categories:
 - anima mundi

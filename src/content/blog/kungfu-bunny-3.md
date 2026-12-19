@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: Kungfu Bunny 3
 description: Counterattack - Um cachorro e um coelho em uma luta que mistura animação e live-action
 date: 2012-08-02
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/kungfu-bunny-3.jpeg
   alt: 'Counterattack - Um cachorro e um coelho em uma luta que mistura animação e live-action'
 youtube: _PsrTSAk7F8
-tags: []
 category: Animação 2D
 categories:
 - anima mundi

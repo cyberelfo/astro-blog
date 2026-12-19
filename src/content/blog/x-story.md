@@ -1,5 +1,4 @@
 ---
-layout: "../../layouts/BlogPostLayout.astro"
 title: X-Story
 description: Um resgate dramático está em andamento!
 date: 2016-12-08

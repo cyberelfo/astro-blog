@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: Wywijas
 description: Virando a realidade do avesso
 date: 2011-09-10
@@ -8,8 +7,7 @@ image:
   src: ../../assets/images/blog/035.jpg
   alt: Virando a realidade do avesso
 youtube: bhalVHqpkmE
-tags: []
-category: anima mundi 2011
+category: Animação 2D
 categories:
 - anima mundi 2011
 - animacao

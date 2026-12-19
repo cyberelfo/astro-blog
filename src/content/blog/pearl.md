@@ -1,5 +1,4 @@
 ---
-layout: "../../layouts/BlogPostLayout.astro"
 title: Pearl
 description: Animação em Realidade Virtual do Google é Linda e Emocionante
 date: 2016-11-28

@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: The Eidolon
 description: Dois astronautas, um burraco negro e muito mistério nessa ficção científica
 date: 2012-06-22
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/TheEidolon.jpg
   alt: Dois astronautas, um burraco negro e muito mistério nessa ficção científica
 vimeo: 40676110
-tags: []
 category: Animação 2D
 categories:
 - animacao

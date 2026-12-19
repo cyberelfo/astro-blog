@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: Brandt Brauer Frick's Caffeine
 description: Café, a rotina corporativa e a eliminação da individualidade
 date: 2012-04-02
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/130794224_640.jpg
   alt: Café, a rotina corporativa e a eliminação da individualidade
 vimeo: 19962234
-tags: []
 category: Animação 2D
 categories:
 - animacao

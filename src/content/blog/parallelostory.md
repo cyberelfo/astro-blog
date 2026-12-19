@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: Parallelostory
 description: Animação viajante de Kelly Meador & Daniel Elwing
 date: 2012-01-13
@@ -8,8 +7,7 @@ image:
   src: ../../assets/images/blog/Parallelostory.jpg
   alt: Animação viajante de Kelly Meador & Daniel Elwing
 vimeo: 4143170
-tags: []
-category: animacao
+category: Animação 2D
 categories:
 - animacao
 - animacao 2D

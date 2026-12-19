@@ -1,5 +1,4 @@
 ---
-layout: "../../layouts/BlogPostLayout.astro"
 title: Chop Chop por Birdbox Studio
 description: Um resgate dramático está em andamento!
 date: 2012-04-20

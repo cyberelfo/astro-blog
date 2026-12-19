@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: Love Is Making Its Way Back Home
 description: Linda animação feita apenas com recortes de papel
 date: 2012-02-24
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/253121531_640.jpg
   alt: Linda animação feita apenas com recortes de papel
 vimeo: 36873964
-tags: []
 category: Animação 2D
 categories:
 - animacao
@@ -20,7 +18,9 @@ categories:
 - vimeo
 - Estados Unidos
 draft: false
-director: "[Erez Horovitz](http://erezhorovitz.com/) Estados Unidos, 2012 <http://prominentfigures.tumblr.com"
+director: "[Erez Horovitz](http://erezhorovitz.com/)"
+country: "Estados Unidos"
+year: 2012
 website: "http://erezhorovitz.com"
 ---
 

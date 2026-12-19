@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: Ride of Passage
 description: Um pequeno caçador, um grande camaleão, e a tentativa de impressionar a tribo
 date: 2012-02-15
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/251669864_640.jpg
   alt: Um pequeno caçador, um grande camaleão, e a tentativa de impressionar a tribo
 vimeo: 36682203
-tags: []
 category: Animação 3D
 categories:
 - anima mundi

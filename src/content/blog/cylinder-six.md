@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: Cylinder Six
 description: Bela animação da CalArts sobre espíritos e garotas andando em scooters
 date: 2012-05-31
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/CylinderSix.jpg
   alt: Bela animação da CalArts sobre espíritos e garotas andando em scooters
 vimeo: 41388397
-tags: []
 category: Animação 2D
 categories:
 - animacao

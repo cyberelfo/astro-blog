@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: Contre-temps
 description: Filme de graduação 3D de seis estudantes da Supinfocom Arles, selecionado para o Anima Mundi e o Festival de Annecy 2013, com bela direção de arte e trilha sonora envolvente.
 date: 2013-08-26
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/contre-temps15.2.jpg
   alt: Contre-temps
 vimeo: 71695621
-tags: []
 category: Animação 3D
 categories:
 - anima mundi
@@ -21,7 +19,7 @@ categories:
 - anima mundi 2013
 - annecy 2013
 draft: false
-director: "[Jérémi Boutelet](http://jeremi-boutelet.com), [Thibaud Clergue](http://thy-works.blogspot.fr), [Tristan Ménard](http://tristanmenard.com), [Camille Perrin](http://camilleperrin.fr), [Gaël Megherbi](http://gael.m.over-blog.com) &"
+director: "[Jérémi Boutelet](http://jeremi-boutelet.com), [Thibaud Clergue](http://thy-works.blogspot.fr), [Tristan Ménard](http://tristanmenard.com), [Camille Perrin](http://camilleperrin.fr), [Gaël Megherbi](http://gael.m.over-blog.com)"
 music: "[Nathan Blais](http://nathanblais.com) & [Sylvain Livenais](http://sylvainlivenais.com) - [spectral-approche.com](http://spectral-approche.com)"
 country: "Supinfocom Arles"
 year: 2012

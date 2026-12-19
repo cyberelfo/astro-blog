@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: Phantasma
 description: Nova animação de Alessandro Corrêa é um deleite visual
 date: 2012-06-18
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/phantasma.jpg
   alt: Nova animação de Alessandro Corrêa é um deleite visual
 vimeo: 44115943
-tags: []
 category: Animação 2D
 categories:
 - animacao

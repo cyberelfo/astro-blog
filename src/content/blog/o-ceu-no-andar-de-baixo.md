@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: O Céu no Andar de Baixo
 description: Um curta nacional repleto de lirismo e poesia
 date: 2011-09-24
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/o-ceu-no-andar-de-baixo-big.jpg
   alt: Um curta nacional repleto de lirismo e poesia
 vimeo: 53922189
-tags: []
 category: Animação 2D
 categories:
 - anima mundi
@@ -17,10 +15,6 @@ categories:
 - curta
 - video
 - portacurtas
-heroImage: /images/o-ceu-no-andar-de-baixo-big.jpg
-okvideo: <iframe src="http://player.vimeo.com/video/53922189?title=0&amp;byline=0&amp;portrait=0"
-  width="640" height="360" frameborder="0" webkitAllowFullScreen mozallowfullscreen
-  allowFullScreen></iframe>
 draft: false
 director: "Leonardo Cata Preta"
 music: "Daniel Nunes"

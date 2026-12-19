@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: Spacetime Fabric Softener
 description: Uma aventura interestelar, musical, linda e relaxante
 date: 2013-06-28
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/profsoap.jpg
   alt: Uma aventura interestelar, musical, linda e relaxante
 vimeo: 66903521
-tags: []
 category: Animação 2D
 categories:
 - animacao 2D

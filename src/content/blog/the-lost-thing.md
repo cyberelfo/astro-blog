@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: The Lost Thing
 description: Vencedor do Oscar 2011 de animação curta-metragem
 date: 2011-09-28
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/LOST-THING-560x329.png
   alt: Vencedor do Oscar 2011 de animação curta-metragem
 youtube: wExXAFx6dZQ
-tags: []
 category: Animação 3D
 categories:
 - anima mundi
@@ -20,7 +18,7 @@ categories:
 - youtube
 draft: true
 director: "Andrew Ruhemann; Shaun Tan"
-production: "Sophie Byrne [ Passion Pictures Australia](http://passion-pictures.com.au/) Austrália"
+production: "Sophie Byrne [Passion Pictures Australia](http://passion-pictures.com.au/) Austrália"
 country: "Reino Unido"
 year: 2010
 website: "http://passion-pictures.com.au"

@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: Lavatory
 description: Lovestory - Mesmo um banheiro público pode ser o cenário de uma singela história de amor
 date: 2011-10-04
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/Lavatory-Lovestory.jpg
   alt: Lovestory - Mesmo um banheiro público pode ser o cenário de uma singela história
 youtube: ajLrFugsdMw
-tags: []
 category: Animação 2D
 categories:
 - anima mundi

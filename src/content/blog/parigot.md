@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: Parigot
 description: Perseguições e muita confusão pelas ruas de Paris
 date: 2011-09-04
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/031.jpg
   alt: Perseguições e muita confusão pelas ruas de Paris
 youtube: CGPDGoMIO3w
-tags: []
 category: Animação 3D
 categories:
 - anima mundi 2011

@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: Howl
 description: Animação 2D de Natalie Bettelheim
 date: 2011-12-12
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/Howl.jpg
   alt: Animação 2D de Natalie Bettelheim
 vimeo: 27657792
-tags: []
 category: Animação 2D
 categories:
 - animacao
@@ -19,7 +17,9 @@ categories:
 - Israel
 draft: false
 director: "[Natalie Bettelheim](http://pygopagus.blogspot.com/)"
-production: "[Bezalel Academy of Art and Design](http://www.bezalel.ac.il/en/) Israel, 2011 <http://projecthowl.blogspot.com"
+production: "[Bezalel Academy of Art and Design](http://www.bezalel.ac.il/en/)"
+country: "Israel"
+year: 2011
 website: "http://pygopagus.blogspot.com"
 ---
 

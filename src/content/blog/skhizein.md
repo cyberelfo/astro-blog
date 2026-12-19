@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: Skhizein
 description: A espetacular história de um homem vivendo a 91 centímetros dele mesmo
 date: 2011-10-09
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/skhizein-jeremy-clapin.jpg
   alt: A espetacular história de um homem vivendo a 91 centímetros dele mesmo
 youtube: qY9EvZaRsto
-tags: []
 category: Animação 2D
 categories:
 - anima mundi

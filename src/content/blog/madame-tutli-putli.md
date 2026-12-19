@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: Madame Tutli Putli
 description: Um passeio de trem perturbador pelas profundezas de sua psicologia aguardam esta senhora
 date: 2011-10-22
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/MadameTutli-Putli3.jpg
   alt: Um passeio de trem perturbador pelas profundezas de sua psicologia aguardam
 vimeo: 17081933
-tags: []
 category: Stop-motion
 categories:
 - anima mundi

@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: FriendSheep
 description: Uma animação sobre lobos, ovelhas, primeiro emprego e a amizade no ambiente de trabalho
 date: 2012-05-08
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/friendsheep.jpg
   alt: Uma animação sobre lobos, ovelhas, primeiro emprego e a amizade no ambiente
 vimeo: 33776370
-tags: []
 category: Animação 3D
 categories:
 - animacao
@@ -20,7 +18,7 @@ categories:
 - Espanha
 - annecy 2012
 draft: false
-director: "Jaime Maestro <http://friendsheepshortfilm.com"
+director: "Jaime Maestro"
 country: "Espanha"
 year: 2012
 website: "http://friendsheepshortfilm.com"

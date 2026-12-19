@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: Because
 description: Incrível animação criada a partir de apenas uma foto
 date: 2012-05-24
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/Because.jpg
   alt: Incrível animação criada a partir de apenas uma foto
 youtube: GAvS1ndtEKg
-tags: []
 category: Animação 3D
 categories:
 - animacao

@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: Leaving Home
 description: Animação de Mario Greco
 date: 2011-12-28
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/Leaving-Home.jpg
   alt: Animação de Mario Greco
 vimeo: 18007602
-tags: []
 category: Animação 2D
 categories:
 - animacao

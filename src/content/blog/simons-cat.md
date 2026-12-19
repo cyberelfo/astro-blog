@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: Simon's Cat
 description: Um gato pra lá de animado e bagunceiro que virou um sucesso na internet!
 date: 2012-05-07
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/SimonsCat.jpeg
   alt: Um gato pra lá de animado e bagunceiro que virou um sucesso na internet!
 youtube: I1qHVVbYG8Y
-tags: []
 category: Animação 2D
 categories:
 - animacao
@@ -18,7 +16,7 @@ categories:
 - video
 - youtube
 draft: false
-director: "Simon Tofield <http://www.simonscat.com"
+director: "Simon Tofield"
 website: "http://www.simonscat.com"
 ---
 

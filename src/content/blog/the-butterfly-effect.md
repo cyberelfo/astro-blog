@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: The Butterfly Effect
 description: O bater de asas de uma borboleta tem conseqüências inesperadas
 date: 2012-09-27
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/butterflyeffect.jpeg
   alt: O bater de asas de uma borboleta tem conseqüências inesperadas
 vimeo: 48952914
-tags: []
 category: Animação 3D
 categories:
 - animacao

@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: Yellow Belly End
 description: Animação surreal usa técnica de rotoscopia e muitas metáforas
 date: 2012-04-17
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/Philip-Bacon-Yellow-Belly-End-British-Animation-Awards.jpg
   alt: Animação surreal usa técnica de rotoscopia e muitas metáforas
 vimeo: 37101515
-tags: []
 category: Animação 2D
 categories:
 - anima mundi

@@ -20,7 +20,6 @@ const blogCollection = defineCollection({
             categories: z.array(z.string()).optional(),
             draft: z.boolean().optional().default(false),
             robots: z.string().optional(),
-            layout: z.string().optional(),
             director: z.string().optional(),
             music: z.string().optional(),
             production: z.string().optional(),

@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: A Fox Tale
 description: A luta de dois irmãos para capturar uma raposa
 date: 2012-08-13
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/a_fox_tale.jpeg
   alt: A luta de dois irmãos para capturar uma raposa
 vimeo: 47006314
-tags: []
 category: Animação 3D
 categories:
 - anima mundi

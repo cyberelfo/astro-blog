@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: Skip
 description: Não pule este belo curta de aventura e perseguição com um toque de viagem no tempo
 date: 2012-03-30
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/252863740_640.jpg
   alt: Não pule este belo curta de aventura e perseguição com um toque de viagem no
 vimeo: 36846854
-tags: []
 category: Animação 2D
 categories:
 - animacao

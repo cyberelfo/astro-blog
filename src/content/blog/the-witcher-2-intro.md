@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: The Witcher 2 intro
 description: Abertura do jogo tem técnica impressionante e uma história de tirar o fôlego
 date: 2012-03-21
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/TheWitcher2_660.jpg
   alt: Abertura do jogo tem técnica impressionante e uma história de tirar o fôlego
 vimeo: 35721339
-tags: []
 category: Animação 3D
 categories:
 - animacao

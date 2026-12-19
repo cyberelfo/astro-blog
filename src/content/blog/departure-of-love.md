@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: Departure of Love
 description: Essa história pode não ser o que você imagina
 date: 2011-09-18
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/104762154_6401.jpg
   alt: Essa história pode não ser o que você imagina
 vimeo: 16967031
-tags: []
 category: Animação 3D
 categories:
 - anima mundi

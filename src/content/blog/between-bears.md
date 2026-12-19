@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: Between Bears
 description: Um filme contemplativo e com design arrebatador
 date: 2011-10-29
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/Between_Bears_Beautiful_Short_Film.jpg
   alt: Um filme contemplativo e com design arrebatador
 vimeo: 13776542
-tags: []
 category: Animação 3D
 categories:
 - anima mundi

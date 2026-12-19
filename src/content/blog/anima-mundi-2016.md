@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: Anima Mundi 2016
 description: Assista online os curtas do festival
 date: 2016-11-21
@@ -7,8 +6,7 @@ author: Franklin Amorim
 image:
   src: ../../assets/images/blog/Anima-Mundi-Capa-Facebook-11.png
   alt: Assista online os curtas do festival
-tags: []
-category: anima mundi
+category: Anima Mundi
 categories:
 - anima mundi
 - anima mundi 2016

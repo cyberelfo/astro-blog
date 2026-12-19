@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: TI Sparkle
 description: Comercial animado para companhia telefonica italiana
 date: 2012-06-25
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/TISparkle.jpg
   alt: Comercial animado para companhia telefonica italiana
 vimeo: 44034946
-tags: []
 category: Animação 2D
 categories:
 - animacao
@@ -18,7 +16,7 @@ categories:
 - video
 - vimeo
 draft: false
-production: "Sebas&Clim; \\- [Trunk Animation](http://trunk.me.uk/) Musica"
+production: "Sebas&Clim - [Trunk Animation](http://trunk.me.uk/)"
 country: "Reino Unido"
 year: 2012
 website: "http://www.flow-audio.com"

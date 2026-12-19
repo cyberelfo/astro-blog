@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: Der Kleinere Raum
 description: Animação Stop-Motion de Cristobal Leon e Nina Wehrle
 date: 2011-12-14
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/Der-Kleinere-Raum.jpg
   alt: Animação Stop-Motion de Cristobal Leon e Nina Wehrle
 vimeo: 22840392
-tags: []
 category: Stop-motion
 categories:
 - animacao

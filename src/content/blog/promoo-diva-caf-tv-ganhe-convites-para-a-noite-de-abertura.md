@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: "Promoção DIV.A + Café & TV: ganhe convites para a noite de abertura!"
 description: "O Café & TV e o festival DIV.A - Diversidade em Animação sorteiam quatro convites duplos para a noite de abertura de 03/05/2012 via Twitter. Saiba como participar!"
 date: 2012-04-30
@@ -7,8 +6,7 @@ author: Franklin Amorim
 image:
   src: ../../assets/images/blog/DIVA2012_670px.jpg
   alt: 'Promoção DIV.A + Café & TV: ganhe convites para a noite de abertura!'
-tags: []
-category: promoção
+category: Festivais e Especiais
 categories:
 - promoção
 draft: false

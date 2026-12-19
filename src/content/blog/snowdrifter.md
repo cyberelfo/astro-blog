@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: Snowdrifter
 description: Um adorável homem de neve passeando pela paisagem do ártico
 date: 2012-06-12
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/Snowdrifter.jpg
   alt: Um adorável homem de neve passeando pela paisagem do ártico
 vimeo: 37145612
-tags: []
 category: Animação 2D
 categories:
 - animacao

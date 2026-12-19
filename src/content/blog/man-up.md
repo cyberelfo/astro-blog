@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: Man Up
 description: Animação de Ed Barrett
 date: 2012-01-04
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/ManUp.jpg
   alt: Animação de Ed Barrett
 vimeo: 30845684
-tags: []
 category: Animação 3D
 categories:
 - animacao

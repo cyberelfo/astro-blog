@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: One Minute Puberty
 description: Toda a adolescencia deste rapaz espremida em um vídeo frenético
 date: 2012-04-19
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/OneMinutePuberty.jpg
   alt: Toda a adolescencia deste rapaz espremida em um vídeo frenético
 vimeo: 20793651
-tags: []
 category: Animação 2D
 categories:
 - animacao

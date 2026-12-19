@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: 21 Years in 7 Minutes
 description: A vida desta estudante resumida em um filme de animação
 date: 2012-07-10
@@ -7,9 +6,8 @@ author: Franklin Amorim
 image:
   src: ../../assets/images/blog/multfilm-21-years-in-7-minutes-2122-01.jpeg
   alt: A vida desta estudante resumida em um filme de animação
-tags: []
 vimeo: 45074608
-category: animacao
+category: Animação 2D
 categories:
 - animacao
 - animacao 2D

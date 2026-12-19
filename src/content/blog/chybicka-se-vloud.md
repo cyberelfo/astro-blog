@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: Chybicka Se Vloudí
 description: "Animação tcheca premiada com o Juri Popular Anima Mundi 2011: e se a cegonha trocasse seu bebê por um filhote de urso sem que você percebesse? Delicado e surpreendente."
 date: 2011-09-03
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/030.jpg
   alt: Chybicka Se Vloudí
 youtube: OdodpJB4HfM
-tags: []
 category: Animação 2D
 categories:
 - anima mundi 2011

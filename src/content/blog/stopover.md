@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: Stopover
 description: Acompanhe um astronauta destemido nesta divertida animação 3D
 date: 2011-10-10
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/200011905_640.jpg
   alt: Acompanhe um astronauta destemido nesta divertida animação 3D
 vimeo: 29011071
-tags: []
 category: Animação 3D
 categories:
 - animacao 3D

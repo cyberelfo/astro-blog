@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: BIG BANG BIG BOOM
 description: Nova animação em paredes de BLU
 date: 2011-12-18
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/BIG-BANG-BIG-BOOM.jpg
   alt: Nova animação em paredes de BLU
 vimeo: 13085676
-tags: []
 category: Animação 2D
 categories:
 - anima mundi

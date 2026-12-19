@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: Réflexion
 description: O espelho pode ser seu melhor amigo... ou inimigo
 date: 2012-04-25
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/reflexion_planktoon_yoshimichi_tamura_640.jpg
   alt: O espelho pode ser seu melhor amigo... ou inimigo
 vimeo: 39706170
-tags: []
 category: Animação 3D
 categories:
 - anima mundi
@@ -20,7 +18,9 @@ categories:
 - França
 - anima mundi 2012
 draft: false
-director: "Yoshimichi Tamura & Planktoon Studios França, 2012 <http://www.planktoon.com"
+director: "Yoshimichi Tamura & Planktoon Studios"
+country: "França"
+year: 2012
 website: "http://www.planktoon.com"
 ---
 

@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: Matatoro
 description: O mundo hermético das touradas e seu público, reinventado e reinterpretado
 date: 2011-11-06
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/matatoro.jpg
   alt: O mundo hermético das touradas e seu público, reinventado e reinterpretado
 vimeo: 13487624
-tags: []
 category: Animação 3D
 categories:
 - anima mundi

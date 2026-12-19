@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: Do I Have Power
 description: Animação de Carlos de Carvalho
 date: 2012-01-05
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/DoIHavePower.jpg
   alt: Animação de Carlos de Carvalho
 vimeo: 28826615
-tags: []
 category: Animação 3D
 categories:
 - animacao

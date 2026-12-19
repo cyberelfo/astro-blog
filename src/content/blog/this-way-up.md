@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: This Way Up
 description: Um pequeno acidente traz consequências inesperadas a esses dois agentes funerários
 date: 2011-10-21
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/ThisWayUp2.jpg
   alt: Um pequeno acidente traz consequências inesperadas a esses dois agentes funerários
 youtube: aGQBYjrVjZc
-tags: []
 category: Animação 3D
 categories:
 - anima mundi

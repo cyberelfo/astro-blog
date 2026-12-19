@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: Dragonboy
 description: Um conto de fadas invertido acontece nessa peça escolar
 date: 2011-11-14
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/db15.jpg
   alt: Um conto de fadas invertido acontece nessa peça escolar
 vimeo: 13273095
-tags: []
 category: Animação 3D
 categories:
 - animacao

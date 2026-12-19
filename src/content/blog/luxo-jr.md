@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: Luxo Jr.
 description: Primeiro filme da Pixar é nossa homenagem à Steve Jobs
 date: 2011-10-06
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/LuxoJr.jpg
   alt: Primeiro filme da Pixar é nossa homenagem à Steve Jobs
 youtube: 46mcpqOVN08
-tags: []
 category: Animação 3D
 categories:
 - animacao 3D

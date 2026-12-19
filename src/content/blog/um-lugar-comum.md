@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: Um Lugar Comum
 description: O tempo, as pessoas e o lugar
 date: 2011-11-27
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/um_lugar_comum_660.jpg
   alt: O tempo, as pessoas e o lugar
 vimeo: 7727630
-tags: []
 category: Animação 2D
 categories:
 - anima mundi
@@ -20,7 +18,9 @@ categories:
 - vimeo
 draft: false
 director: "Jonas Brandão"
-production: "Thiago Minamisawa Brasil, 2009 <http://www.splitfilmes.com.br"
+production: "Thiago Minamisawa"
+country: "Brasil"
+year: 2009
 website: "http://www.splitfilmes.com.br"
 ---
 

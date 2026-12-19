@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: Sumo Lake
 description: Uma inusitada versão de O Lago dos Cisnes com lutadores de sumô
 date: 2011-11-01
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/SumoLake_still01.jpg
   alt: Uma inusitada versão de O Lago dos Cisnes com lutadores de sumô
 vimeo: 22835484
-tags: []
 category: Animação 2D
 categories:
 - animacao
@@ -17,7 +15,9 @@ categories:
 - video
 - vimeo
 draft: false
-director: "Greg Holfeld Australia, 2011"
+director: "Greg Holfeld"
+country: "Austrália"
+year: 2011
 website: "http://sumolake.blogspot.com"
 ---
 

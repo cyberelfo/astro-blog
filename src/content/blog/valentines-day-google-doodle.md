@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: Valentine's Day Google Doodle
 description: Animação do Google para o dia dos namorados
 date: 2012-02-14
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/ValentinesDayGoogleDoodle.jpg
   alt: Animação do Google para o dia dos namorados
 youtube: WTGUjRJiqik
-tags: []
 category: Animação 2D
 categories:
 - animacao

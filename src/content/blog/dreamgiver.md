@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: DreamGiver
 description: Sonhos e pesadelos se misturam neste belo curta de Tyler Carter
 date: 2012-02-17
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/252764435_640.jpg
   alt: Sonhos e pesadelos se misturam neste belo curta de Tyler Carter
 vimeo: 36833415
-tags: []
 category: Animação 3D
 categories:
 - animacao

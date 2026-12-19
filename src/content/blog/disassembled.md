@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: Disassembled
 description: Uma divertida paródia com os Vingadores e outros heróis da Marvel
 date: 2012-05-14
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/disassembled-fails-avengers_640px.jpg
   alt: Uma divertida paródia com os Vingadores e outros heróis da Marvel
 vimeo: 41930613
-tags: []
 category: Animação 2D
 categories:
 - animacao
@@ -19,7 +17,9 @@ categories:
 - Holanda
 draft: false
 director: "Junaid Chundrigar"
-music: "Joris Hermy Design de Som: Erik Griekspoor Explosão do Hulk: Thijs Viegers Holanda, 2012 <http://imajunation.com"
+music: "Joris Hermy Design de Som: Erik Griekspoor Explosão do Hulk: Thijs Viegers"
+country: "Holanda"
+year: 2012
 website: "http://imajunation.com"
 ---
 

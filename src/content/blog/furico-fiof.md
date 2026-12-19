@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: Furico & Fiofó
 description: Dois meninos de rua aprontando nas ruas do Rio de Janeiro
 date: 2012-01-18
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/Furico_Fiofo.jpg
   alt: Dois meninos de rua aprontando nas ruas do Rio de Janeiro
 youtube: EoiRKsbu3FM
-tags: []
 category: Animação 2D
 categories:
 - anima mundi

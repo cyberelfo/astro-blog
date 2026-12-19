@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: Twinings Gets You Back To You
 description: Comerciais para marca de chá são uma delícia visual
 date: 2012-03-26
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/twinings-gets-you-back-to-you.jpg
   alt: Comerciais para marca de chá são uma delícia visual
 youtube: LdkcsDueSMM
-tags: []
 category: Animação 3D
 categories:
 - animacao

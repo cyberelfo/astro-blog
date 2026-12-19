@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: Luminaris
 description: Juan Pablo Zaramella conta uma história fantástica usando pixilation no seu novo e brilhante curta
 date: 2012-04-04
@@ -8,8 +7,7 @@ image:
   src: ../../assets/images/blog/luminaris_660.jpg
   alt: Juan Pablo Zaramella conta uma história fantástica usando pixilation no seu
 vimeo: 24051768
-tags: []
-category: anima mundi
+category: Stop-motion
 categories:
 - anima mundi
 - anima mundi 2011

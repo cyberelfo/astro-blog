@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: My Bloody Lad
 description: Esse garoto mimado achou seu parceiro ideal
 date: 2011-11-30
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/MyBloodLad.jpg
   alt: Esse garoto mimado achou seu parceiro ideal
 vimeo: 32087507
-tags: []
 category: Animação 2D
 categories:
 - animacao

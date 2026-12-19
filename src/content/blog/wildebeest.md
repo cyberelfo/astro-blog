@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: Wildebeest
 description: Dois gnus discutem sobre a travessia de um rio
 date: 2012-07-26
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/wildebeest_big.jpeg
   alt: Dois gnus discutem sobre a travessia de um rio
 youtube: JMJXvsCLu6s
-tags: []
 category: Animação 3D
 categories:
 - animacao

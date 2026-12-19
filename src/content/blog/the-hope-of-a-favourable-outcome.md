@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: The Hope Of A Favourable Outcome
 description: Uma hipnotizante animação vitoriana
 date: 2014-04-06
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/maxresdefault.jpg
   alt: Uma hipnotizante animação vitoriana
 vimeo: 90204210
-tags: []
 category: Animação 2D
 categories:
 - animacao

@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: História Trágica Com Final Feliz
 description: Animação portuguesa que é um conto de fadas moderno
 date: 2011-10-07
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/HistoriaTragicaFF1_s.jpg
   alt: Animação portuguesa que é um conto de fadas moderno
 youtube: mWIwX4ep2I4
-tags: []
 category: Animação 2D
 categories:
 - anima mundi
@@ -19,7 +17,9 @@ categories:
 - youtube
 draft: true
 director: "Regina Pessoa"
-production: "Regina Pessoa [ Ciclope Filmes](http://www.ciclopefilmes.com/) Canadá / França / Portugal, 2006"
+production: "Regina Pessoa [Ciclope Filmes](http://www.ciclopefilmes.com/)"
+country: "Canadá / França / Portugal"
+year: 2006
 website: "http://www.ciclopefilmes.com"
 ---
 

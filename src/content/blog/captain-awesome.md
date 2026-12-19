@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: Captain Awesome
 description: Nem um super-herói pode escapar do chamado da natureza
 date: 2011-09-17
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/126022503_6401.jpg
   alt: Nem um super-herói pode escapar do chamado da natureza
 vimeo: 18047390
-tags: []
 category: Animação 2D
 categories:
 - anima mundi

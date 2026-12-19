@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: Sometimes the Stars
 description: Viajando de trem por um mundo surreal esta garotinha está em busca de seu lugar
 date: 2011-11-03
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/sometimes-the-stars.jpg
   alt: Viajando de trem por um mundo surreal esta garotinha está em busca de seu lugar
 vimeo: 20823980
-tags: []
 category: Animação 2D
 categories:
 - animacao

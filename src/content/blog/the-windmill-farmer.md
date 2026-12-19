@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: The Windmill Farmer
 description: Um fazendeiro e sua peculiar plantação de moinhos de vento
 date: 2011-11-09
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/still_the_windmill_farmer_01.jpg
   alt: Um fazendeiro e sua peculiar plantação de moinhos de vento
 youtube: 0nd9OuX7Bd4
-tags: []
 category: Animação 2D
 categories:
 - animacao

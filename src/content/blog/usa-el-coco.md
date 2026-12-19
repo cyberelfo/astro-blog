@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: Usa el Coco
 description: Animação de Hampa Studio
 date: 2012-02-12
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/UsaElCoco_660.jpg
   alt: Animação de Hampa Studio
 vimeo: 31503903
-tags: []
 category: Animação 3D
 categories:
 - animacao

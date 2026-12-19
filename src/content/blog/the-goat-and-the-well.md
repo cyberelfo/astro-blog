@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: The Goat and The Well
 description: Uma cabra determinada causa vários problemas para uma mal-humorada senhora
 date: 2011-10-19
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/the-goat-and-the-well.jpg
   alt: Uma cabra determinada causa vários problemas para uma mal-humorada senhora
 vimeo: 30228526
-tags: []
 category: Animação 2D
 categories:
 - animacao

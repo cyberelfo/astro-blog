@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: Sheeped Away
 description: Um fazendeiro tentando salvar suas ovelhas... de aliens!
 date: 2011-09-29
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/sheeped_away.png
   alt: Um fazendeiro tentando salvar suas ovelhas... de aliens!
 vimeo: 28551506
-tags: []
 category: Animação 2D
 categories:
 - animacao 2D

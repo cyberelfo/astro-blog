@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: "Bendito Machine IV: Fuel the Machines"
 description: O mais novo episódio da saga das benditas máquinas
 date: 2012-06-28
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/bendito-machine-4.jpg
   alt: O mais novo episódio da saga das benditas máquinas
 vimeo: 44428210
-tags: []
 category: Animação 2D
 categories:
 - anima mundi

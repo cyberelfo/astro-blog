@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: Maximall
 description: Um curta de perseguição assustador, bonito e absurdo
 date: 2011-09-22
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/maximall1.jpg
   alt: Um curta de perseguição assustador, bonito e absurdo
 vimeo: 14137276
-tags: []
 category: Animação 3D
 categories:
 - anima mundi
@@ -21,7 +19,6 @@ draft: false
 director: "Axel Tillement, Nawal Rahal, Hadrien Ledieu, Axelle Cheriet ["
 country: "França"
 year: 2010
-website: "http://www."
 ---
 
 _Seleção oficial Anima Mundi 2011._ À noite, no estacionamento de um supermercado, tudo pode acontecer...

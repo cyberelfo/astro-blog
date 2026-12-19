@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: The Simpsons
 description: Abertura feita por Bill Plympton conta a origem do sofá da famosa família
 date: 2012-04-23
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/Simpsons-Bill-Plympton.jpg
   alt: Abertura feita por Bill Plympton conta a origem do sofá da famosa família
 youtube: EFbdcObHHSU
-tags: []
 category: Animação 2D
 categories:
 - animacao

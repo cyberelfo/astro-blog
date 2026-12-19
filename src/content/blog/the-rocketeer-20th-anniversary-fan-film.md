@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: The Rocketeer 20th anniversary fan film
 description: Uma homenagem ao clássico herói dos anos 30
 date: 2011-11-19
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/rocketeer.jpg
   alt: Uma homenagem ao clássico herói dos anos 30
 vimeo: 25088498
-tags: []
 category: Animação 3D
 categories:
 - animacao

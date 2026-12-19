@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: Melhores do Mês
 description: as 3 melhores animações de maio de 2012
 date: 2012-06-04
@@ -7,8 +6,7 @@ author: Franklin Amorim
 image:
   src: ../../assets/images/blog/Melhores_2012-05.jpg
   alt: as 3 melhores animações de maio de 2012
-tags: []
-category: video
+category: Festivais e Especiais
 categories:
 - video
 - Melhores do Mês

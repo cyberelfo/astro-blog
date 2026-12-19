@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: CHILDREN
 description: Em um mundo de educação massificada, como uma criança pode manter sua individualidade?
 date: 2011-11-25
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/children.jpg
   alt: 'Em um mundo de educação massificada, como uma criança pode manter sua individualidade? '
 youtube: BE4oz2u6OHY
-tags: []
 category: Animação 3D
 categories:
 - animacao

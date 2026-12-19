@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: Caixa
 description: Estamos todos conectados
 date: 2011-09-25
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/caixa_01.jpg
   alt: Estamos todos conectados
 vimeo: 13588459
-tags: []
 category: Animação 2D
 categories:
 - anima mundi

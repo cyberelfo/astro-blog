@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: Thought of You
 description: Uma homenagem à dança moderna
 date: 2011-09-16
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/041.jpg
   alt: Uma homenagem à dança moderna
 youtube: OBk3ynRbtsw
-tags: []
 category: Animação 3D
 categories:
 - anima mundi

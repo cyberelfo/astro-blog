@@ -1,5 +1,4 @@
 ---
-layout: "../../layouts/BlogPostLayout.astro"
 title: El Empleo
 description: Melancolia e crítica social nessa excelente animação argentina
 date: 2011-10-02

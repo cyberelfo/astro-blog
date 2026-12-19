@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: Hai Puka
 description: Em um metrô assustador, uma criança tenta lutar contra seus medos
 date: 2011-10-20
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/HaiPuka.jpg
   alt: Em um metrô assustador, uma criança tenta lutar contra seus medos
 vimeo: 12898669
-tags: []
 category: Animação 2D
 categories:
 - animacao

@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: Moving Pictures
 description: Mistura de animação 3D com 2D parece um conto de fadas moderno... ou não?
 date: 2012-05-22
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/moving_pictures.jpg
   alt: Mistura de animação 3D com 2D parece um conto de fadas moderno... ou não?
 vimeo: 27110799
-tags: []
 category: Animação 3D
 categories:
 - anima mundi

@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: Colosse
 description: A Wood Tale - Animação sobre a amizade de um robô de madeira e um pequeno pássaro
 date: 2012-05-23
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/Colosse.jpg
   alt: A Wood Tale - Animação sobre a amizade de um robô de madeira e um pequeno pássaro
 vimeo: 41986271
-tags: []
 category: Animação 3D
 categories:
 - animacao

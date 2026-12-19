@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: Hezarfen
 description: O primeiro homem voador da história
 date: 2011-11-08
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/hezarfen.jpg
   alt: O primeiro homem voador da história
 vimeo: 18855836
-tags: []
 category: Animação 3D
 categories:
 - animacao

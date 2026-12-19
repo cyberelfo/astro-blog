@@ -1,5 +1,4 @@
 ---
-layout: ../../layouts/BlogPostLayout.astro
 title: Mighty Antlers
 description: Homem versus natureza em uma pintura animada digital
 date: 2011-10-18
@@ -8,7 +7,6 @@ image:
   src: ../../assets/images/blog/mightyantlers4_26833_503x284px.jpg
   alt: Homem versus natureza em uma pintura animada digital
 vimeo: 18008261
-tags: []
 category: Animação 3D
 categories:
 - animacao
