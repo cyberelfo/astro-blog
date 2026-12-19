@@ -5,7 +5,7 @@ description: Um passeio pelo pós-vida com muito rock and roll
 date: 2011-11-12
 author: Franklin Amorim
 image:
-  src: /images/face.jpg
+  src: ../../assets/images/blog/face.jpg
   alt: Um passeio pelo pós-vida com muito rock and roll
 vimeo: 27831940
 tags: []

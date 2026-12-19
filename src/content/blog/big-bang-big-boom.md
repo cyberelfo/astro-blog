@@ -5,7 +5,7 @@ description: Nova animação em paredes de BLU
 date: 2011-12-18
 author: Franklin Amorim
 image:
-  src: /images/BIG-BANG-BIG-BOOM.jpg
+  src: ../../assets/images/blog/BIG-BANG-BIG-BOOM.jpg
   alt: Nova animação em paredes de BLU
 vimeo: 13085676
 tags: []

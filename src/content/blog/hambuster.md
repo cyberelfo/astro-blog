@@ -5,7 +5,7 @@ description: Animação 3D mostra a revolta dos hambúrgueres assassinos!
 date: 2011-09-07
 author: Franklin Amorim
 image:
-  src: /images/150405759_6402.jpg
+  src: ../../assets/images/blog/150405759_6402.jpg
   alt: Animação 3D mostra a revolta dos hambúrgueres assassinos!
 vimeo: 13526349
 tags: []

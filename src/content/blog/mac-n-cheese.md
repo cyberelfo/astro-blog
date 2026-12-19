@@ -5,7 +5,7 @@ description: Uma perseguição alucinante e piscodélica de tirar o fôlego
 date: 2011-10-25
 author: Franklin Amorim
 image:
-  src: /images/MacnCheese.jpg
+  src: ../../assets/images/blog/MacnCheese.jpg
   alt: Uma perseguição alucinante e piscodélica de tirar o fôlego
 vimeo: 27127177
 tags: []

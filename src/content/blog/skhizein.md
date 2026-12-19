@@ -5,7 +5,7 @@ description: A espetacular história de um homem vivendo a 91 centímetros dele 
 date: 2011-10-09
 author: Franklin Amorim
 image:
-  src: /images/skhizein-jeremy-clapin.jpg
+  src: ../../assets/images/blog/skhizein-jeremy-clapin.jpg
   alt: A espetacular história de um homem vivendo a 91 centímetros dele mesmo
 youtube: qY9EvZaRsto
 tags: []

@@ -5,7 +5,7 @@ description: Don Hertzfeldt, criador de REJECTED e Everything Will Be Ok, assina
 date: 2014-10-02
 author: Franklin Amorim
 image:
-  src: /images/Simpsons-DonHertzfeldt.jpg
+  src: ../../assets/images/blog/Simpsons-DonHertzfeldt.jpg
   alt: Abertura de Os Simpsons por Don Hertzfeldt é louca e maravilhosa
 youtube: m78gYyTrG7Y
 tags: []
@@ -34,6 +34,6 @@ Everything Will Be Ok
 
 [youtube:1IUX0Qy-IDM]
 
-[![Os Simpsons – Don Hertzfeldt 02](/images/simpsons-don-hertzfeldt-couch-gag-laser-time.jpg)](/images/simpsons-don-hertzfeldt-couch-gag-laser-time.jpg) 
+![Os Simpsons – Don Hertzfeldt 02](../../assets/images/blog/simpsons-don-hertzfeldt-couch-gag-laser-time.jpg) 
 
-[![Os Simpsons – Don Hertzfeldt 01](/images/watch-don-hertzfeldts-mind-bending-simpsons-couch-gag.png)](/images/watch-don-hertzfeldts-mind-bending-simpsons-couch-gag.png)
+![Os Simpsons – Don Hertzfeldt 01](../../assets/images/blog/watch-don-hertzfeldts-mind-bending-simpsons-couch-gag.png)

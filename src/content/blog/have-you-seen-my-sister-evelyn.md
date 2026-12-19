@@ -5,7 +5,7 @@ description: Fazendo animação em um vidro embaçado
 date: 2011-10-23
 author: Franklin Amorim
 image:
-  src: /images/Have-You-Seen-My-Sister-Evelyn.png
+  src: ../../assets/images/blog/Have-You-Seen-My-Sister-Evelyn.png
   alt: Fazendo animação em um vidro embaçado
 youtube: skUK-OlU4H0
 tags: []

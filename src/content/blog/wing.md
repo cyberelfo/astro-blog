@@ -5,7 +5,7 @@ description: Bela animação 3D de graduação do The Animation Workshop
 date: 2012-02-10
 author: Franklin Amorim
 image:
-  src: /images/wing.png
+  src: ../../assets/images/blog/wing.png
   alt: Bela animação 3D de graduação do The Animation Workshop
 vimeo: 36276188
 tags: []

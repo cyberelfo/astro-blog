@@ -5,7 +5,7 @@ description: Duas nuvens em situações divertidas nesta série de curtas de 5 s
 date: 2012-03-18
 author: Franklin Amorim
 image:
-  src: /images/265478420_640.jpg
+  src: ../../assets/images/blog/265478420_640.jpg
   alt: Duas nuvens em situações divertidas nesta série de curtas de 5 segundos
 vimeo: 38514156
 tags: []

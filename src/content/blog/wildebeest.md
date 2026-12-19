@@ -5,7 +5,7 @@ description: Dois gnus discutem sobre a travessia de um rio
 date: 2012-07-26
 author: Franklin Amorim
 image:
-  src: /images/wildebeest_big.jpeg
+  src: ../../assets/images/blog/wildebeest_big.jpeg
   alt: Dois gnus discutem sobre a travessia de um rio
 youtube: JMJXvsCLu6s
 tags: []

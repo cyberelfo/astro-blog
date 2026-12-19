@@ -5,7 +5,7 @@ description: Animação de Beto Gomez
 date: 2012-02-07
 author: Franklin Amorim
 image:
-  src: /images/ReadingKills.png
+  src: ../../assets/images/blog/ReadingKills.png
   alt: Animação de Beto Gomez
 vimeo: 33877437
 tags: []

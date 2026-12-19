@@ -5,7 +5,7 @@ description: Uma animação feita de água
 date: 2014-10-01
 author: Franklin Amorim
 image:
-  src: /images/cachoeira02.jpg
+  src: ../../assets/images/blog/cachoeira02.jpg
   alt: Uma animação feita de água
 vimeo: 26747671
 tags: []
@@ -30,4 +30,4 @@ Assista abaixo o making-off da animação:
 [youtube:PpaQhpVwJ7A]
 
 
-[![Cachoeira](/images/cachoeira02.jpg)](/images/cachoeira02.jpg)
+![Cachoeira](../../assets/images/blog/cachoeira02.jpg)

@@ -5,7 +5,7 @@ description: Animação 3D de William Joyce e Brandon Oldenburg
 date: 2012-01-30
 author: Franklin Amorim
 image:
-  src: /images/FlyingBooks.jpeg
+  src: ../../assets/images/blog/FlyingBooks.jpeg
   alt: Animação 3D de William Joyce e Brandon Oldenburg
 youtube: Ad3CMri3hOs
 tags: []

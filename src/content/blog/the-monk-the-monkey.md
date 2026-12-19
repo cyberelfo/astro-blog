@@ -5,7 +5,7 @@ description: Um jovem aprendiz enfrenta o seu mais difícil desafio
 date: 2011-11-02
 author: Franklin Amorim
 image:
-  src: /images/Home_img_5.jpg
+  src: ../../assets/images/blog/Home_img_5.jpg
   alt: Um jovem aprendiz enfrenta o seu mais difícil desafio
 youtube: uyaZBNbsLgo
 tags: []

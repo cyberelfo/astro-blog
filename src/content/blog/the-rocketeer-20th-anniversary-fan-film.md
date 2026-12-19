@@ -5,7 +5,7 @@ description: Uma homenagem ao clássico herói dos anos 30
 date: 2011-11-19
 author: Franklin Amorim
 image:
-  src: /images/rocketeer.jpg
+  src: ../../assets/images/blog/rocketeer.jpg
   alt: Uma homenagem ao clássico herói dos anos 30
 vimeo: 25088498
 tags: []

@@ -5,7 +5,7 @@ description: Ficção científica da Gobelins é fascinante e intrigante
 date: 2013-04-10
 author: Franklin Amorim
 image:
-  src: /images/Eclipse-4.jpg
+  src: ../../assets/images/blog/Eclipse-4.jpg
   alt: Ficção científica da Gobelins é fascinante e intrigante
 vimeo: 62855297
 tags: []

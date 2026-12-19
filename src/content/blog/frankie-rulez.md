@@ -5,7 +5,7 @@ description: Um alienígena disposto a conquistar o universo
 date: 2012-06-06
 author: Franklin Amorim
 image:
-  src: /images/FrankieRulez.jpg
+  src: ../../assets/images/blog/FrankieRulez.jpg
   alt: Um alienígena disposto a conquistar o universo
 vimeo: 30355648
 tags: []

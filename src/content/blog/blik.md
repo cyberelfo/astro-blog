@@ -5,7 +5,7 @@ description: A descoberta do primeiro amor nesta linda animação holandesa
 date: 2011-10-12
 author: Franklin Amorim
 image:
-  src: /images/blikStillGroot_02.jpg
+  src: ../../assets/images/blog/blikStillGroot_02.jpg
   alt: A descoberta do primeiro amor nesta linda animação holandesa
 vimeo: 25475500
 tags: []

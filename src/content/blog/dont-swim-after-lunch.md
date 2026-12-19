@@ -5,7 +5,7 @@ description: Coisas fantásticas aparecem em uma mesa de cozinha
 date: 2011-11-15
 author: Franklin Amorim
 image:
-  src: /images/DontSwimAfterLunch.jpeg
+  src: ../../assets/images/blog/DontSwimAfterLunch.jpeg
   alt: Coisas fantásticas aparecem em uma mesa de cozinha
 vimeo: 25568485
 tags: []

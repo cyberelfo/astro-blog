@@ -5,7 +5,7 @@ description: Animação da RealtimeUK
 date: 2012-02-14
 author: Franklin Amorim
 image:
-  src: /images/249737295_640.jpg
+  src: ../../assets/images/blog/249737295_640.jpg
   alt: Animação da RealtimeUK
 vimeo: 36406569
 tags: []

@@ -5,7 +5,7 @@ description: Um passarinho aprende a assobiar em uma animação musical de enche
 date: 2012-06-05
 author: Franklin Amorim
 image:
-  src: /images/whistless.jpg
+  src: ../../assets/images/blog/whistless.jpg
   alt: Um passarinho aprende a assobiar em uma animação musical de encher o coração
 vimeo: 31911273
 tags: []

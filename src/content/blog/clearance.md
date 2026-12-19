@@ -5,7 +5,7 @@ description: Este grupo de agentes secretos tem um dia bem ruim no trabalho
 date: 2012-02-19
 author: Franklin Amorim
 image:
-  src: /images/02.jpg
+  src: ../../assets/images/blog/02.jpg
   alt: Este grupo de agentes secretos tem um dia bem ruim no trabalho
 youtube: UpMCQQ-dqac
 tags: []

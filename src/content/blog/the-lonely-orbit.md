@@ -5,7 +5,7 @@ description: Premiada animação curta-metragem de ficção científica
 date: 2021-02-14
 author: Franklin Amorim
 image: {
-  src: "/images/the-lonely-orbit.png",
+  src: "../../assets/images/blog/the-lonely-orbit.png",
   alt: "The Lonely Orbit",
 }
 vimeo: 505567499

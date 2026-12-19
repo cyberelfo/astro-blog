@@ -5,7 +5,7 @@ description: "Curta de animação 2D do diretor Iuri Araújo, seleção Anima Mu
 date: 2011-09-30
 author: Franklin Amorim
 image:
-  src: /images/header02.jpg
+  src: ../../assets/images/blog/header02.jpg
   alt: Por que as namoradas devem amar mais do que seus namorados?
 vimeo: 29458655
 tags: []

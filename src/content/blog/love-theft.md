@@ -5,7 +5,7 @@ description: Animação 2D de Andreas Hykade
 date: 2011-12-10
 author: Franklin Amorim
 image:
-  src: /images/LoveTheft.jpg
+  src: ../../assets/images/blog/LoveTheft.jpg
   alt: Animação 2D de Andreas Hykade
 vimeo: 16245334
 tags: []

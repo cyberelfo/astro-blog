@@ -1,23 +1,18 @@
 ---
-layout: "../../layouts/BlogPostLayout.astro"
 title: X-Story
 description: Um resgate dramático está em andamento!
 date: 2016-12-08
 author: Franklin Amorim
-image: {
-  src: "/images/x-story.jpg",
-  alt: "X-Story",
-}
+image:
+  src: "../../assets/images/blog/x-story.jpg"
+  alt: "X-Story"
 youtube: 96ds226oA_U
 # vimeo: xxxxx
 category: Animação 3D
 draft: true
 ---
-Imagem vindo de Public
-![xstory_21](/images/the-lonely-orbit.png)
 
-Imagem vinda de private
-![xstory_22](../../assets/images/post-3.jpg)
+![Exemplo de imagem otimizada](../../assets/images/blog/the-lonely-orbit.png)
 
 [youtube:7UdPhqzFIRE]
 

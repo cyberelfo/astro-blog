@@ -5,7 +5,7 @@ description: Abertura feita por Bill Plympton conta a origem do sofá da famosa 
 date: 2012-04-23
 author: Franklin Amorim
 image:
-  src: /images/Simpsons-Bill-Plympton.jpg
+  src: ../../assets/images/blog/Simpsons-Bill-Plympton.jpg
   alt: Abertura feita por Bill Plympton conta a origem do sofá da famosa família
 youtube: EFbdcObHHSU
 tags: []

@@ -13,10 +13,11 @@ Features: static full-text search (Pagefind), premium related posts, dark/light 
 ├── public/                   # Static assets served as-is
 │   ├── _headers              # Cloudflare Pages security & cache headers
 │   ├── favicon.ico
-│   ├── robots.txt
-│   └── images/               # Post images
+│   └── robots.txt
 ├── src/
-│   ├── assets/               # Optimised asset sources (logos, images processed by Astro)
+│   ├── assets/               # Optimised asset sources (logos & blog images processed by Astro)
+│   │   └── images/
+│   │       └── blog/         # Post images (auto-resized & converted to WebP at build time)
 │   ├── components/           # Reusable Astro UI components
 │   │   ├── Nav.astro
 │   │   ├── PostCard.astro
@@ -119,7 +120,7 @@ date: 2026-06-14
 author: Franklin Amorim
 category: Animação 2D
 image:
-  src: "/images/dorian-gray.jpg"
+  src: "../../assets/images/blog/dorian-gray.jpg"
   alt: "Uma cena da animação retratando Dorian Gray."
 ---
 ```

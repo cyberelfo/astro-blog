@@ -5,7 +5,7 @@ description: Animação de Laetitia Butyn
 date: 2011-12-30
 author: Franklin Amorim
 image:
-  src: /images/Joe.jpg
+  src: ../../assets/images/blog/Joe.jpg
   alt: Animação de Laetitia Butyn
 vimeo: 34080901
 tags: []

@@ -5,7 +5,7 @@ description: O tempo, as pessoas e o lugar
 date: 2011-11-27
 author: Franklin Amorim
 image:
-  src: /images/um_lugar_comum_660.jpg
+  src: ../../assets/images/blog/um_lugar_comum_660.jpg
   alt: O tempo, as pessoas e o lugar
 vimeo: 7727630
 tags: []

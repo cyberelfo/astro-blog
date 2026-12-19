@@ -5,7 +5,7 @@ description: Chapeuzinho Vermelho em versão sombria e estilizada
 date: 2012-03-20
 author: Franklin Amorim
 image:
-  src: /images/Red640.jpg
+  src: ../../assets/images/blog/Red640.jpg
   alt: Chapeuzinho Vermelho em versão sombria e estilizada
 vimeo: 38704159
 tags: []

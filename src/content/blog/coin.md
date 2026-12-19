@@ -5,7 +5,7 @@ description: Homenagem aos videogames de luta é um espetáculo frenético
 date: 2014-04-10
 author: Franklin Amorim
 image:
-  src: /images/449060084_640.jpg
+  src: ../../assets/images/blog/449060084_640.jpg
   alt: Homenagem aos videogames de luta é um espetáculo frenético
 vimeo: 74645125
 tags: []
@@ -27,6 +27,6 @@ website: "http://www.exit73studios.com/exit73studios/coin.html"
 **Coin** é um curta de animação dirigido por Chris Burns. Inspirado nos primeiros jogos de videogame, Coin acompanha a saga de um homem destruindo tudo em seu caminho em busca de vingança.
 
 
-![Coin 02](/images/COIN-003.jpg)
+![Coin 02](../../assets/images/blog/COIN-003.jpg)
 
-![Coin 01](/images/COIN-001.jpg)
+![Coin 01](../../assets/images/blog/COIN-001.jpg)

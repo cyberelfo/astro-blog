@@ -5,7 +5,7 @@ description: "Animação holandesa da SuperHeroes Amsterdam que narra a vida ext
 date: 2013-05-27
 author: Franklin Amorim
 image:
-  src: /images/The-Existential-Adventures-of-Tim-Maia.jpg
+  src: ../../assets/images/blog/The-Existential-Adventures-of-Tim-Maia.jpg
   alt: 'The Existential Adventures of Tim Maia: Nobody Can Live Forever'
 youtube: 5iObqqpbQlE
 tags: []

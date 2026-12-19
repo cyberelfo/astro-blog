@@ -5,7 +5,7 @@ description: Um velho guerreiro viking em busca de passagem para Valhalla
 date: 2011-09-02
 author: Franklin Amorim
 image:
-  src: /images/029.jpg
+  src: ../../assets/images/blog/029.jpg
   alt: Um velho guerreiro viking em busca de passagem para Valhalla
 youtube: lQKlBxf1YKY
 tags: []

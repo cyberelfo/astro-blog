@@ -5,7 +5,7 @@ description: Ótima animação brasileira
 date: 2011-09-08
 author: Franklin Amorim
 image:
-  src: /images/033.jpg
+  src: ../../assets/images/blog/033.jpg
   alt: Ótima animação brasileira
 youtube: yT8Int-7I7Q
 tags: []

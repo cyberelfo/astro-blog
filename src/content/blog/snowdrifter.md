@@ -5,7 +5,7 @@ description: Um adorável homem de neve passeando pela paisagem do ártico
 date: 2012-06-12
 author: Franklin Amorim
 image:
-  src: /images/Snowdrifter.jpg
+  src: ../../assets/images/blog/Snowdrifter.jpg
   alt: Um adorável homem de neve passeando pela paisagem do ártico
 vimeo: 37145612
 tags: []

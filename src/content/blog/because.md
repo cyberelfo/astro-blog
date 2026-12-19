@@ -5,7 +5,7 @@ description: Incrível animação criada a partir de apenas uma foto
 date: 2012-05-24
 author: Franklin Amorim
 image:
-  src: /images/Because.jpg
+  src: ../../assets/images/blog/Because.jpg
   alt: Incrível animação criada a partir de apenas uma foto
 youtube: GAvS1ndtEKg
 tags: []

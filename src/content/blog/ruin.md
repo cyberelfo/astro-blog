@@ -5,7 +5,7 @@ description: Impressionante animação 3D ambientada em um mundo pós-apocalípt
 date: 2012-03-19
 author: Franklin Amorim
 image:
-  src: /images/Ruin660.jpg
+  src: ../../assets/images/blog/Ruin660.jpg
   alt: Impressionante animação 3D ambientada em um mundo pós-apocalíptico
 youtube: doteMqP6eSc
 tags: []

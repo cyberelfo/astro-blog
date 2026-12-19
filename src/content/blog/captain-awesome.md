@@ -5,7 +5,7 @@ description: Nem um super-herói pode escapar do chamado da natureza
 date: 2011-09-17
 author: Franklin Amorim
 image:
-  src: /images/126022503_6401.jpg
+  src: ../../assets/images/blog/126022503_6401.jpg
   alt: Nem um super-herói pode escapar do chamado da natureza
 vimeo: 18047390
 tags: []

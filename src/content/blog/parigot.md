@@ -5,7 +5,7 @@ description: Perseguições e muita confusão pelas ruas de Paris
 date: 2011-09-04
 author: Franklin Amorim
 image:
-  src: /images/031.jpg
+  src: ../../assets/images/blog/031.jpg
   alt: Perseguições e muita confusão pelas ruas de Paris
 youtube: CGPDGoMIO3w
 tags: []

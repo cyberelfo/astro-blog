@@ -5,7 +5,7 @@ description: Explore e se maravilhe com esses dois aventureiros
 date: 2011-11-22
 author: Franklin Amorim
 image:
-  src: /images/Bildschirmfoto-2011-05-20-um-12.36.14.png
+  src: ../../assets/images/blog/Bildschirmfoto-2011-05-20-um-12.36.14.png
   alt: Explore e se maravilhe com esses dois aventureiros
 vimeo: 17794275
 tags: []

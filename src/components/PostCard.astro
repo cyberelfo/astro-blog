@@ -27,12 +27,13 @@ const { title, description, date, category, author, image } = frontmatter;
         <Image
             src={image.src}
             alt=""
-            inferSize
+            widths={[400, 800]}
+            sizes="(min-width: 1201px) 380px, (min-width: 768px) 46vw, 94vw"
+            width={400}
+            height={225}
             loading={eager ? "eager" : "lazy"}
             fetchpriority={eager ? "high" : undefined}
             decoding="async"
-            width={400}
-            height={225}
         />
     </a>
     <div class="content">

@@ -5,7 +5,7 @@ description: Uma hipnotizante animação vitoriana
 date: 2014-04-06
 author: Franklin Amorim
 image:
-  src: /images/maxresdefault.jpg
+  src: ../../assets/images/blog/maxresdefault.jpg
   alt: Uma hipnotizante animação vitoriana
 vimeo: 90204210
 tags: []
@@ -19,7 +19,9 @@ categories:
 - vimeo
 draft: false
 director: "[The Brothers Lynch](http://thebrotherslynch.com/)"
-music: "[Carly Paradis](http://www.carlyparadis.com/) Reino Unido, 2014 <http://thebrotherslynch.com/completed/#/the-hope-of-a-favourable-outcome-carly-paradis/> [![The Hope Of A Favourable Outcome](/images/maxresdefault.jpg)](/images/maxresdefault.jpg)"
+music: "[Carly Paradis](http://www.carlyparadis.com/)"
+country: "Reino Unido"
+year: 2014
 website: "http://thebrotherslynch.com"
 ---
 

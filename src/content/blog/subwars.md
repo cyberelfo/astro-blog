@@ -5,7 +5,7 @@ description: Uma batalha épica está preste a ocorrer caso você... não dê se
 date: 2012-04-27
 author: Franklin Amorim
 image:
-  src: /images/SubWars.jpg
+  src: ../../assets/images/blog/SubWars.jpg
   alt: 'Uma batalha épica está preste a ocorrer caso você... não dê seu lugar a este velhinho!'
 vimeo: 40847329
 tags: []

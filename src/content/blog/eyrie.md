@@ -5,7 +5,7 @@ description: Mesmo contra a sua vontade este garoto fará de tudo para proteger 
 date: 2012-05-10
 author: Franklin Amorim
 image:
-  src: /images/Eyrie2_640px.jpg
+  src: ../../assets/images/blog/Eyrie2_640px.jpg
   alt: Mesmo contra a sua vontade este garoto fará de tudo para proteger um rebanho
 vimeo: 27011971
 tags: []

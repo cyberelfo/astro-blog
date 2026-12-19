@@ -5,7 +5,7 @@ description: Um passeio de trem perturbador pelas profundezas de sua psicologia 
 date: 2011-10-22
 author: Franklin Amorim
 image:
-  src: /images/MadameTutli-Putli3.jpg
+  src: ../../assets/images/blog/MadameTutli-Putli3.jpg
   alt: Um passeio de trem perturbador pelas profundezas de sua psicologia aguardam
 vimeo: 17081933
 tags: []

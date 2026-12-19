@@ -5,7 +5,7 @@ description: Um dançarino interagindo com vários pedaços de papel em uma core
 date: 2012-05-25
 author: Franklin Amorim
 image:
-  src: /images/FRICTIONS.jpg
+  src: ../../assets/images/blog/FRICTIONS.jpg
   alt: Um dançarino interagindo com vários pedaços de papel em uma coreografia precisa
 vimeo: 29220752
 tags: []

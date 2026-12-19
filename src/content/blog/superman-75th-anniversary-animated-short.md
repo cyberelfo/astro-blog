@@ -5,7 +5,7 @@ description: Uma retrospectiva da história do Superman
 date: 2013-10-16
 author: Franklin Amorim
 image:
-  src: /images/Superman-75th-Anniversary-Animated-Short-Directed-by-Zack-Snyder-630x335.jpg
+  src: ../../assets/images/blog/Superman-75th-Anniversary-Animated-Short-Directed-by-Zack-Snyder-630x335.jpg
   alt: Uma retrospectiva da história do Superman
 youtube: ebXB0lBoaQ0
 tags: []
@@ -20,4 +20,4 @@ categories:
 draft: false
 ---
 
-[![75 anos do Superman](/images/216651-6amg.jpg)](/images/216651-6amg.jpg) Das mentes criativas de Zack Snyder (Man of Steel) e Bruce Timm (Superman: The Animated Series) e produzido pela Warner Bros Animation, este curta segue Superman ao longo dos anos, desde sua primeira aparição na capa de Action Comics # 1 até Henry Cavill no filme Man of Steel deste ano ... tudo em dois minutos! Veja [aqui](http://www.dccomics.com/blog/2013/10/15/the-superman-anniversary-short-75-points-of-annotation) todas as referências que aparecem no vídeo. [![Superman 75th Anniversary](/images/Superman-75th-Anniversary-Animated-Short-Directed-by-Zack-Snyder-630x335.jpg)](/images/Superman-75th-Anniversary-Animated-Short-Directed-by-Zack-Snyder-630x335.jpg)
+![75 anos do Superman](../../assets/images/blog/216651-6amg.jpg) Das mentes criativas de Zack Snyder (Man of Steel) e Bruce Timm (Superman: The Animated Series) e produzido pela Warner Bros Animation, este curta segue Superman ao longo dos anos, desde sua primeira aparição na capa de Action Comics # 1 até Henry Cavill no filme Man of Steel deste ano ... tudo em dois minutos! Veja [aqui](http://www.dccomics.com/blog/2013/10/15/the-superman-anniversary-short-75-points-of-annotation) todas as referências que aparecem no vídeo. ![Superman 75th Anniversary](../../assets/images/blog/Superman-75th-Anniversary-Animated-Short-Directed-by-Zack-Snyder-630x335.jpg)

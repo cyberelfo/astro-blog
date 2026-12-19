@@ -5,7 +5,7 @@ description: Um resgate dramático está em andamento!
 date: 2016-12-08
 author: Anderson Trindade
 image: {
-  src: "/images/x-story.jpg",
+  src: "../../assets/images/blog/x-story.jpg",
   alt: "X-Story",
 }
 vimeo: 190513423

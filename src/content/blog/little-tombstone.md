@@ -5,7 +5,7 @@ description: Bela homenagem aos faroestes de Sergio Leone
 date: 2012-01-23
 author: Franklin Amorim
 image:
-  src: /images/LittleTombstone.jpg
+  src: ../../assets/images/blog/LittleTombstone.jpg
   alt: Bela homenagem aos faroestes de Sergio Leone
 vimeo: 34655941
 tags: []

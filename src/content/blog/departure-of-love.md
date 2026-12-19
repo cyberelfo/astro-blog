@@ -5,7 +5,7 @@ description: Essa história pode não ser o que você imagina
 date: 2011-09-18
 author: Franklin Amorim
 image:
-  src: /images/104762154_6401.jpg
+  src: ../../assets/images/blog/104762154_6401.jpg
   alt: Essa história pode não ser o que você imagina
 vimeo: 16967031
 tags: []

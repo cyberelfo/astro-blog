@@ -5,7 +5,7 @@ description: A luta para fugir de uma teia de aranha nessa animação hiperreali
 date: 2011-09-15
 author: Franklin Amorim
 image:
-  src: /images/040.jpg
+  src: ../../assets/images/blog/040.jpg
   alt: A luta para fugir de uma teia de aranha nessa animação hiperrealista
 youtube: SqVJdXMOp0I
 tags: []

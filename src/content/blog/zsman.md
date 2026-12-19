@@ -5,7 +5,7 @@ description: Stop-Motion de Hanna Carlson, Milán Kopasz, Maja Szakadát, Nadja 
 date: 2011-12-27
 author: Franklin Amorim
 image:
-  src: /images/zseman.jpg
+  src: ../../assets/images/blog/zseman.jpg
   alt: Stop-Motion de Hanna Carlson, Milán Kopasz, Maja Szakadát, Nadja Andrasev
 vimeo: 34164310
 tags: []

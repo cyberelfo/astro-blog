@@ -5,7 +5,7 @@ description: Abertura do jogo tem técnica impressionante e uma história de tir
 date: 2012-03-21
 author: Franklin Amorim
 image:
-  src: /images/TheWitcher2_660.jpg
+  src: ../../assets/images/blog/TheWitcher2_660.jpg
   alt: Abertura do jogo tem técnica impressionante e uma história de tirar o fôlego
 vimeo: 35721339
 tags: []

@@ -5,7 +5,7 @@ description: Mais uma ótima animação de estudantes da escola Gobelins
 date: 2011-11-28
 author: Franklin Amorim
 image:
-  src: /images/Captura-de-pantalla-2011-11-25-a-las-10.22.37.png
+  src: ../../assets/images/blog/Captura-de-pantalla-2011-11-25-a-las-10.22.37.png
   alt: Mais uma ótima animação de estudantes da escola Gobelins
 vimeo: 32517749
 tags: []

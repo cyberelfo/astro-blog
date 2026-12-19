@@ -5,7 +5,7 @@ description: Solidão e pixel art nesta linda animação coreana
 date: 2011-11-26
 author: Franklin Amorim
 image:
-  src: /images/The-Loner.jpg
+  src: ../../assets/images/blog/The-Loner.jpg
   alt: Solidão e pixel art nesta linda animação coreana
 vimeo: 32364450
 tags: []

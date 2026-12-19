@@ -5,7 +5,7 @@ description: Bela homenagem ao criador dos Muppets, Jim Henson
 date: 2011-11-10
 author: Franklin Amorim
 image:
-  src: /images/over-time-03.png
+  src: ../../assets/images/blog/over-time-03.png
   alt: Bela homenagem ao criador dos Muppets, Jim Henson
 vimeo: 19024160
 tags: []

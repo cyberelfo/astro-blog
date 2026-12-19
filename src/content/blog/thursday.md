@@ -5,7 +5,7 @@ description: Padrões e beleza nesta bela animação sobre a quebra da rotina
 date: 2011-11-16
 author: Franklin Amorim
 image:
-  src: /images/20111116-000912.jpg
+  src: ../../assets/images/blog/20111116-000912.jpg
   alt: Padrões e beleza nesta bela animação sobre a quebra da rotina
 vimeo: 16962056
 tags: []

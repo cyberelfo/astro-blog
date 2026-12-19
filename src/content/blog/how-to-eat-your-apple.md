@@ -5,7 +5,7 @@ description: Filme independente de animador da Pixar é um saboroso delírio sur
 date: 2011-10-15
 author: Franklin Amorim
 image:
-  src: /images/HowToEatYourApple.jpg
+  src: ../../assets/images/blog/HowToEatYourApple.jpg
   alt: Filme independente de animador da Pixar é um saboroso delírio surreal
 vimeo: 29081666
 tags: []

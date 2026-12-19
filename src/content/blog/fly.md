@@ -5,7 +5,7 @@ description: Animação 3D da Aardman Animation
 date: 2011-09-12
 author: Franklin Amorim
 image:
-  src: /images/037.jpg
+  src: ../../assets/images/blog/037.jpg
   alt: Animação 3D da Aardman Animation
 youtube: VkuszoQV5F8
 tags: []

@@ -5,7 +5,7 @@ description: Animação com aquarela de Chris Allen
 date: 2011-12-17
 author: Franklin Amorim
 image:
-  src: /images/BrokenWave.jpg
+  src: ../../assets/images/blog/BrokenWave.jpg
   alt: Animação com aquarela de Chris Allen
 vimeo: 21968302
 tags: []

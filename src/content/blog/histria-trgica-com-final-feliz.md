@@ -5,7 +5,7 @@ description: Animação portuguesa que é um conto de fadas moderno
 date: 2011-10-07
 author: Franklin Amorim
 image:
-  src: /images/HistoriaTragicaFF1_s.jpg
+  src: ../../assets/images/blog/HistoriaTragicaFF1_s.jpg
   alt: Animação portuguesa que é um conto de fadas moderno
 youtube: mWIwX4ep2I4
 tags: []

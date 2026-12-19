@@ -5,7 +5,7 @@ description: Resolvendo todos os problemas do mundo com linha e agulha
 date: 2011-11-07
 author: Franklin Amorim
 image:
-  src: /images/Trois-petits-points_660x300.jpg
+  src: ../../assets/images/blog/Trois-petits-points_660x300.jpg
   alt: Resolvendo todos os problemas do mundo com linha e agulha
 youtube: G0yC2ldpBFI
 tags: []

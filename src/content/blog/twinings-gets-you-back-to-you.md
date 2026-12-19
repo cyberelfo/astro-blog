@@ -5,7 +5,7 @@ description: Comerciais para marca de chá são uma delícia visual
 date: 2012-03-26
 author: Franklin Amorim
 image:
-  src: /images/twinings-gets-you-back-to-you.jpg
+  src: ../../assets/images/blog/twinings-gets-you-back-to-you.jpg
   alt: Comerciais para marca de chá são uma delícia visual
 youtube: LdkcsDueSMM
 tags: []

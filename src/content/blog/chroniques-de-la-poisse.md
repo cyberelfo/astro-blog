@@ -5,7 +5,7 @@ description: Um homem com cabeça de peixe distribui má sorte pelo mundo
 date: 2011-12-08
 author: Franklin Amorim
 image:
-  src: /images/ChroniquesDeLaPoisse.jpg
+  src: ../../assets/images/blog/ChroniquesDeLaPoisse.jpg
   alt: Um homem com cabeça de peixe distribui má sorte pelo mundo
 vimeo: 30596944
 tags: []

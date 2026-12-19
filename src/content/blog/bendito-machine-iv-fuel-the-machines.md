@@ -5,7 +5,7 @@ description: O mais novo episódio da saga das benditas máquinas
 date: 2012-06-28
 author: Franklin Amorim
 image:
-  src: /images/bendito-machine-4.jpg
+  src: ../../assets/images/blog/bendito-machine-4.jpg
   alt: O mais novo episódio da saga das benditas máquinas
 vimeo: 44428210
 tags: []

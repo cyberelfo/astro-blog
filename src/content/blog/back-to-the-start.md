@@ -5,7 +5,7 @@ description: Animação Stop-Motion de Johnny Kelly
 date: 2011-12-21
 author: Franklin Amorim
 image:
-  src: /images/chipotle01.jpg
+  src: ../../assets/images/blog/chipotle01.jpg
   alt: Animação Stop-Motion de Johnny Kelly
 youtube: aMfSGt6rHos
 tags: []

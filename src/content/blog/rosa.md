@@ -5,7 +5,7 @@ description: Uma das mais belas animações do ano é uma mistura perfeita de an
 date: 2011-11-11
 author: Franklin Amorim
 image:
-  src: /images/ROSA_PROMO_06.jpg
+  src: ../../assets/images/blog/ROSA_PROMO_06.jpg
   alt: Uma das mais belas animações do ano é uma mistura perfeita de anime com computação
 vimeo: 31894179
 tags: []

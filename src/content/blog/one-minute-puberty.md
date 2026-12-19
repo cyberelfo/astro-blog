@@ -5,7 +5,7 @@ description: Toda a adolescencia deste rapaz espremida em um vídeo frenético
 date: 2012-04-19
 author: Franklin Amorim
 image:
-  src: /images/OneMinutePuberty.jpg
+  src: ../../assets/images/blog/OneMinutePuberty.jpg
   alt: Toda a adolescencia deste rapaz espremida em um vídeo frenético
 vimeo: 20793651
 tags: []

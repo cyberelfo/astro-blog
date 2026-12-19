@@ -5,7 +5,7 @@ description: Stop-Motion de Jeff Gurwood
 date: 2011-12-23
 author: Franklin Amorim
 image:
-  src: /images/Indyanimation.jpg
+  src: ../../assets/images/blog/Indyanimation.jpg
   alt: Stop-Motion de Jeff Gurwood
 vimeo: 31706954
 tags: []

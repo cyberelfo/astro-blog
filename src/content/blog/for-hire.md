@@ -5,7 +5,7 @@ description: Um dia na vida de um motorista de riquixá na Índia
 date: 2012-06-11
 author: Franklin Amorim
 image:
-  src: /images/ForHire.jpg
+  src: ../../assets/images/blog/ForHire.jpg
   alt: Um dia na vida de um motorista de riquixá na Índia
 vimeo: 43397805
 tags: []

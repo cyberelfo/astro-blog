@@ -5,7 +5,7 @@ description: Counterattack - Um cachorro e um coelho em uma luta que mistura ani
 date: 2012-08-02
 author: Franklin Amorim
 image:
-  src: /images/kungfu-bunny-3.jpeg
+  src: ../../assets/images/blog/kungfu-bunny-3.jpeg
   alt: 'Counterattack - Um cachorro e um coelho em uma luta que mistura animação e live-action'
 youtube: _PsrTSAk7F8
 tags: []

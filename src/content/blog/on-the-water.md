@@ -5,7 +5,7 @@ description: Aprecie o ciclo da vida nesse belo filme holandês
 date: 2011-09-21
 author: Franklin Amorim
 image:
-  src: /images/OnTheWater.jpg
+  src: ../../assets/images/blog/OnTheWater.jpg
   alt: Aprecie o ciclo da vida nesse belo filme holandês
 vimeo: 13483867
 tags: []

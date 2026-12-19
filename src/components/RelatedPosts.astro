@@ -26,9 +26,10 @@ const { relatedPosts } = Astro.props;
                                         src={image.src}
                                         alt=""
                                         class="card-thumbnail"
+                                        widths={[400, 800]}
+                                        sizes="(min-width: 1201px) 380px, (min-width: 640px) 46vw, 94vw"
                                         width={400}
                                         height={225}
-                                        inferSize
                                         loading="lazy"
                                         decoding="async"
                                     />

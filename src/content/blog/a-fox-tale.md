@@ -5,7 +5,7 @@ description: A luta de dois irmãos para capturar uma raposa
 date: 2012-08-13
 author: Franklin Amorim
 image:
-  src: /images/a_fox_tale.jpeg
+  src: ../../assets/images/blog/a_fox_tale.jpeg
   alt: A luta de dois irmãos para capturar uma raposa
 vimeo: 47006314
 tags: []

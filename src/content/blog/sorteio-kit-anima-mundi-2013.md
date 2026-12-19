@@ -5,7 +5,7 @@ description: "O Café & TV sorteia um kit exclusivo do Anima Mundi 2013 com ilus
 date: 2013-08-12
 author: Franklin Amorim
 image:
-  src: /images/anima-mundi-2013-wide.jpg
+  src: ../../assets/images/blog/anima-mundi-2013-wide.jpg
   alt: 'Sorteio: kit Anima Mundi 2013'
 tags: []
 category: anima mundi

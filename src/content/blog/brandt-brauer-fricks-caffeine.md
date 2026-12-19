@@ -5,7 +5,7 @@ description: Café, a rotina corporativa e a eliminação da individualidade
 date: 2012-04-02
 author: Franklin Amorim
 image:
-  src: /images/130794224_640.jpg
+  src: ../../assets/images/blog/130794224_640.jpg
   alt: Café, a rotina corporativa e a eliminação da individualidade
 vimeo: 19962234
 tags: []

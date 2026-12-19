@@ -5,7 +5,7 @@ description: Confusões e reviravoltas nessa animação alemã
 date: 2011-10-16
 author: Franklin Amorim
 image:
-  src: /images/animationshow404.jpg
+  src: ../../assets/images/blog/animationshow404.jpg
   alt: Confusões e reviravoltas nessa animação alemã
 youtube: RyOPWxMUt_A
 tags: []

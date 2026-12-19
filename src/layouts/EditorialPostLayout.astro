@@ -10,6 +10,7 @@ import ShareButtons from "../components/ShareButtons.astro";
 import 'lite-youtube-embed/src/lite-yt-embed.css';
 
 // Content & Util imports
+import { Image, getImage } from "astro:assets";
 import { getCollection, type CollectionEntry } from "astro:content";
 import { slugify, formatDate, formatBlogPosts, getReadingTime } from "../lib/utils";
 
@@ -25,6 +26,9 @@ const { title, description, date, category, author, image, youtube, vimeo } = fr
 
 const readingTime = getReadingTime(rawContent);
 const hasVideo = Boolean(youtube || vimeo);
+const searchThumb = image?.src
+    ? await getImage({ src: image.src, width: 400, format: "webp" })
+    : null;
 
 // Use precomputed related posts passed by [...slug].astro to avoid calling getCollection 200+ times
 let relatedPosts = passedRelatedPosts;
@@ -74,8 +78,8 @@ if (!relatedPosts) {
             Pagefind reads the first <img> in data-pagefind-body for its thumbnail.
             Posts with a video hero render an <iframe>, not an <img>, so without this
             hint those results appear with no image in the search modal. */}
-        {image?.src && (
-            <meta data-pagefind-meta="image[content]" content={image.src} />
+        {searchThumb && (
+            <meta data-pagefind-meta="image[content]" content={searchThumb.src} />
         )}
         <!-- Editorial Header -->
         <header class="editorial-header">
@@ -101,9 +105,11 @@ if (!relatedPosts) {
             ) : (
                 image && image.src && (
                     <div class="editorial-media-wrapper">
-                        <img
+                        <Image
                             src={image.src}
                             alt={image.alt || ""}
+                            widths={[640, 960, 1210]}
+                            sizes="(min-width: 1210px) 1210px, 100vw"
                             class="editorial-hero-image"
                             loading="eager"
                             decoding="async"

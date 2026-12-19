@@ -5,7 +5,7 @@ description: Um filme contemplativo e com design arrebatador
 date: 2011-10-29
 author: Franklin Amorim
 image:
-  src: /images/Between_Bears_Beautiful_Short_Film.jpg
+  src: ../../assets/images/blog/Between_Bears_Beautiful_Short_Film.jpg
   alt: Um filme contemplativo e com design arrebatador
 vimeo: 13776542
 tags: []

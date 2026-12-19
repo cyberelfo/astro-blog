@@ -5,7 +5,7 @@ description: Assista a esse persistente besouro e sua longa jornada
 date: 2011-11-29
 author: Franklin Amorim
 image:
-  src: /images/way_home.jpg
+  src: ../../assets/images/blog/way_home.jpg
   alt: Assista a esse persistente besouro e sua longa jornada
 vimeo: 14660512
 tags: []

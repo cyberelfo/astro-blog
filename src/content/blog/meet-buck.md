@@ -5,7 +5,7 @@ description: Conhecer o sogro pode ser pior do que se imagina
 date: 2011-09-01
 author: Franklin Amorim
 image:
-  src: /images/MeetBuck0.1.jpg
+  src: ../../assets/images/blog/MeetBuck0.1.jpg
   alt: Conhecer o sogro pode ser pior do que se imagina
 vimeo: 17535548
 tags: []

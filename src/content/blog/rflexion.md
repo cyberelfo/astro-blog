@@ -5,7 +5,7 @@ description: O espelho pode ser seu melhor amigo... ou inimigo
 date: 2012-04-25
 author: Franklin Amorim
 image:
-  src: /images/reflexion_planktoon_yoshimichi_tamura_640.jpg
+  src: ../../assets/images/blog/reflexion_planktoon_yoshimichi_tamura_640.jpg
   alt: O espelho pode ser seu melhor amigo... ou inimigo
 vimeo: 39706170
 tags: []

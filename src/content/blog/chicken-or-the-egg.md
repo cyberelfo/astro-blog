@@ -5,7 +5,7 @@ description: A improvável história de amor entre um porco e uma galinha
 date: 2013-06-10
 author: Franklin Amorim
 image:
-  src: /images/chicken-or-the-egg-animation-about-a-pig-who-must-choose-between-love-gluttony.jpg
+  src: ../../assets/images/blog/chicken-or-the-egg-animation-about-a-pig-who-must-choose-between-love-gluttony.jpg
   alt: A improvável história de amor entre um porco e uma galinha
 vimeo: 67487897
 tags: []

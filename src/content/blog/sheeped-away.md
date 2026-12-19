@@ -5,7 +5,7 @@ description: Um fazendeiro tentando salvar suas ovelhas... de aliens!
 date: 2011-09-29
 author: Franklin Amorim
 image:
-  src: /images/sheeped_away.png
+  src: ../../assets/images/blog/sheeped_away.png
   alt: Um fazendeiro tentando salvar suas ovelhas... de aliens!
 vimeo: 28551506
 tags: []

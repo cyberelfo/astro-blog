@@ -5,7 +5,7 @@ description: Uma pequena raposa sai para caçar e encontra algo inesperado
 date: 2012-05-17
 author: Franklin Amorim
 image:
-  src: /images/Kagemono-The-Shadow-Folk_640px.jpg
+  src: ../../assets/images/blog/Kagemono-The-Shadow-Folk_640px.jpg
   alt: Uma pequena raposa sai para caçar e encontra algo inesperado
 vimeo: 41205967
 tags: []

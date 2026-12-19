@@ -5,7 +5,7 @@ description: Animação sci-fi fantástica e surreal que mais tarde inspirou a s
 date: 2025-06-17
 author: Franklin Amorim
 image: {
-  src: "/images/Scavengers.jpg",
+  src: "../../assets/images/blog/Scavengers.jpg",
   alt: "Scavengers",
 }
 vimeo: 179779722

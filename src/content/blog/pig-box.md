@@ -5,7 +5,7 @@ description: "Curta delicado dirigido por Ta-Wei Chao e Tsai-Chun Han: um pássa
 date: 2013-05-31
 author: Franklin Amorim
 image:
-  src: /images/pig-box.jpg
+  src: ../../assets/images/blog/pig-box.jpg
   alt: Pig Box
 vimeo: 57815442
 tags: []

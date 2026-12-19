@@ -5,7 +5,7 @@ description: Viajando de trem por um mundo surreal esta garotinha está em busca
 date: 2011-11-03
 author: Franklin Amorim
 image:
-  src: /images/sometimes-the-stars.jpg
+  src: ../../assets/images/blog/sometimes-the-stars.jpg
   alt: Viajando de trem por um mundo surreal esta garotinha está em busca de seu lugar
 vimeo: 20823980
 tags: []
@@ -24,4 +24,4 @@ year: 2011
 website: "http://motionographer.com/2011/03/10/sometimes-the-stars-ari-gibson-jason-pamment"
 ---
 
-"Sometimes the Stars" é uma linda canção da banda australiana The Audreys, extraído do seu álbum de 2010 de mesmo nome. Este curta-metragem de animação, produzido por Lucas Jurevicius e dirigido por Ari Gibson & Pamment Jason, é sobre a jornada de uma menina perdida, através de uma paisagem surreal, e seu desejo de fazer uma conexão neste mundo distante mas estranhamente familiar. Abaixo algumas artes da produção. [![Sometimes the Stars - intial pitch concept 02](/images/intial_pitch_concept_02_ari_gibson__jason_pamment.jpg)](/images/intial_pitch_concept_02_ari_gibson__jason_pamment.jpg) [![Sometimes the Stars initial pitch concept](/images/initial_pitch_concept_ari_gibson.jpg)](/images/initial_pitch_concept_ari_gibson.jpg) [![Sometimes the Stars - early environment concept](/images/early_environment_concept_Shane_Devries.jpg)](/images/early_environment_concept_Shane_Devries.jpg) [![Sometimes the Stars - character concepts](/images/character-concepts_Luke_Jurevicius.jpg)](/images/character-concepts_Luke_Jurevicius.jpg) Musica: The Audreys
+"Sometimes the Stars" é uma linda canção da banda australiana The Audreys, extraído do seu álbum de 2010 de mesmo nome. Este curta-metragem de animação, produzido por Lucas Jurevicius e dirigido por Ari Gibson & Pamment Jason, é sobre a jornada de uma menina perdida, através de uma paisagem surreal, e seu desejo de fazer uma conexão neste mundo distante mas estranhamente familiar. Abaixo algumas artes da produção. ![Sometimes the Stars - intial pitch concept 02](../../assets/images/blog/intial_pitch_concept_02_ari_gibson__jason_pamment.jpg) ![Sometimes the Stars initial pitch concept](../../assets/images/blog/initial_pitch_concept_ari_gibson.jpg) ![Sometimes the Stars - early environment concept](../../assets/images/blog/early_environment_concept_Shane_Devries.jpg) ![Sometimes the Stars - character concepts](../../assets/images/blog/character-concepts_Luke_Jurevicius.jpg) Musica: The Audreys

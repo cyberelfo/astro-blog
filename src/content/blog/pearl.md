@@ -5,7 +5,7 @@ description: Animação em Realidade Virtual do Google é Linda e Emocionante
 date: 2016-11-28
 author: Franklin Amorim
 image: {
-  src: "/images/pearl-google-spotlight-feature-image.jpg",
+  src: "../../assets/images/blog/pearl-google-spotlight-feature-image.jpg",
   alt: "Pearl - Animação do Google",
 }
 youtube: WqCH4DNQBUA

@@ -5,7 +5,7 @@ description: Uma das animações mais inteligentes e premiadas dos últimos anos
 date: 2011-10-08
 author: Franklin Amorim
 image:
-  src: /images/vlcsnap-00002.jpg
+  src: ../../assets/images/blog/vlcsnap-00002.jpg
   alt: Uma das animações mais inteligentes e premiadas dos últimos anos
 youtube: S1EVRRdC9pw
 tags: []

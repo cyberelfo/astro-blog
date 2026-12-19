@@ -5,7 +5,7 @@ description: Animação francesa bonita e assutadora
 date: 2011-10-31
 author: Franklin Amorim
 image:
-  src: /images/whos-afraid-of-mr-greedy-1.jpg
+  src: ../../assets/images/blog/whos-afraid-of-mr-greedy-1.jpg
   alt: Animação francesa bonita e assutadora
 vimeo: 25679178
 tags: []

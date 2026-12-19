@@ -5,7 +5,7 @@ description: Uma homenagem à dança moderna
 date: 2011-09-16
 author: Franklin Amorim
 image:
-  src: /images/041.jpg
+  src: ../../assets/images/blog/041.jpg
   alt: Uma homenagem à dança moderna
 youtube: OBk3ynRbtsw
 tags: []

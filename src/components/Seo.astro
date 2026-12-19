@@ -1,5 +1,8 @@
 ---
+import type { ImageMetadata } from "astro";
+import { getImage } from "astro:assets";
 import siteData from "../data/siteData.json";
+import defaultOgImage from "../assets/images/CAFE_E_TV_crop_transparent_400.png";
 import jsonLDGenerator from "../lib/jsonLD";
 
 const {
@@ -11,28 +14,56 @@ const {
     robots,
 } = Astro.props;
 
+const siteUrl = Astro.site || "https://www.cafeetv.com.br";
+
+function isImageMetadata(value: unknown): value is ImageMetadata {
+    return typeof value === "object" && value !== null && "src" in value && "width" in value;
+}
+
+let absoluteImageUrl: string;
+let imageType: string;
+let imageWidth: number | undefined;
+let imageHeight: number | undefined;
+
+const sourceImage = image?.src ?? defaultOgImage;
+
+if (isImageMetadata(sourceImage)) {
+    const targetFormat = sourceImage.format === "png" ? "png" : "jpeg";
+    const optimizedOg = await getImage({
+        src: sourceImage,
+        width: Math.min(sourceImage.width, 1200),
+        format: targetFormat,
+    });
+    absoluteImageUrl = new URL(optimizedOg.src, siteUrl).toString();
+    imageType = targetFormat === "png" ? "image/png" : "image/jpeg";
+    imageWidth = Number(optimizedOg.attributes.width) || sourceImage.width;
+    imageHeight = Number(optimizedOg.attributes.height) || sourceImage.height;
+} else {
+    const relativeImageSrc = typeof sourceImage === "string" ? sourceImage : siteData.image.src;
+    absoluteImageUrl = new URL(relativeImageSrc, siteUrl).toString();
+    const ext = relativeImageSrc.split(".").pop()?.toLowerCase();
+    imageType =
+        ext === "png"
+            ? "image/png"
+            : ext === "webp"
+              ? "image/webp"
+              : ext === "gif"
+                ? "image/gif"
+                : "image/jpeg";
+}
+
 const jsonLD = jsonLDGenerator({
     type: frontmatter ? "post" : "website",
     post: frontmatter,
     url,
+    imageUrl: absoluteImageUrl,
 });
 
-const siteUrl = Astro.site || "https://www.cafeetv.com.br";
-const relativeImageSrc = image?.src || siteData.image.src;
-const absoluteImageUrl = new URL(relativeImageSrc, siteUrl).toString();
-
-// Derive content type from extension; fall back to image/jpeg
-const ext = relativeImageSrc.split(".").pop()?.toLowerCase();
-const imageType =
-    ext === "png" ? "image/png"
-    : ext === "webp" ? "image/webp"
-    : ext === "gif" ? "image/gif"
-    : "image/jpeg";
-
-const videoEmbedUrl =
-    frontmatter?.youtube ? `https://www.youtube.com/embed/${frontmatter.youtube}`
-    : frontmatter?.vimeo ? `https://player.vimeo.com/video/${frontmatter.vimeo}`
-    : undefined;
+const videoEmbedUrl = frontmatter?.youtube
+    ? `https://www.youtube.com/embed/${frontmatter.youtube}`
+    : frontmatter?.vimeo
+      ? `https://player.vimeo.com/video/${frontmatter.vimeo}`
+      : undefined;
 ---
 
 <!-- SEO -->
@@ -48,6 +79,8 @@ const videoEmbedUrl =
 <meta property="og:url" content={url} />
 <meta property="og:image" content={absoluteImageUrl} />
 <meta property="og:image:type" content={imageType} />
+{imageWidth && <meta property="og:image:width" content={String(imageWidth)} />}
+{imageHeight && <meta property="og:image:height" content={String(imageHeight)} />}
 <meta property="og:image:alt" content={image?.alt || siteData.image.alt} />
 {videoEmbedUrl && <meta property="og:video" content={videoEmbedUrl} />}
 {videoEmbedUrl && <meta property="og:video:type" content="text/html" />}

@@ -5,7 +5,7 @@ description: Um curta nacional repleto de lirismo e poesia
 date: 2011-09-24
 author: Franklin Amorim
 image:
-  src: /images/o-ceu-no-andar-de-baixo-big.jpg
+  src: ../../assets/images/blog/o-ceu-no-andar-de-baixo-big.jpg
   alt: Um curta nacional repleto de lirismo e poesia
 vimeo: 53922189
 tags: []

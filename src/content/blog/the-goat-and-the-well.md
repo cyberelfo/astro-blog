@@ -5,7 +5,7 @@ description: Uma cabra determinada causa vários problemas para uma mal-humorada
 date: 2011-10-19
 author: Franklin Amorim
 image:
-  src: /images/the-goat-and-the-well.jpg
+  src: ../../assets/images/blog/the-goat-and-the-well.jpg
   alt: Uma cabra determinada causa vários problemas para uma mal-humorada senhora
 vimeo: 30228526
 tags: []

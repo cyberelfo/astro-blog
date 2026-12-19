@@ -5,7 +5,7 @@ description: Não pule este belo curta de aventura e perseguição com um toque 
 date: 2012-03-30
 author: Franklin Amorim
 image:
-  src: /images/252863740_640.jpg
+  src: ../../assets/images/blog/252863740_640.jpg
   alt: Não pule este belo curta de aventura e perseguição com um toque de viagem no
 vimeo: 36846854
 tags: []

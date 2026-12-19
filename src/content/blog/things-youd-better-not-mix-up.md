@@ -5,7 +5,7 @@ description: Um curta animado por Joost Lieuwma
 date: 2012-10-08
 author: Franklin Amorim
 image:
-  src: /images/thingsyoudbetternotmixup.jpeg
+  src: ../../assets/images/blog/thingsyoudbetternotmixup.jpeg
   alt: Um curta animado por Joost Lieuwma
 vimeo: 50148883
 tags: []

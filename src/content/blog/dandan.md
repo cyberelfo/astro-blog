@@ -5,7 +5,7 @@ description: Um macaco viaja pelo espaço nessa bela animação do coletivo Paf 
 date: 2011-12-29
 author: Franklin Amorim
 image:
-  src: /images/dandan.jpg
+  src: ../../assets/images/blog/dandan.jpg
   alt: Um macaco viaja pelo espaço nessa bela animação do coletivo Paf Paf
 vimeo: 33651441
 tags: []

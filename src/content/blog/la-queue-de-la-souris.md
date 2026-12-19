@@ -5,7 +5,7 @@ description: Uma fábula sobre um leão faminto e um rato desesperado
 date: 2012-06-26
 author: Franklin Amorim
 image:
-  src: /images/LaQueueDeLaSouris.jpg
+  src: ../../assets/images/blog/LaQueueDeLaSouris.jpg
   alt: Uma fábula sobre um leão faminto e um rato desesperado
 vimeo: 40657306
 tags: []

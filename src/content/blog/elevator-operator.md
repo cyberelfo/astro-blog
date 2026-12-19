@@ -5,7 +5,7 @@ description: Uma secretária sonha ser ascensorista nesse videoclip com estilo r
 date: 2011-10-17
 author: Franklin Amorim
 image:
-  src: /images/EO-01-1024x576.jpg
+  src: ../../assets/images/blog/EO-01-1024x576.jpg
   alt: Uma secretária sonha ser ascensorista nesse videoclip com estilo retro
 youtube: uYmTraX8nVk
 tags: []

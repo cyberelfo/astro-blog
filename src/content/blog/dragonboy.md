@@ -5,7 +5,7 @@ description: Um conto de fadas invertido acontece nessa peça escolar
 date: 2011-11-14
 author: Franklin Amorim
 image:
-  src: /images/db15.jpg
+  src: ../../assets/images/blog/db15.jpg
   alt: Um conto de fadas invertido acontece nessa peça escolar
 vimeo: 13273095
 tags: []

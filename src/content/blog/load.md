@@ -5,7 +5,7 @@ description: Assista mais uma animação selecionada para o Anima Mundi 2012
 date: 2012-07-13
 author: Franklin Amorim
 image:
-  src: /images/load.jpeg
+  src: ../../assets/images/blog/load.jpeg
   alt: Assista mais uma animação selecionada para o Anima Mundi 2012
 vimeo: 36828172
 tags: []

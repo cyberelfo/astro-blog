@@ -5,7 +5,7 @@ description: Feito por ex-funcionários da Pixar, The Fantastic Flying Books of 
 date: 2012-02-27
 author: Franklin Amorim
 image:
-  src: /images/Oscar-2012_660.jpg
+  src: ../../assets/images/blog/Oscar-2012_660.jpg
   alt: The Fantastic Flying Books of Mr. Morris Lessmore vence o Oscar 2012 de melhor
 youtube: Ad3CMri3hOs
 tags: []

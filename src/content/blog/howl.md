@@ -5,7 +5,7 @@ description: Animação 2D de Natalie Bettelheim
 date: 2011-12-12
 author: Franklin Amorim
 image:
-  src: /images/Howl.jpg
+  src: ../../assets/images/blog/Howl.jpg
   alt: Animação 2D de Natalie Bettelheim
 vimeo: 27657792
 tags: []

@@ -5,7 +5,7 @@ description: Bela animação de Alessandro Corrêa é um conto de amor singular
 date: 2012-02-25
 author: Franklin Amorim
 image:
-  src: /images/Moby_Dick_660.jpg
+  src: ../../assets/images/blog/Moby_Dick_660.jpg
   alt: Bela animação de Alessandro Corrêa é um conto de amor singular
 vimeo: 23672190
 tags: []

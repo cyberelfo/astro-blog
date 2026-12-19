@@ -5,7 +5,7 @@ description: Animação com visual de Film Noir cheia de suspense e mistério
 date: 2012-06-14
 author: Franklin Amorim
 image:
-  src: /images/little-quentin.jpg
+  src: ../../assets/images/blog/little-quentin.jpg
   alt: Animação com visual de Film Noir cheia de suspense e mistério
 vimeo: 43387513
 tags: []

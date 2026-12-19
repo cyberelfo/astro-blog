@@ -5,7 +5,7 @@ description: Chaminé (Especial de Natal)
 date: 2014-12-18
 author: Franklin Amorim
 image:
-  src: /images/MonicaToy.jpg
+  src: ../../assets/images/blog/MonicaToy.jpg
   alt: Mônica Toy - Chaminé (Especial de Natal)
 youtube: DIzN7hgYZGc
 category: Animação 2D

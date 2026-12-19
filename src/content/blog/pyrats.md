@@ -5,7 +5,7 @@ description: Animação de abertura do Festiva de Annecy 2006
 date: 2011-10-03
 author: Franklin Amorim
 image:
-  src: /images/pyrats_01.jpg
+  src: ../../assets/images/blog/pyrats_01.jpg
   alt: Animação de abertura do Festiva de Annecy 2006
 youtube: rnod13_Xsf0
 tags: []

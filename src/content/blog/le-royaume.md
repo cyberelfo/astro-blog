@@ -5,7 +5,7 @@ description: "A difícil relação entre um rei e seu novo súdito: um castor"
 date: 2011-09-06
 author: Franklin Amorim
 image:
-  src: /images/032.jpg
+  src: ../../assets/images/blog/032.jpg
   alt: 'A difícil relação entre um rei e seu novo súdito: um castor'
 youtube: y6ZmMjMdrqs
 tags: []

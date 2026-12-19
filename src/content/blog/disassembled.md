@@ -5,7 +5,7 @@ description: Uma divertida paródia com os Vingadores e outros heróis da Marvel
 date: 2012-05-14
 author: Franklin Amorim
 image:
-  src: /images/disassembled-fails-avengers_640px.jpg
+  src: ../../assets/images/blog/disassembled-fails-avengers_640px.jpg
   alt: Uma divertida paródia com os Vingadores e outros heróis da Marvel
 vimeo: 41930613
 tags: []

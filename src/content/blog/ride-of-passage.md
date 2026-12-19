@@ -5,7 +5,7 @@ description: Um pequeno caçador, um grande camaleão, e a tentativa de impressi
 date: 2012-02-15
 author: Franklin Amorim
 image:
-  src: /images/251669864_640.jpg
+  src: ../../assets/images/blog/251669864_640.jpg
   alt: Um pequeno caçador, um grande camaleão, e a tentativa de impressionar a tribo
 vimeo: 36682203
 tags: []

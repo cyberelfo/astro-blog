@@ -5,7 +5,7 @@ description: Animação vencedora do Anima Mundi 2012 - Prêmio Carlos Saldanha
 date: 2012-09-21
 author: Franklin Amorim
 image:
-  src: /images/rei_gastao.jpeg
+  src: ../../assets/images/blog/rei_gastao.jpeg
   alt: Animação vencedora do Anima Mundi 2012 - Prêmio Carlos Saldanha
 youtube: 7FTko7M8FRo
 tags: []

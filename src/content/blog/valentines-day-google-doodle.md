@@ -5,7 +5,7 @@ description: Animação do Google para o dia dos namorados
 date: 2012-02-14
 author: Franklin Amorim
 image:
-  src: /images/ValentinesDayGoogleDoodle.jpg
+  src: ../../assets/images/blog/ValentinesDayGoogleDoodle.jpg
   alt: Animação do Google para o dia dos namorados
 youtube: WTGUjRJiqik
 tags: []

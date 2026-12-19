@@ -5,7 +5,7 @@ description: A bizarra estória de um homem lutando para limpar sua casa
 date: 2011-12-03
 author: Franklin Amorim
 image:
-  src: /images/plugs.jpg
+  src: ../../assets/images/blog/plugs.jpg
   alt: A bizarra estória de um homem lutando para limpar sua casa
 vimeo: 30431722
 tags: []

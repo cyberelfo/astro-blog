@@ -5,7 +5,7 @@ description: Animação brasileira da Marão Filmes sobre o único homem da hist
 date: 2011-11-04
 author: Franklin Amorim
 image:
-  src: /images/anao07.jpg
+  src: ../../assets/images/blog/anao07.jpg
   alt: A improvável, todavia autêntica, história do anão que virou gigante
 youtube: BAXHzuKs-L0
 tags: []

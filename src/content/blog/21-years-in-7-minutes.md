@@ -5,7 +5,7 @@ description: A vida desta estudante resumida em um filme de animação
 date: 2012-07-10
 author: Franklin Amorim
 image:
-  src: /images/multfilm-21-years-in-7-minutes-2122-01.jpeg
+  src: ../../assets/images/blog/multfilm-21-years-in-7-minutes-2122-01.jpeg
   alt: A vida desta estudante resumida em um filme de animação
 tags: []
 vimeo: 45074608

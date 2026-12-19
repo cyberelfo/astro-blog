@@ -5,7 +5,7 @@ description: Disney consegue perfeita fusão entre animação tradicional e 3D
 date: 2013-01-31
 author: Franklin Amorim
 image:
-  src: /images/paperman_poster.jpg
+  src: ../../assets/images/blog/paperman_poster.jpg
   alt: Disney consegue perfeita fusão entre animação tradicional e 3D
 tags: []
 category: Animação 3D

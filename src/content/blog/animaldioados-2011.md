@@ -5,7 +5,7 @@ description: "A segunda edição do festival Animaldiçoados exibe 72 filmes de 
 date: 2011-08-31
 author: Franklin Amorim
 image:
-  src: /images/027.jpg
+  src: ../../assets/images/blog/027.jpg
   alt: 'Animaldiçoados 2011'
 youtube: S3AzhXI7OmM
 tags: []

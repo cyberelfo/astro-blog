@@ -5,7 +5,7 @@ description: Animação para o PS3 dos criadores de Heavy Rain é incrível e em
 date: 2012-03-12
 author: Franklin Amorim
 image:
-  src: /images/KARA_300.jpg
+  src: ../../assets/images/blog/KARA_300.jpg
   alt: Animação para o PS3 dos criadores de Heavy Rain é incrível e emocionante
 youtube: D71e4bxd7OE
 tags: []
